@@ -1,3 +1,4 @@
+import type { Finding } from "../types.ts";
 // Score patterns in the entire excavation, including finds outside the pack.
 const types = [
   [
@@ -39,12 +40,12 @@ const types = [
     "Somebody stopped by, left one commit and rode off.",
   ],
 ];
-export function personality(finds) {
+export function personality(finds: Pick<Finding, "card" | "score">[]) {
   const scores = new Map(finds.map((f) => [f.card, f.score]));
   const present = types.filter(([name]) => scores.has(name));
   // Prefer distinctive behavior to size alone.
-  const weight = ([name]) =>
-    scores.get(name) -
+  const weight = ([name]: string[]) =>
+    (scores.get(name) ?? 0) -
     (name === "The Mammoth" ? 30 : name === "Ice Age" ? 18 : 0);
   present.sort((a, b) => weight(b) - weight(a));
   const [source, title, tagline] = present[0] || [
@@ -58,6 +59,6 @@ export function personality(finds) {
     tagline,
     traits: present
       .slice(0, 3)
-      .map(([name]) => ({ name, score: scores.get(name) })),
+      .map(([name]) => ({ name, score: scores.get(name) ?? 0 })),
   };
 }

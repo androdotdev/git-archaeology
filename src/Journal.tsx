@@ -1,4 +1,10 @@
-import React, { useState } from "react";
+import type { Book, Progress, Report, Finding } from "./types.ts";
+type GuideProps = {
+  book: Book;
+  names: string[];
+  Icon: ComponentType<{ i: number }>;
+};
+import { useState, type ComponentType } from "react";
 import { Award, LockKeyhole, Sparkles, Copy, Skull } from "lucide-react";
 import {
   empty,
@@ -8,31 +14,36 @@ import {
   bonuses,
   mystery,
   question,
-} from "./engine/journal.mjs";
+} from "./engine/journal.ts";
 import "./journal.css";
 
 const key = "excavations-v1";
 export function useJournal() {
-  const [book, set] = useState(() => {
+  const [book, set] = useState<Book>(() => {
     try {
-      return JSON.parse(localStorage.getItem(key)) || empty();
+      return JSON.parse(localStorage.getItem(key) ?? "null") || empty();
     } catch {
       return empty();
     }
   });
-  function update(next) {
+  function update(next: Book) {
     set(next);
     try {
       localStorage.setItem(key, JSON.stringify(next));
     } catch {}
   }
-  return [book, update];
+  return [book, update] as const;
 }
 const secrets = [
   ...combos.map(([title, a, b]) => [title, a + " + " + b]),
   ...curios,
 ];
-export function Journal({ book, names, clues, Icon }) {
+export function Journal({
+  book,
+  names,
+  clues,
+  Icon,
+}: GuideProps & { clues: string[] }) {
   const { rank, xp, total, correct } = stats(book);
   const [tab, select] = useState(0);
   const [focus, pick] = useState(0);
@@ -43,7 +54,7 @@ export function Journal({ book, names, clues, Icon }) {
     curios,
   ][tab];
   const Glyph = tab === 1 ? Sparkles : Skull;
-  const known = (n) => book.cards.includes(n);
+  const known = (n: string) => book.cards.includes(n);
   return (
     <div className="journal">
       <div className="passport">
@@ -116,7 +127,7 @@ export function Journal({ book, names, clues, Icon }) {
     </div>
   );
 }
-export function Bonus({ data }) {
+export function Bonus({ data }: { data: Report }) {
   const badges = bonuses(data);
   if (!badges.length) return null;
   return (
@@ -135,7 +146,13 @@ export function Bonus({ data }) {
     </div>
   );
 }
-export function Prediction({ book, update, data, find, opened }) {
+export function Prediction({
+  book,
+  update,
+  data,
+  find,
+  opened,
+}: Progress & { data: Report; find: Finding; opened?: boolean }) {
   const q = question(find);
   if (!q) return null;
   if (
@@ -178,13 +195,20 @@ export function Prediction({ book, update, data, find, opened }) {
     </details>
   );
 }
-export function Daily({ reports, book, update, Icon, names, play }) {
+export function Daily({
+  reports,
+  book,
+  update,
+  Icon,
+  names,
+  play,
+}: Progress & GuideProps & { reports: Report[]; play: (d: Report) => void }) {
   const day = new Date().toISOString().slice(0, 10);
   const { choices, answer } = mystery(reports, day);
   const [copied, setCopied] = useState("");
   const attempts = book.daily?.day === day ? book.daily.guesses : [];
-  const won = attempts.includes(answer.repo);
-  const over = won;
+  const guessed = new Set(attempts);
+  const over = guessed.has(answer.repo);
   const [owner, repo] = answer.repo.slice(19).split("/");
   const clues = [
     /[-_.]/.test(repo)
@@ -195,14 +219,15 @@ export function Daily({ reports, book, update, Icon, names, play }) {
     "The owner’s handle ends in “" + owner.at(-1) + "”.",
     "The repo name is " + repo + ".",
   ];
-  const share =
-    "Git Archaeology · " +
-    day +
-    "\n" +
-    attempts.map((r) => (r === answer.repo ? "🟩" : "🟫")).join("") +
-    "⬛".repeat(5 - attempts.length) +
-    "\n" +
-    location.origin;
+  const share = over
+    ? "Git Archaeology · " +
+      day +
+      "\n" +
+      attempts.map((r) => (r === answer.repo ? "🟩" : "🟫")).join("") +
+      "⬛".repeat(5 - attempts.length) +
+      "\n" +
+      location.origin
+    : "";
   async function copy() {
     try {
       await navigator.clipboard.writeText(share);
@@ -246,14 +271,19 @@ export function Daily({ reports, book, update, Icon, names, play }) {
             <Copy />
             {copied || "Copy result"}
           </button>
-          {copied === "Select to copy" && <textarea readOnly value={share} />}
+          {copied === "Select to copy" && (
+            <label>
+              Daily mystery result to copy
+              <textarea readOnly value={share} />
+            </label>
+          )}
         </>
       ) : (
         choices.map((d) => (
           <button
             className="option"
             key={d.repo}
-            disabled={attempts.includes(d.repo)}
+            disabled={guessed.has(d.repo)}
             onClick={() =>
               update({
                 ...book,

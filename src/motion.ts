@@ -2,7 +2,7 @@ export const calm = () =>
   matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // Keep fragments in screen coordinates while the underlying block disappears.
-export function impact(block, final, soil) {
+export function impact(block: SVGElement, final: boolean, soil: boolean) {
   if (calm() || !block) return;
   const rect = block.getBoundingClientRect();
   const count = final ? 42 : 9;
@@ -59,7 +59,7 @@ export function impact(block, final, soil) {
     );
   }
   Promise.allSettled(animations).then(() => cloud.remove());
-  block.closest(".stage").animate(
+  block.closest(".stage")?.animate(
     [0, -1, 1, -0.5, 0.5, 0].map((x) => ({
       transform: "translate(" + x * (final ? 8 : 3) + "px," + x * 3 + "px)",
     })),
@@ -77,7 +77,7 @@ export function impact(block, final, soil) {
 }
 
 // Two speeds of rock passing the viewport give the shaft depth.
-export function travel(node, direction, enter) {
+export function travel(node: HTMLElement, direction: number, enter: boolean) {
   const offset = "translateY(" + (enter ? direction : -direction) * 74 + "vh)";
   const far = { transform: offset, opacity: 0 };
   const near = { transform: "translateY(0)", opacity: 1 };
@@ -88,7 +88,7 @@ export function travel(node, direction, enter) {
 }
 
 // Rotate about the end of the handle. Contact occurs 110 ms into the swing.
-export function swing(block, shovel) {
+export function swing(block: SVGElement, shovel: boolean) {
   if (calm() || !block) return 0;
   const rect = block.getBoundingClientRect();
   const size = rect.width * 0.57;

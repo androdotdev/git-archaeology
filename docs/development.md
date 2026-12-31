@@ -20,6 +20,7 @@ Use `npm run pages:dev` to build and preview with the Cloudflare runtime. For a 
 
 ## Checks
 
+- `npm run typecheck` checks the app, API, refresh script and tests with strict TypeScript.
 - `npm test` runs the rules and API tests.
 - `npm run check` also builds the frontend and compiles the Pages Function.
 - `npm run test:browser` checks cached digs, mining, export and a live lookup. Start Vite at http://127.0.0.1:5173 with live access and install Playwright Chromium first. Set CHROME to use an existing Chromium executable.
@@ -28,7 +29,7 @@ Use `npm run pages:dev` to build and preview with the Cloudflare runtime. For a 
 
 - **src/** contains the React app, sound, motion and saved reports.
 - **src/engine/** scores discoveries and assigns playful repository personalities. Scores reflect rule weights, not measured probabilities.
-- **functions/api/dig.js** reads the default branch via GitHub GraphQL, 100 commits per page pinned to a SHA. Histories beyond 3,000 commits are marked partial and omit Big Bang and Lone Visitor.
+- **functions/api/dig.ts** reads the default branch via GitHub GraphQL, 100 commits per page pinned to a SHA. Histories beyond 3,000 commits are marked partial and omit Big Bang and Lone Visitor.
 
 ## Daily popular digs
 

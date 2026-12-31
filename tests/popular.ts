@@ -9,6 +9,7 @@ try {
   });
   await page.goto("http://127.0.0.1:5173");
   await page.waitForSelector(".picks button");
+  assert.equal(await page.getByRole("main").count(), 1);
   await page.evaluate(() => document.fonts.ready);
   await page.context().setOffline(true);
   for (const width of [1360, 375]) {
@@ -16,11 +17,13 @@ try {
     await page
       .locator(".popular")
       .screenshot({ path: "/tmp/pop" + width + ".png" });
-    const slugs = new Set();
+    const slugs = new Set<string>();
     for (let round = 0; round < 5; round++) {
       const group = await page
         .locator(".picks button")
-        .evaluateAll((nodes) => nodes.map((el) => el.title));
+        .evaluateAll((nodes) =>
+          nodes.map((el) => el.getAttribute("title") ?? ""),
+        );
       assert.equal(group.length, 6);
       group.forEach((slug) => slugs.add(slug));
       await page.getByRole("button", { name: "Shuffle" }).click();
@@ -28,8 +31,11 @@ try {
     assert.equal(slugs.size, 30);
     const visible = await page
       .locator(".picks button")
-      .evaluateAll((nodes) => nodes.map((el) => el.title));
+      .evaluateAll((nodes) =>
+        nodes.map((el) => el.getAttribute("title") ?? ""),
+      );
     const hidden = [...slugs].find((slug) => !visible.includes(slug));
+    assert.ok(hidden);
     await page.fill(
       "input",
       "https://github.com/" + hidden.toUpperCase() + ".git/?tab=readme",

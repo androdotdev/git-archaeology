@@ -1,9 +1,31 @@
+import type { PopularReport, Report } from "../src/types.ts";
+interface Candidate {
+  nameWithOwner: string;
+  stargazerCount: number;
+  isPrivate: boolean;
+  primaryLanguage?: { name: string };
+  defaultBranchRef: {
+    target: { oid: string; history: { totalCount: number } };
+  };
+}
+interface SearchResult {
+  data?: {
+    search: {
+      nodes: Candidate[];
+      pageInfo: { hasNextPage: boolean; endCursor: string | null };
+    };
+  };
+  errors?: { message: string }[];
+}
 import { execFileSync } from "node:child_process";
 import { readFile, writeFile, rename } from "node:fs/promises";
-import { onRequestGet } from "../functions/api/dig.js";
+import { onRequestGet } from "../functions/api/dig.ts";
 
 const target = new URL("../src/data/popular.json", import.meta.url);
-const previous = await readFile(target, "utf8")
+const previous: { reports: PopularReport[] } | null = await readFile(
+  target,
+  "utf8",
+)
   .then(JSON.parse)
   .catch(() => null);
 const token =
@@ -16,16 +38,16 @@ const query = `query($search:String!, $cursor:String){
  defaultBranchRef{target{... on Commit{oid history(first:1){totalCount}}}}
  }}
  }}`;
-const reports = [],
+const reports: PopularReport[] = [],
   seen = new Set();
 const count = 30;
 let cursor,
   budget = 650;
-async function excavateCandidate(repo) {
+async function excavateCandidate(repo: Candidate) {
   const slug = repo.nameWithOwner;
   const url = "https://github.com/" + slug;
   const head = repo.defaultBranchRef.target;
-  let report = previous?.reports.find(
+  let report: Report | undefined = previous?.reports.find(
     (x) => x.repo === url && x.head === head.oid,
   );
   if (!report || process.argv.includes("--force")) {
@@ -39,7 +61,7 @@ async function excavateCandidate(repo) {
       console.warn(slug, r.status);
       return;
     }
-    report = await r.json();
+    report = (await r.json()) as Report;
   }
   if (report.truncated || report.finds.length < 5) return;
   return {
@@ -64,7 +86,7 @@ for (let page = 0; page < 20 && reports.length < count; page++) {
       },
     }),
   });
-  const payload = await response.json();
+  const payload: SearchResult = await response.json();
   const result = payload.data?.search;
   if (!result)
     throw Error(payload.errors?.[0]?.message || "GitHub search unavailable");
@@ -91,7 +113,9 @@ for (let page = 0; page < 20 && reports.length < count; page++) {
     if (budget < 0)
       throw Error("Scan budget reached. Keeping previous snapshot.");
     reports.push(
-      ...(await Promise.all(group.map(excavateCandidate))).filter(Boolean),
+      ...(await Promise.all(group.map(excavateCandidate))).filter(
+        (x) => x !== undefined,
+      ),
     );
     console.log("Ready", reports.length, "of", count);
   }

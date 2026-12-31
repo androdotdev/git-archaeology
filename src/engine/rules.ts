@@ -1,5 +1,10 @@
-import { oddities } from "./journal.mjs";
-export function excavate(repo, rows, truncated = false) {
+import type { Commit, Finding, Report } from "../types.ts";
+import { oddities } from "./journal.ts";
+export function excavate(
+  repo: string,
+  rows: Commit[],
+  truncated = false,
+): Report {
   const a = rows
     .map((c) => ({
       ...c,
@@ -9,10 +14,11 @@ export function excavate(repo, rows, truncated = false) {
       u: c.author?.user?.login,
     }))
     .sort((x, y) => x.t - y.t);
-  const finds = [],
+  type Row = (typeof a)[number];
+  const finds: Finding[] = [],
     hour = 3600000,
     day = 24 * hour;
-  function add(card, score, story, ...cs) {
+  function add(card: string, score: number, story: string, ...cs: Row[]) {
     finds.push({
       card,
       score,
@@ -24,8 +30,11 @@ export function excavate(repo, rows, truncated = false) {
       })),
     });
   }
-  const max = (list, f) =>
-    list.reduce((best, c) => (!best || f(c) > f(best) ? c : best), null);
+  const max = <T>(list: T[], f: (item: T) => number) =>
+    list.reduce<T | null>(
+      (best, c) => (!best || f(c) > f(best) ? c : best),
+      null,
+    );
   const roots = a.filter((c) => c.parents.totalCount === 0);
   if (!truncated && roots.length === 1 && roots[0].additions >= 500)
     add(
@@ -40,7 +49,7 @@ export function excavate(repo, rows, truncated = false) {
   const big = max(solo, (c) => c.size);
   const sizes = solo.map((c) => c.size).sort((x, y) => x - y);
   const median = Math.max(1, sizes[Math.floor(sizes.length / 2)] || 1);
-  if (big?.size >= 100 && big.size >= median * 5)
+  if (big && big.size >= 100 && big.size >= median * 5)
     add(
       "The Mammoth",
       Math.min(95, 40 + Math.floor(7 * Math.log2(big.size / median))),
@@ -51,7 +60,7 @@ export function excavate(repo, rows, truncated = false) {
     solo.filter((c) => c.m.trim().split(/\s+/).length === 1),
     (c) => c.deletions,
   );
-  if (quiet?.deletions >= 100)
+  if (quiet && quiet.deletions >= 100)
     add(
       "Silent Assassin",
       98,
@@ -108,23 +117,23 @@ export function excavate(repo, rows, truncated = false) {
       a[start],
       a[end],
     );
-  const messages = new Map(),
-    users = new Map();
+  const messages = new Map<string, Row[]>(),
+    users = new Map<string, Row[]>();
   for (const c of solo) {
     for (const [map, key] of [
       [messages, c.m.trim().toLowerCase()],
       [users, c.u],
-    ]) {
+    ] as const) {
       if (!key) continue;
       if (!map.has(key)) map.set(key, []);
-      map.get(key).push(c);
+      map.get(key)!.push(c);
     }
   }
   const ritual = max(
     [...messages.values()].filter((v) => !/^v?\d/.test(v[0].m)),
     (v) => v.length,
   );
-  if (ritual?.length >= 5)
+  if (ritual && ritual.length >= 5)
     add(
       "The Ritual",
       Math.min(98, 60 + ritual.length),
@@ -134,10 +143,10 @@ export function excavate(repo, rows, truncated = false) {
         ritual.length +
         " times. A traditional local greeting.",
       ritual[0],
-      ritual.at(-1),
+      ritual[ritual.length - 1],
     );
   const visitor = [...users.values()].find(
-    (v) => v.length === 1 && !v[0].u.endsWith("[bot]"),
+    (v) => v.length === 1 && !v[0].u?.endsWith("[bot]"),
   );
   if (visitor && !truncated)
     add(

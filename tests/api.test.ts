@@ -1,7 +1,12 @@
+import popular from "../src/data/popular.json" with { type: "json" };
+const cached = { ...popular.reports[0], head: "abc" };
 import test from "node:test";
 import assert from "node:assert/strict";
-import { onRequestGet } from "../functions/api/dig.js";
-const get = (repo, env = {}) =>
+import { onRequestGet } from "../functions/api/dig.ts";
+const get = (
+  repo: string,
+  env: Parameters<typeof onRequestGet>[0]["env"] = {},
+) =>
   onRequestGet({
     request: new Request("https://example.org/api/dig?repo=" + repo),
     env,
@@ -13,9 +18,12 @@ test("rejects invalid repositories and handles absent secrets", async () => {
 test("public HEAD cache avoids a second page and never serves private repos", async (t) => {
   let hidden = false;
   const DIGS = {
-    get: async (key) => {
+    put: async () => {
+      throw Error("Unexpected cache write");
+    },
+    get: async (key: string) => {
       assert.equal(key, "v2:org/repo:abc");
-      return { head: "abc" };
+      return cached;
     },
   };
   const env = { GITHUB_TOKEN: "mock", DIGS };
@@ -34,7 +42,7 @@ test("public HEAD cache avoids a second page and never serves private repos", as
       },
     }),
   );
-  assert.deepEqual(await (await get("Org/Repo", env)).json(), { head: "abc" });
+  assert.deepEqual(await (await get("Org/Repo", env)).json(), cached);
   assert.equal(request.mock.callCount(), 1);
   hidden = true;
   assert.equal((await get("Org/Repo", env)).status, 404);

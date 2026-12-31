@@ -5,7 +5,7 @@ import {
   indexReports,
   shuffle,
   nextSix,
-} from "../src/catalog.mjs";
+} from "../src/catalog.ts";
 import popular from "../src/data/popular.json" with { type: "json" };
 
 test("popular snapshot has 30 distinct complete packs", () => {
@@ -24,7 +24,7 @@ test("popular snapshot has 30 distinct complete packs", () => {
 test("shuffle deals six at a time without repeats", () => {
   let deck = { list: shuffle(popular.reports), offset: 0 };
   const seen = new Set();
-  let last;
+  let last: typeof deck.list = [];
   for (let i = 0; i < 5; i++) {
     last = deck.list.slice(deck.offset, deck.offset + 6);
     assert.equal(last.length, 6);

@@ -1,10 +1,17 @@
-import { layers } from "./layers.js";
+import { layers } from "./layers.ts";
 import * as T from "three";
-import { standalone } from "./blocks.js";
+import { standalone } from "./blocks.ts";
 
-function pick(shovel, box) {
+function pick(shovel: boolean, box: T.BoxGeometry) {
   const pivot = new T.Group();
-  function bar(x, y, w, h, d, color) {
+  function bar(
+    x: number,
+    y: number,
+    w: number,
+    h: number,
+    d: number,
+    color: number,
+  ) {
     const part = new T.Mesh(
       box,
       new T.MeshStandardMaterial({ color, roughness: 0.7 }),
@@ -47,10 +54,10 @@ function pick(shovel, box) {
   }
   return pivot;
 }
-function crackMap(hits) {
+function crackMap(hits: number) {
   const c = document.createElement("canvas");
   c.width = c.height = 48;
-  const g = c.getContext("2d");
+  const g = c.getContext("2d")!;
   g.fillStyle = "#180d23";
   for (let j = 0; j < hits * 4; j++) {
     let x = 24,
@@ -66,7 +73,11 @@ function crackMap(hits) {
   tex.magFilter = T.NearestFilter;
   return tex;
 }
-export async function mount(canvas, level, initial) {
+export async function mount(
+  canvas: HTMLCanvasElement,
+  level: number,
+  initial: number,
+) {
   const layer = layers[level];
   const template = await standalone(layer.file);
   canvas.dataset.substitute = String(template.userData.substitute);
@@ -111,15 +122,23 @@ export async function mount(canvas, level, initial) {
   const draw = () => renderer.render(scene, camera);
   draw();
   if (level === 6)
-    canvas.closest(".bedrock-seal").style.backgroundImage =
+    canvas.closest<HTMLElement>(".bedrock-seal")!.style.backgroundImage =
       "url(" + canvas.toDataURL() + ")";
-  let frame,
-    particles = [],
+  let frame: number,
+    particles: {
+      x: number;
+      y: number;
+      z: number;
+      vx: number;
+      vy: number;
+      vz: number;
+      size: number;
+    }[] = [],
     start = 0,
     hit = 0,
     final = false;
   const dummy = new T.Object3D();
-  function tick(now) {
+  function tick(now: number) {
     const u = (now - start) / 1000;
     const t = (now - hit) / 1000;
     tool.visible = u >= 0 && u < 0.34;
@@ -164,7 +183,7 @@ export async function mount(canvas, level, initial) {
       run();
       return 150;
     },
-    strike(n, reduced) {
+    strike(n: number, reduced: boolean) {
       final = n === 3;
       overlay.visible = n < 3;
       if (!final) overlay.material.map = maps[n];
@@ -198,7 +217,7 @@ export async function mount(canvas, level, initial) {
         };
       });
       bits.count = particles.length;
-      bits.instanceColor.needsUpdate = true;
+      if (bits.instanceColor) bits.instanceColor.needsUpdate = true;
       run();
     },
     dispose() {
@@ -208,7 +227,9 @@ export async function mount(canvas, level, initial) {
       box.dispose();
       maps.forEach((m) => m?.dispose());
       overlay.material.dispose();
-      tool.children.forEach((o) => o.material.dispose());
+      tool.children.forEach((o) => {
+        if (o instanceof T.Mesh) o.material.dispose();
+      });
       renderer.dispose();
       renderer.forceContextLoss();
     },

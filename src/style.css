@@ -47,7 +47,9 @@ svg {
   flex: none;
 }
 nav,
-main {
+.results,
+.intro,
+.collection {
   width: min(1180px, 89%);
   margin: auto;
 }
@@ -89,7 +91,7 @@ h3,
     url(/canyon.png) center/cover;
   border-bottom: 1px solid var(--line);
 }
-.hero main {
+.hero .intro {
   text-align: center;
   padding: clamp(56px, 5vw, 90px) 0;
 }
@@ -289,7 +291,7 @@ details {
       url(/canyon.png) right top/auto 240px no-repeat,
       #100517;
   }
-  .hero main {
+  .hero .intro {
     padding: 193px 0 30px;
     background: none;
   }

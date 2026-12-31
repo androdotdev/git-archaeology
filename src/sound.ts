@@ -1,5 +1,5 @@
 // Each surface has a noise band, an impact pitch and its own resonances.
-const materials = [
+const materials: [number, number, number[], number][] = [
   [3100, 95, [], 0.13],
   [1600, 165, [615, 963], 0.105],
   [780, 107, [244], 0.085],
@@ -7,7 +7,9 @@ const materials = [
   [2700, 265, [1120, 1840], 0.25],
   [5100, 390, [1740, 2630, 3950], 0.32],
 ];
-let ctx, out, noise;
+let ctx: AudioContext | null = null,
+  out: DynamicsCompressorNode,
+  noise: AudioBuffer;
 export function prepareSound() {
   try {
     if (!ctx) {
@@ -27,17 +29,27 @@ export function prepareSound() {
 export function silence() {
   ctx?.suspend().catch(() => {});
 }
-export function hitSound(level, hit) {
+export function hitSound(level: number, hit: number) {
   if (!ctx) return;
+  const audio = ctx;
   const [band, pitch, rings, tail] = materials[level];
   const now = ctx.currentTime,
     broken = hit === 2;
-  function note(start, hz, length, volume, grain = false, fall = 1) {
-    const source = grain ? ctx.createBufferSource() : ctx.createOscillator();
-    const gain = ctx.createGain();
-    if (grain) {
+  function note(
+    start: number,
+    hz: number,
+    length: number,
+    volume: number,
+    grain = false,
+    fall = 1,
+  ) {
+    const source = grain
+      ? audio.createBufferSource()
+      : audio.createOscillator();
+    const gain = audio.createGain();
+    if ("buffer" in source) {
       source.buffer = noise;
-      const filter = ctx.createBiquadFilter();
+      const filter = audio.createBiquadFilter();
       filter.type = "bandpass";
       filter.frequency.value = hz;
       filter.Q.value = 0.8;
@@ -51,7 +63,8 @@ export function hitSound(level, hit) {
     gain.gain.linearRampToValueAtTime(volume, start + 0.002);
     gain.gain.exponentialRampToValueAtTime(0.0001, start + length);
     gain.connect(out);
-    source.start(start, ...(grain ? [Math.random() * 0.5] : []));
+    if ("buffer" in source) source.start(start, Math.random() * 0.5);
+    else source.start(start);
     source.stop(start + length);
   }
   const scale = (1 + hit * 0.045) * (1 + Math.random() * 0.05);

@@ -1,3 +1,9 @@
+declare global {
+  interface Window {
+    notes: string[];
+    swings: number;
+  }
+}
 import { chromium } from "playwright";
 const browser = await chromium.launch({ executablePath: process.env.CHROME });
 try {
@@ -9,7 +15,9 @@ try {
   p.on("pageerror", console.error);
   await p.addInitScript(() => {
     // Exercise the SVG fallback even on WebGL-capable machines.
-    window.WebGL2RenderingContext = undefined;
+    Object.defineProperty(window, "WebGL2RenderingContext", {
+      value: undefined,
+    });
     window.notes = [];
     window.swings = 0;
     const animate = Element.prototype.animate;
@@ -108,7 +116,7 @@ try {
   await p.waitForFunction(
     () =>
       !!document.querySelector(".report") ||
-      document.querySelector("[role=status]").innerText.includes("GitHub"),
+      document.querySelector("[role=status]")?.textContent?.includes("GitHub"),
     null,
     { timeout: 20000 },
   );

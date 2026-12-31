@@ -1,13 +1,46 @@
-import { excavate } from "../../src/engine/rules.mjs";
+import type { Commit, Report } from "../../src/types.ts";
+interface Env {
+  GITHUB_TOKEN?: string;
+  DIGS?: {
+    get(key: string, format: "json"): Promise<Report | null>;
+    put(
+      key: string,
+      value: string,
+      options: { expirationTtl: number },
+    ): Promise<void>;
+  };
+}
+interface QueryResult {
+  errors?: { type: string }[];
+  data?: {
+    repository?: {
+      isPrivate: boolean;
+      object?: {
+        history: {
+          nodes: Commit[];
+          pageInfo: { endCursor: string | null; hasNextPage: boolean };
+        };
+      };
+    };
+  };
+}
+import { excavate } from "../../src/engine/rules.ts";
 const query = `query($owner:String!,$name:String!,$ref:String!,$cursor:String){
  repository(owner:$owner,name:$name){isPrivate object(expression:$ref){... on Commit{
  history(first:100,after:$cursor){pageInfo{hasNextPage endCursor}
  nodes{oid committedDate messageHeadline additions deletions author{user{login}} parents(first:1){totalCount}}}
  }}}}`;
-export async function onRequestGet({ request, env }) {
-  const fail = (error, status) => Response.json({ error }, { status });
+export async function onRequestGet({
+  request,
+  env,
+}: {
+  request: Request;
+  env: Env;
+}) {
+  const fail = (error: string, status: number) =>
+    Response.json({ error }, { status });
   const slug = new URL(request.url).searchParams.get("repo");
-  if (!/^[\w-]{1,39}\/[\w.-]{1,100}$/.test(slug))
+  if (!slug || !/^[\w-]{1,39}\/[\w.-]{1,100}$/.test(slug))
     return fail("Enter owner/repository or a public GitHub URL.", 400);
   if (!env.GITHUB_TOKEN)
     return fail(
@@ -15,7 +48,7 @@ export async function onRequestGet({ request, env }) {
       503,
     );
   const [owner, name] = slug.split("/");
-  const rows = [];
+  const rows: Commit[] = [];
   let ref = "HEAD",
     cursor,
     more,
@@ -40,7 +73,7 @@ export async function onRequestGet({ request, env }) {
           "GitHub declined this request. Check server credentials or rate limits.",
           502,
         );
-      const payload = await response.json();
+      const payload: QueryResult = await response.json();
       const repo = payload.data?.repository;
       if (payload.errors?.some((e) => e.type !== "NOT_FOUND"))
         return fail(

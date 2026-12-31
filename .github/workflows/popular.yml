@@ -21,6 +21,7 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version-file: .node-version
+      - run: npm ci --ignore-scripts
       - name: Generate reports
         run: npm run refresh:popular
         env:

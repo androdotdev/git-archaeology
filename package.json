@@ -4,14 +4,15 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "test": "node --test tests/*.test.mjs",
-    "refresh:popular": "node scripts/popular.mjs",
-    "test:browser": "node tests/popular.mjs && node tests/journal.mjs && node tests/smoke.mjs",
+    "build": "npm run typecheck && vite build",
+    "test": "tsx --test tests/*.test.ts",
+    "refresh:popular": "tsx scripts/popular.ts",
+    "test:browser": "tsx tests/popular.ts && tsx tests/journal.ts && tsx tests/smoke.ts",
     "pages:dev": "npm run build && wrangler pages dev --ip 127.0.0.1",
     "pages:deploy": "npm run build && wrangler pages deploy",
     "check": "npm test && npm run build && wrangler pages functions build --outdir=.wrangler/check",
-    "test:3d": "node tests/blocks.mjs"
+    "test:3d": "tsx tests/blocks.ts",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@fontsource/jersey-10": "^6.0.1",
@@ -23,8 +24,14 @@
     "three": "^0.188.0"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
     "playwright": "^1.66.1",
     "prettier": "^3.10.2",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
     "vite": "^8.4.6",
     "wrangler": "^4.177.0"
   }

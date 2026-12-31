@@ -9,8 +9,9 @@ try {
   page.setDefaultTimeout(4500);
   page.on("pageerror", console.error);
   await page.goto("http://127.0.0.1:5173");
-  const click = (s) => page.locator(s).first().click();
+  const click = (s: string) => page.locator(s).first().click();
   await click(".daily-link");
+  await page.getByRole("dialog", { name: "Daily mystery" }).waitFor();
   await page.evaluate(() => document.fonts.ready);
   await page.screenshot({ path: "/tmp/daily.jpg" });
   for (let i = 0; i < 5 && (await page.locator(".daily .option").count()); i++)
@@ -34,6 +35,7 @@ try {
   assert.equal(await page.locator(".album button:not(.unknown)").count(), 1);
   await page.keyboard.press("Escape");
   await click(".daily-link");
+  await page.getByRole("dialog", { name: "Daily mystery" }).waitFor();
   await page.waitForSelector(".daily .copy");
   await click(".daily .gold");
   assert.equal(await page.locator(".depth button").count(), 5);

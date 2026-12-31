@@ -7,7 +7,7 @@ import {
   stats,
   mystery,
   question,
-} from "../src/engine/journal.mjs";
+} from "../src/engine/journal.ts";
 import popular from "../src/data/popular.json" with { type: "json" };
 test("curses, seasonal finds and bonus combos do not award duplicate XP", () => {
   const rows = ["asdf", "sorry", "fix", "fix", "fix", "fix", "fix", "hi"].map(
@@ -19,9 +19,14 @@ test("curses, seasonal finds and bonus combos do not award duplicate XP", () => 
   );
   assert.equal(oddities(rows).length, 5);
   const data = {
+    ...popular.reports[0],
+    oddities: [],
     repo: "https://github.com/androdotdev/git-archaeology",
     commits: 404,
-    finds: [{ card: "Ice Age" }, { card: "Resurrection" }],
+    finds: [
+      { story: "", score: 0, evidence: [], card: "Ice Age" },
+      { story: "", score: 0, evidence: [], card: "Resurrection" },
+    ],
   };
   const book = collect(empty(), data);
   assert.ok(book.cards.includes("The Necromancer"));

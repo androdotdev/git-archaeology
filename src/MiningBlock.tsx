@@ -1,14 +1,28 @@
-import React, { useEffect, useRef } from "react";
-export function MiningBlock({ level, hits, children }) {
-  const canvas = useRef(null);
+import type { MiningCanvas } from "./types.ts";
+import { useEffect, useLayoutEffect, useRef } from "react";
+export function MiningBlock({
+  level,
+  hits,
+  children,
+}: {
+  level: number;
+  hits: number;
+  children: React.ReactNode;
+}) {
+  const canvas = useRef<MiningCanvas>(null);
   const current = useRef(hits);
-  current.current = hits;
+  useLayoutEffect(() => {
+    current.current = hits;
+  }, [hits]);
   useEffect(() => {
     const node = canvas.current;
+    if (!node) return;
     let active = true;
     if (!window.WebGL2RenderingContext) return;
-    import("./scene.js")
-      .then(({ mount }) => active && mount(node, level, current.current))
+    import("./scene.ts")
+      .then(({ mount }) =>
+        active ? mount(node, level, current.current) : undefined,
+      )
       .then((scene) => {
         if (!scene) return;
         if (!active) {

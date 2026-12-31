@@ -1,4 +1,5 @@
-export function normalizeRepo(input) {
+import type { Report } from "./types.ts";
+export function normalizeRepo(input: string) {
   return input
     .trim()
     .split(/[?#]/, 1)[0]
@@ -7,13 +8,13 @@ export function normalizeRepo(input) {
     .replace(/\.git$/i, "");
 }
 
-export function indexReports(reports) {
+export function indexReports(reports: Report[]) {
   return new Map(
     reports.map((report) => [normalizeRepo(report.repo).toLowerCase(), report]),
   );
 }
 
-export function shuffle(reports) {
+export function shuffle<T>(reports: T[]) {
   const list = reports.slice();
   for (let i = list.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -21,7 +22,7 @@ export function shuffle(reports) {
   }
   return list;
 }
-export function nextSix({ list, offset }) {
+export function nextSix<T>({ list, offset }: { list: T[]; offset: number }) {
   if (offset + 6 < list.length) return { list, offset: offset + 6 };
   // At the cycle boundary, avoid showing any of the last six immediately.
   return {

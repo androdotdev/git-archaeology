@@ -1,3 +1,4 @@
+import type { Book, Finding, Report } from "../types.ts";
 export const combos = [
   ["The Necromancer", "Ice Age", "Resurrection"],
   ["Primordial Chaos", "Big Bang", "The Mammoth"],
@@ -15,8 +16,8 @@ export const curios = [
   ["History Not Found", "Exactly 404 commits."],
   ["Elite Archaeologist", "Exactly 1,337 commits."],
 ];
-export function oddities(rows) {
-  const found = new Set();
+export function oddities(rows: { m: string; t: number; deletions: number }[]) {
+  const found = new Set<number>();
   let streak = 0;
   rows.forEach(({ m, t, deletions }, j) => {
     if (/^(asdf\w*|([a-z])\2{3,})$/i.test(m.trim())) found.add(0);
@@ -28,8 +29,8 @@ export function oddities(rows) {
   });
   return [...found].map((i) => curios[i][0]);
 }
-export function bonuses(data) {
-  const has = (name) => data.finds.some((f) => f.card === name);
+export function bonuses(data: Report) {
+  const has = (name: string) => data.finds.some((f) => f.card === name);
   const out = combos
     .filter(([, a, b]) => has(a) && has(b))
     .map(([name]) => name);
@@ -42,10 +43,10 @@ export function bonuses(data) {
   if (!data.truncated && data.commits === 1337) out.push(curios[7][0]);
   return out;
 }
-export function empty() {
+export function empty(): Book {
   return { repos: [], cards: [], answers: {}, daily: null };
 }
-export function stats(book) {
+export function stats(book: Book) {
   const played = Object.values(book.answers);
   const correct = played.filter(Boolean).length;
   const xp = book.repos.length * 20 + book.cards.length * 10 + correct * 5;
@@ -58,8 +59,8 @@ export function stats(book) {
   ][Math.min(4, Math.floor(xp / 100))];
   return { xp, rank, correct, total: played.length };
 }
-export function collect(book, report) {
-  const unique = (arr) => [...new Set(arr)];
+export function collect(book: Book, report: Report): Book {
+  const unique = (arr: string[]) => [...new Set(arr)];
   return {
     ...book,
     repos: unique([...book.repos, report.repo.toLowerCase()]),
@@ -70,7 +71,7 @@ export function collect(book, report) {
     ]),
   };
 }
-export function mystery(reports, day) {
+export function mystery(reports: Report[], day: string) {
   let seed = Date.parse(day) / 86400000;
   const random = () =>
     (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296;
@@ -83,8 +84,8 @@ export function mystery(reports, day) {
   );
   return { choices, answer: choices[Math.floor(random() * 5)] };
 }
-export function question(find) {
-  const prompts = {
+export function question(find: Finding) {
+  const prompts: Record<string, [string, string]> = {
     "Big Bang": ["How many lines arrived in the first commit?", "lines"],
     "The Mammoth": ["How large was the biggest non-merge change?", "lines"],
     "Panic Hour": ["How many commits fit into the busiest hour?", "commits"],

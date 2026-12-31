@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { excavate } from "../src/engine/rules.mjs";
+import { excavate } from "../src/engine/rules.ts";
 const rows = [0, 15, 30, 45, 60, 150000]
   .map((t, i) => ({
     oid: String(i),
@@ -18,7 +18,7 @@ const rows = [0, 15, 30, 45, 60, 150000]
     deletions: 0,
   }))
   .reverse();
-const run = (r, cut = false) =>
+const run = (r: typeof rows, cut = false) =>
   excavate("repo", r, cut).finds.map((f) => f.card);
 for (const card of [
   "Big Bang",
@@ -32,7 +32,7 @@ assert(!run(rows, true).includes("Big Bang"));
 assert(!run(rows).includes("Panic Hour"));
 rows[1].committedDate = new Date(59 * 60000).toISOString();
 assert(run(rows).includes("Panic Hour"));
-import { personality } from "../src/engine/personality.mjs";
+import { personality } from "../src/engine/personality.ts";
 assert.equal(
   personality([
     { card: "The Mammoth", score: 95 },
