@@ -8,6 +8,8 @@ try {
   p.setDefaultTimeout(6000);
   p.on("pageerror", console.error);
   await p.addInitScript(() => {
+    // Exercise the SVG fallback even on WebGL-capable machines.
+    window.WebGL2RenderingContext = undefined;
     window.notes = [];
     window.swings = 0;
     const animate = Element.prototype.animate;
@@ -25,7 +27,7 @@ try {
   await p.waitForSelector("form");
   await p.evaluate(() => document.fonts.ready);
   await p.screenshot({ path: "/tmp/git-web.png" });
-  await p.getByText("chalk", { exact: true }).click();
+  await p.locator(".samples").getByText("chalk", { exact: true }).click();
 
   await p.screenshot({ path: "/tmp/mine.png" });
   for (let i = 0; i < 5; i++) {
@@ -89,7 +91,7 @@ try {
   await p.waitForSelector(".recap");
   await p.getByText("New dig").click();
   await p.emulateMedia({ reducedMotion: "reduce" });
-  await p.getByText("chalk", { exact: true }).click();
+  await p.locator(".samples").getByText("chalk", { exact: true }).click();
   for (let j = 0; j < 3; j++) await p.locator(".rock").click();
   await p.getByText("Dig deeper").click();
   if (await p.locator(".debris,.results[inert]").count())

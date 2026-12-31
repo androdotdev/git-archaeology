@@ -1,10 +1,11 @@
 {
-  "checkedAt": "2026-12-31T12:12:40.339Z",
+  "checkedAt": "2026-12-31T13:09:55.302Z",
   "reports": [
     {
       "repo": "https://github.com/ryanmcdermott/clean-code-javascript",
       "head": "5311f64b03fc0c2450ab17a45ee9818669c8b9b5",
       "commits": 546,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -127,6 +128,7 @@
       "repo": "https://github.com/cloudflare/security-audit-skill",
       "head": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
       "commits": 102,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -208,13 +210,14 @@
         "Ice Age",
         "Lone Visitor"
       ],
-      "stars": 91472,
+      "stars": 91479,
       "language": "JavaScript"
     },
     {
       "repo": "https://github.com/resume/resume.github.com",
       "head": "f5990756495bfd6d86495733bfb238c96771cbbf",
       "commits": 263,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -320,6 +323,7 @@
       "repo": "https://github.com/NARKOZ/hacker-scripts",
       "head": "b14a0a89bdf743c63ca4cc9cbcd866e050d7b3b0",
       "commits": 150,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -413,6 +417,7 @@
       "repo": "https://github.com/hmjz100/LinkSwift",
       "head": "b93d7491005e036c31beaf73ef8db8cc4f66fba1",
       "commits": 347,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -528,13 +533,14 @@
         "Ice Age",
         "Resurrection"
       ],
-      "stars": 44797,
+      "stars": 44800,
       "language": "JavaScript"
     },
     {
       "repo": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
       "head": "80884d079b69e5abbf105125b2a2eb28c0dcbc6e",
       "commits": 97,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -621,13 +627,14 @@
         "Ice Age",
         "Lone Visitor"
       ],
-      "stars": 41578,
+      "stars": 41579,
       "language": "JavaScript"
     },
     {
       "repo": "https://github.com/PatrickJS/awesome-cursorrules",
       "head": "b044f956f021b6e8877f16781bcfc466a6a120e9",
       "commits": 170,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -738,6 +745,9 @@
       "repo": "https://github.com/impress/impress.js",
       "head": "b44b9694b41fd2c076c3d1ad7a0c3e0cea9eb262",
       "commits": 424,
+      "oddities": [
+        "The Apology"
+      ],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -831,6 +841,7 @@
       "repo": "https://github.com/denysdovhan/wtfjs",
       "head": "a2c83226a15890004758971264211f116fff367a",
       "commits": 445,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -941,6 +952,7 @@
       "repo": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way",
       "head": "fc6c538e5d833fc16f4ff99a36267c171fb84550",
       "commits": 356,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -1051,6 +1063,7 @@
       "repo": "https://github.com/alan2207/bulletproof-react",
       "head": "9506629ed003a561c6627735480cce4994244bb4",
       "commits": 271,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -1185,6 +1198,9 @@
       "repo": "https://github.com/zenorocha/clipboard.js",
       "head": "899378dee9681dcf4cb3d702c23a3f3cd9f473d8",
       "commits": 396,
+      "oddities": [
+        "The Great Disappearance"
+      ],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -1290,6 +1306,7 @@
       "repo": "https://github.com/mckaywrigley/chatbot-ui",
       "head": "81328b61d2a4ab597a7a057be70e785cf756d9f8",
       "commits": 209,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -1378,6 +1395,9 @@
       "repo": "https://github.com/AMAI-GmbH/AI-Expert-Roadmap",
       "head": "a4c66c2670d9004385ed0faa4fb2a729aa6b18d4",
       "commits": 71,
+      "oddities": [
+        "The Great Disappearance"
+      ],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -1471,6 +1491,7 @@
       "repo": "https://github.com/VincentGarreau/particles.js",
       "head": "d01286d6dcd61f497d07cc62bd48e692f6508ad5",
       "commits": 235,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -1581,6 +1602,7 @@
       "repo": "https://github.com/elsewhencode/project-guidelines",
       "head": "87c9014ec4f96f8469984538ec5c6601e6f09e7e",
       "commits": 170,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -1674,6 +1696,9 @@
       "repo": "https://github.com/firecrawl/open-lovable",
       "head": "806b8072f28afea11fa2b028cac1449eff74c511",
       "commits": 61,
+      "oddities": [
+        "The Great Disappearance"
+      ],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -1784,6 +1809,9 @@
       "repo": "https://github.com/virattt/dexter",
       "head": "534f6be455523c5926eba72bdaf4f914555be5c9",
       "commits": 498,
+      "oddities": [
+        "Christmas Miracle"
+      ],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -1901,6 +1929,7 @@
       "repo": "https://github.com/michalsnik/aos",
       "head": "329fb34f777034345f4d3f4def4dc3bcc300cc2e",
       "commits": 259,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -2011,6 +2040,7 @@
       "repo": "https://github.com/Advanced-Frontend/Daily-Interview-Question",
       "head": "46a268536dc0918c2dd466d1b8421f78f4d99c0d",
       "commits": 252,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -2121,6 +2151,9 @@
       "repo": "https://github.com/rstacruz/nprogress",
       "head": "e1a8b7fb6e059085df5f83c45d3c2308a147ca18",
       "commits": 209,
+      "oddities": [
+        "Christmas Miracle"
+      ],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -2243,6 +2276,7 @@
       "repo": "https://github.com/toon-format/toon",
       "head": "7c9067d07fda1d12269605bd187ffe523662de32",
       "commits": 523,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -2348,6 +2382,9 @@
       "repo": "https://github.com/louislam/dockge",
       "head": "0329dabb5003f206d4fd9f7403a6af26d7138497",
       "commits": 371,
+      "oddities": [
+        "Christmas Miracle"
+      ],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -2451,13 +2488,14 @@
         "The Ritual",
         "Resurrection"
       ],
-      "stars": 25076,
+      "stars": 25078,
       "language": "TypeScript"
     },
     {
       "repo": "https://github.com/tailwindlabs/heroicons",
       "head": "616b7a4dbbf3d011760af8066262cd5c6b3868f3",
       "commits": 233,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -2580,6 +2618,7 @@
       "repo": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation",
       "head": "1f04534b8d12f1bb5977cc683caceb7d1f393033",
       "commits": 467,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -2714,6 +2753,9 @@
       "repo": "https://github.com/chalk/chalk",
       "head": "96a79b9fd859b1d0b9e2d2a6ea53803262f22a7f",
       "commits": 381,
+      "oddities": [
+        "Christmas Miracle"
+      ],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -2824,6 +2866,9 @@
       "repo": "https://github.com/bilibili/flv.js",
       "head": "42343088f22619cf014a057b3878fe3d320016a6",
       "commits": 431,
+      "oddities": [
+        "Christmas Miracle"
+      ],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -2929,6 +2974,9 @@
       "repo": "https://github.com/typicode/lowdb",
       "head": "6a6a4398d6c9ee72459491d89c81b818fc26e949",
       "commits": 558,
+      "oddities": [
+        "Christmas Miracle"
+      ],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -3051,6 +3099,7 @@
       "repo": "https://github.com/localtunnel/localtunnel",
       "head": "decafd5c0fce195e7901b159d22e3e4a447958c7",
       "commits": 169,
+      "oddities": [],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
@@ -3161,6 +3210,9 @@
       "repo": "https://github.com/winfunc/opcode",
       "head": "c24004d3bbc910bd30b49d402daec254dac26ab2",
       "commits": 220,
+      "oddities": [
+        "The Great Disappearance"
+      ],
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [

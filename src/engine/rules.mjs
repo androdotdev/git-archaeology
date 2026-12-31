@@ -1,3 +1,4 @@
+import { oddities } from "./journal.mjs";
 export function excavate(repo, rows, truncated = false) {
   const a = rows
     .map((c) => ({
@@ -171,6 +172,7 @@ export function excavate(repo, rows, truncated = false) {
     repo,
     head: rows[0].oid,
     commits: a.length,
+    oddities: oddities(a),
     truncated,
     scope: truncated
       ? "Scanned sample only"

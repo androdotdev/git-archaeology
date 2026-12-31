@@ -769,3 +769,35 @@ body:has(.swing) * {
     line-height: 1.6;
   }
 }
+.mineral {
+  position: relative;
+  line-height: 0;
+}
+.mineral canvas {
+  position: absolute;
+  pointer-events: none;
+  width: 210%;
+  height: 210%;
+  left: -55%;
+  top: -55%;
+  filter: drop-shadow(0 13px 10px #0a04187a);
+}
+.mineral:has(canvas:not([hidden])) .block {
+  visibility: hidden;
+}
+body:has(.mineral canvas:not([hidden])) .results[inert] {
+  cursor: none;
+}
+body:has(.mineral) {
+  overflow-x: clip;
+}
+.model-credit {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #b9adc5;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.model-credit a {
+  font: inherit;
+}

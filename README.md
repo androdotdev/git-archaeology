@@ -52,3 +52,13 @@ The home page deals six repos at a time. Shuffle cycles through 30 before repeat
 Selection uses GitHub star order among public, non-archived JavaScript or TypeScript repos under 5,000 KB with over 10,000 stars, 50–600 reachable commits and at least five finds. The generator scans up to 20 search pages with a conservative budget of 650 estimated history pages. Unchanged commit SHAs reuse reports.
 
 To refresh manually, set GITHUB_TOKEN in the shell or use a local GitHub login and run `npm run refresh:popular`. After changing detection rules, use `npm run refresh:popular -- --force` and commit the new snapshot.
+
+## Artwork credit
+
+["Minecraft Block Assets"](https://skfb.ly/oqTqH) by Mehdi Mirzaie is licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). The original GLB is unchanged. The app separates, centers, remaps the east face texture, rotates, lights and animates its blocks. See the [numbered block index](docs/block-index.jpg) to choose other grid IDs in src/scene.js.
+
+## Playing and testing
+
+Daily mystery gives five repo choices and reveals another clue after each miss. The journal records finds on reaching bedrock, including secret combinations. XP and guesses are stored locally in this browser. The five original saved demos predate the extra commit checks. Popular and live digs support the new rules.
+
+The 3D scene loads on demand and keeps a lightweight SVG fallback. Run `npm run test:3d` against the local Vite server for all five WebGL layers. The regular smoke test exercises the fallback.

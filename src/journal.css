@@ -1,0 +1,218 @@
+dialog .journal button,
+dialog .daily button {
+  float: none;
+}
+.journal,
+.daily {
+  margin-top: 18px;
+}
+.passport,
+.numbers,
+.tabs,
+.album,
+.bonus > div,
+.cluelist > div,
+.prediction > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.passport {
+  border: 1px solid #785338;
+  border-radius: 9px;
+  background: linear-gradient(120deg, #493029, #241629);
+  padding: 14px;
+}
+.passport svg {
+  color: var(--gold);
+  width: 32px;
+  height: 32px;
+}
+.passport strong {
+  margin-left: auto;
+  color: var(--gold);
+  white-space: nowrap;
+}
+.passport small,
+.daily small {
+  font-size: 10px;
+}
+.passport h3 {
+  font-size: 29px;
+}
+.numbers {
+  justify-content: space-around;
+  margin: 16px 0;
+  text-align: center;
+  color: #ccbdd6;
+  font-size: 12px;
+}
+.numbers b {
+  display: block;
+  color: #fff2db;
+  font: 28px "Jersey 10";
+}
+.tabs {
+  gap: 0;
+  border-bottom: 1px solid #533957;
+}
+.tabs button {
+  flex: 1;
+  border-bottom: 2px solid transparent;
+  font-size: 14px;
+  padding: 10px 0;
+}
+.tabs [aria-pressed="true"] {
+  color: var(--gold);
+  border-color: currentColor;
+}
+.album {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  margin: 16px 0;
+}
+.album button {
+  position: relative;
+  aspect-ratio: 1;
+  min-width: 0;
+  background: #120b1b;
+  border: 1px solid #533957;
+  border-radius: 6px;
+  color: #db98ff;
+}
+.album [aria-pressed="true"],
+.album button:hover {
+  border-color: var(--gold);
+}
+.album .unknown > :first-child {
+  filter: brightness(0.22) grayscale(1);
+}
+.album .unknown svg:last-child {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  color: #cdb6d8;
+}
+.hint,
+.cluelist > div,
+.bonus > div {
+  background: #140f20;
+  border-radius: 7px;
+  padding: 12px;
+  font-size: 14px;
+  color: #d3c5dd;
+  overflow-wrap: anywhere;
+}
+.hint b,
+.bonus b,
+.cluelist b,
+.prediction summary,
+.daily .copy {
+  color: var(--gold);
+}
+.journal p,
+.prediction,
+.bonus > div {
+  font-size: 13px;
+}
+.daily .option,
+.prediction button {
+  background: #30203d;
+  padding: 9px;
+  border-radius: 6px;
+  border: 1px solid #573969;
+  overflow-wrap: anywhere;
+}
+.daily button {
+  width: 100%;
+  margin: 7px 0;
+}
+.daily .option:disabled {
+  text-decoration: line-through;
+}
+.cluelist > div,
+.bonus > div {
+  margin: 6px 0;
+  text-align: left;
+}
+.cluelist .sprite {
+  width: 52px;
+  flex: none;
+}
+.daily h3 {
+  font-size: 27px;
+  overflow-wrap: anywhere;
+  margin: 20px 0;
+}
+.daily .copy {
+  padding: 10px;
+}
+.bonus {
+  margin: 18px 0;
+}
+.bonus svg {
+  color: #dba2ff;
+}
+.prediction {
+  margin: 12px auto;
+  max-width: 400px;
+}
+.prediction > div {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.prediction summary {
+  padding: 8px;
+}
+.daily-link {
+  color: var(--gold);
+}
+body.cursed .hero,
+body.cursed .block,
+body.cursed .sprite {
+  filter: hue-rotate(110deg);
+}
+@media (max-width: 500px) {
+  dialog:has(.journal, .daily) {
+    padding: 18px;
+  }
+  nav .logo {
+    font-size: 23px;
+  }
+  nav:has(.daily-link) {
+    gap: 9px;
+  }
+}
+.aside {
+  font-size: 13px;
+  color: #d5badc;
+  max-width: 100%;
+}
+@media (max-width: 960px) {
+  nav:has(.daily-link) {
+    gap: 12px;
+  }
+  nav:has(.daily-link) button:not(.logo) {
+    font-size: 0;
+    gap: 0;
+  }
+}
+@media (max-width: 390px) {
+  nav:has(.daily-link) {
+    width: 96%;
+    gap: 7px;
+  }
+  nav:has(.daily-link) .logo {
+    font-size: 21px;
+    gap: 4px;
+  }
+}
+.extra-clue {
+  color: #ffca75;
+  margin-top: 5px;
+}
+dialog:has(.daily, .journal) {
+  scrollbar-color: #664363 #1c1428;
+  scrollbar-width: thin;
+}

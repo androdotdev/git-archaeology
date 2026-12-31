@@ -55,7 +55,7 @@ export async function onRequestGet({ request, env }) {
       rows.push(...h.nodes);
       if (!key) {
         ref = rows[0].oid;
-        key = "v1:" + slug.toLowerCase() + ":" + ref;
+        key = "v2:" + slug.toLowerCase() + ":" + ref;
         const cached = await env.DIGS?.get(key, "json");
         if (cached) return Response.json(cached);
       }

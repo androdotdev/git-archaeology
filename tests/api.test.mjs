@@ -14,7 +14,7 @@ test("public HEAD cache avoids a second page and never serves private repos", as
   let hidden = false;
   const DIGS = {
     get: async (key) => {
-      assert.equal(key, "v1:org/repo:abc");
+      assert.equal(key, "v2:org/repo:abc");
       return { head: "abc" };
     },
   };

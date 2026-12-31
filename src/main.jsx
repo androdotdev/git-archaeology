@@ -1,3 +1,7 @@
+import { MiningBlock } from "./MiningBlock.jsx";
+import { Daily, Journal, Prediction, Bonus, useJournal } from "./Journal.jsx";
+import { collect } from "./engine/journal.mjs";
+import { CalendarSearch, NotebookTabs } from "lucide-react";
 import { normalizeRepo, indexReports, nextSix, shuffle } from "./catalog.mjs";
 import popular from "./data/popular.json";
 import { Star, Flame, Shuffle } from "lucide-react";
@@ -130,7 +134,29 @@ function Block({ level, hits }) {
     </svg>
   );
 }
+const fieldNotes = [
+  "The first draft needed its own zip code.",
+  "Our carbon dating equipment went into sleep mode.",
+  "Reports of this repo’s death were premature.",
+  "The scroll wheel has requested a break.",
+  "The deletion speaks for itself.",
+  "Several cups of coffee were found at the scene.",
+  "The local dialect has a familiar ring to it.",
+  "One footprint. No forwarding address.",
+  "Please leave the timeline as you found it.",
+  "Historians dispute the meaning of “final”.",
+];
 function App() {
+  const [book, update] = useJournal();
+  const taps = useRef(0);
+  function home() {
+    if (++taps.current === 7) {
+      document.body.classList.toggle("cursed");
+      taps.current = 0;
+    }
+    start();
+  }
+
   const [deck, deal] = useState(() => ({
     list: shuffle(popular.reports),
     offset: 0,
@@ -237,7 +263,10 @@ function App() {
       flushSync(() => {
         setLevel(n);
         strike(0);
-        if (n === finds.length) reveal(n);
+        if (n === finds.length) {
+          reveal(n);
+          update(collect(book, data));
+        }
       });
       if (animate) await travel(report.current, direction, true);
     } finally {
@@ -249,15 +278,24 @@ function App() {
     const id = epoch.current;
     if (sound) prepareSound();
     const block = report.current.querySelector(".block");
-    const delay = swing(block, level < 2);
+    const model = block.parentElement.querySelector("canvas")?.scene;
+    const delay = model
+      ? calm()
+        ? 0
+        : model.swing()
+      : swing(block, level < 2);
     lock(true);
     try {
       if (delay) await new Promise((resolve) => setTimeout(resolve, delay));
       if (id !== epoch.current) return;
       if (sound) hitSound(level, hits);
-      impact(block, hits === 2, level === 0);
+      if (model) model.strike(hits + 1, calm());
+      else impact(block, hits === 2, level === 0);
       if (hits === 2) {
-        if (!calm()) await new Promise((resolve) => setTimeout(resolve, 330));
+        if (!calm())
+          await new Promise((resolve) =>
+            setTimeout(resolve, model ? 540 : 330),
+          );
         if (id !== epoch.current) return;
         reveal(level + 1);
         strike(0);
@@ -270,14 +308,29 @@ function App() {
     <>
       <header>
         <nav>
-          <button className="logo" onClick={() => start()}>
+          <button className="logo" onClick={home}>
             <Pickaxe /> Git Archaeology
           </button>
           <span />
-          <button onClick={() => info("Field guide")}>
+          <button
+            className="daily-link"
+            disabled={busy || moving}
+            onClick={() => info("Daily mystery")}
+            title="Daily mystery"
+          >
+            <CalendarSearch /> Daily mystery
+          </button>
+          <button
+            disabled={moving}
+            onClick={() => info("Field journal")}
+            title="Field journal"
+          >
+            <NotebookTabs /> Journal
+          </button>
+          <button title="Field guide" onClick={() => info("Field guide")}>
             <BookOpen /> Field guide
           </button>
-          <button onClick={() => info("How to play")}>
+          <button title="How to play" onClick={() => info("How to play")}>
             <HelpCircle /> How to play
           </button>
         </nav>
@@ -476,6 +529,7 @@ function App() {
                     </div>
                   ))}
                 </div>
+                <Bonus data={data} />
                 <p>
                   Bedrock · {finds.length} top finds of {data.finds.length}
                 </p>
@@ -526,6 +580,14 @@ function App() {
                       <Icon i={i} />
                       <h3>{f.card}</h3>
                       <p>{f.story}</p>
+                      <Prediction
+                        book={book}
+                        update={update}
+                        data={data}
+                        find={f}
+                        opened
+                      />
+                      <i className="aside">{fieldNotes[i]}</i>
                       <div className="proof">
                         {f.evidence.map((e) => (
                           <a
@@ -547,7 +609,9 @@ function App() {
                       onClick={mine}
                       aria-label="Strike block"
                     >
-                      <Block level={level} hits={hits} />
+                      <MiningBlock level={level} hits={hits}>
+                        <Block level={level} hits={hits} />
+                      </MiningBlock>
                       <p>
                         {
                           [
@@ -560,6 +624,15 @@ function App() {
                     </button>
                   )}
                 </div>
+                {level >= opened && (
+                  <Prediction
+                    key={f.card}
+                    book={book}
+                    update={update}
+                    data={data}
+                    find={f}
+                  />
+                )}
               </>
             )}
           </div>
@@ -619,7 +692,21 @@ function App() {
           <X />
         </button>
         <h2>{panel}</h2>
-        {panel === "How to play" ? (
+        {panel === "Field journal" ? (
+          <Journal book={book} names={names} clues={clues} Icon={Icon} />
+        ) : panel === "Daily mystery" ? (
+          <Daily
+            book={book}
+            update={update}
+            Icon={Icon}
+            names={names}
+            reports={popular.reports}
+            play={(d) => {
+              modal.current.close();
+              start(d, true);
+            }}
+          />
+        ) : panel === "How to play" ? (
           <p>
             Paste a public GitHub URL or pick a saved dig. Strike each block
             three times to reveal one artifact. Dig deeper for the next find or
@@ -627,7 +714,10 @@ function App() {
             patterns across all finds, giving distinctive habits more weight
             than commit size or gaps. At bedrock, select any find to review it.
             Follow the commit links for proof, then save your pack as an image.
-            Rarity uses rule scores. Large repos cover up to 3,000 commits.
+            Use Guess before reveal for optional XP. Your Journal records
+            discoveries at bedrock. Try Daily mystery to identify a hidden
+            repository from its clues. Rarity uses rule scores. Large repos
+            cover up to 3,000 commits.
           </p>
         ) : (
           names.map((name, i) =>
@@ -642,6 +732,14 @@ function App() {
               </div>
             ) : null,
           )
+        )}
+        {panel === "How to play" && (
+          <p className="model-credit">
+            <a href="https://skfb.ly/oqTqH">Minecraft Block Assets</a> by Mehdi
+            Mirzaie ·{" "}
+            <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+            . Blocks separated, reoriented and animated for Git Archaeology.
+          </p>
         )}
       </dialog>
     </>
