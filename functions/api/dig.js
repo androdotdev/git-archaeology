@@ -1,4 +1,4 @@
-import { excavate } from "../../engine/rules.mjs";
+import { excavate } from "../../src/engine/rules.mjs";
 const query = `query($owner:String!,$name:String!,$ref:String!,$cursor:String){
  repository(owner:$owner,name:$name){isPrivate object(expression:$ref){... on Commit{
  history(first:100,after:$cursor){pageInfo{hasNextPage endCursor}

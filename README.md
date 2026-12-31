@@ -40,6 +40,6 @@ Use `npm run pages:dev` to build and preview with the Cloudflare runtime. For a 
 ## Data and scope
 
 - **src/** contains the React app, sound, motion and saved reports.
-- **engine/** scores discoveries and assigns playful repository personalities. Scores reflect rule weights, not measured probabilities.
+- **src/engine/** scores discoveries and assigns playful repository personalities. Scores reflect rule weights, not measured probabilities.
 - **functions/api/dig.js** reads the default branch via GitHub GraphQL, 100 commits per page pinned to a SHA. Histories beyond 3,000 commits are marked partial and omit Big Bang and Lone Visitor.
 - **scripts/popular.mjs** refreshes the bundled popular reports with `npm run refresh:popular`. It searches by stars for public, non-archived JavaScript or TypeScript repos under 5,000 KB with over 10,000 stars. Among the first 40 it selects three with 50–1,200 commits and at least five finds. Set GITHUB_TOKEN in the shell or use a local GitHub login. Unchanged heads reuse the previous report. Use `npm run refresh:popular -- --force` after changing rules. Commit the refreshed snapshot before rebuilding.

@@ -1,6 +1,6 @@
 import popular from "./data/popular.json";
 import { Star, Flame } from "lucide-react";
-import { personality } from "../engine/personality.mjs";
+import { personality } from "./engine/personality.mjs";
 import { prepareSound, hitSound, silence } from "./sound.js";
 import { swing } from "./motion.js";
 import { Volume2, VolumeX } from "lucide-react";
