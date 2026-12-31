@@ -9,48 +9,26 @@ const previous = await readFile(target, "utf8")
 const token =
   process.env.GITHUB_TOKEN ||
   execFileSync("gh", ["auth", "token"], { encoding: "utf8" }).trim();
-const query = `query($search:String!){
- search(query:$search,type:REPOSITORY,first:40){
+const query = `query($search:String!, $cursor:String){
+ search(query:$search,type:REPOSITORY,first:40,after:$cursor){
+ pageInfo{hasNextPage endCursor}
  nodes{... on Repository{nameWithOwner stargazerCount isPrivate primaryLanguage{name}
  defaultBranchRef{target{... on Commit{oid history(first:1){totalCount}}}}
  }}
  }}`;
-const response = await fetch("https://api.github.com/graphql", {
-  method: "POST",
-  headers: {
-    Authorization: "Bearer " + token,
-    "User-Agent": "git-archaeology",
-  },
-  body: JSON.stringify({
-    query,
-    variables: {
-      search:
-        "is:public archived:false fork:false stars:>10000 size:<5000 language:JavaScript language:TypeScript sort:stars-desc",
-    },
-  }),
-});
-const payload = await response.json();
-const candidates = payload.data?.search?.nodes;
-if (!candidates)
-  throw Error(payload.errors?.[0]?.message || "GitHub search unavailable");
-const reports = [];
-for (const repo of candidates) {
-  const head = repo?.defaultBranchRef?.target;
-  if (
-    !head ||
-    repo.isPrivate ||
-    head.history.totalCount > 1200 ||
-    head.history.totalCount < 50
-  )
-    continue;
+const reports = [],
+  seen = new Set();
+const count = 30;
+let cursor,
+  budget = 650;
+async function excavateCandidate(repo) {
   const slug = repo.nameWithOwner;
   const url = "https://github.com/" + slug;
-  const old = previous?.reports.find(
+  const head = repo.defaultBranchRef.target;
+  let report = previous?.reports.find(
     (x) => x.repo === url && x.head === head.oid,
   );
-  let report = old;
   if (!report || process.argv.includes("--force")) {
-    console.log("Excavating", slug, head.history.totalCount);
     const r = await onRequestGet({
       request: new Request(
         "https://localhost/api/dig?repo=" + encodeURIComponent(slug),
@@ -59,19 +37,68 @@ for (const repo of candidates) {
     });
     if (!r.ok) {
       console.warn(slug, r.status);
-      continue;
+      return;
     }
     report = await r.json();
   }
-  if (report.truncated || report.finds.length < 5) continue;
-  reports.push({
+  if (report.truncated || report.finds.length < 5) return;
+  return {
     ...report,
     stars: repo.stargazerCount,
     language: repo.primaryLanguage?.name,
-  });
-  if (reports.length === 3) break;
+  };
 }
-if (reports.length !== 3)
+for (let page = 0; page < 20 && reports.length < count; page++) {
+  const response = await fetch("https://api.github.com/graphql", {
+    method: "POST",
+    headers: {
+      Authorization: "Bearer " + token,
+      "User-Agent": "git-archaeology",
+    },
+    body: JSON.stringify({
+      query,
+      variables: {
+        cursor,
+        search:
+          "is:public archived:false fork:false stars:>10000 size:<5000 language:JavaScript language:TypeScript sort:stars-desc",
+      },
+    }),
+  });
+  const payload = await response.json();
+  const result = payload.data?.search;
+  if (!result)
+    throw Error(payload.errors?.[0]?.message || "GitHub search unavailable");
+  const candidates = result.nodes.filter((repo) => {
+    const n = repo?.defaultBranchRef?.target?.history?.totalCount;
+    if (
+      !n ||
+      repo.isPrivate ||
+      n > 600 ||
+      n < 50 ||
+      seen.has(repo.nameWithOwner)
+    )
+      return false;
+    seen.add(repo.nameWithOwner);
+    return true;
+  });
+  for (let j = 0; j < candidates.length && reports.length < count;) {
+    const group = candidates.slice(j, j + Math.min(4, count - reports.length));
+    j += group.length;
+    for (const repo of group)
+      budget -= Math.ceil(
+        repo.defaultBranchRef.target.history.totalCount / 100,
+      );
+    if (budget < 0)
+      throw Error("Scan budget reached. Keeping previous snapshot.");
+    reports.push(
+      ...(await Promise.all(group.map(excavateCandidate))).filter(Boolean),
+    );
+    console.log("Ready", reports.length, "of", count);
+  }
+  if (!result.pageInfo.hasNextPage) break;
+  cursor = result.pageInfo.endCursor;
+}
+if (reports.length !== count)
   throw Error("Incomplete selection. Retaining existing snapshot.");
 const temp = new URL("popular.tmp", target);
 await writeFile(
@@ -80,7 +107,3 @@ await writeFile(
     "\n",
 );
 await rename(temp, target);
-console.log(
-  "Popular digs:",
-  reports.map((r) => r.repo),
-);

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T11:15:32.330Z",
+  "checkedAt": "2026-12-31T12:11:40.591Z",
   "reports": [
     {
       "repo": "https://github.com/ryanmcdermott/clean-code-javascript",
@@ -120,7 +120,7 @@
         "Ice Age",
         "The Ritual"
       ],
-      "stars": 94635,
+      "stars": 94636,
       "language": "JavaScript"
     },
     {
@@ -208,129 +208,315 @@
         "Ice Age",
         "Lone Visitor"
       ],
-      "stars": 91464,
+      "stars": 91470,
       "language": "JavaScript"
     },
     {
-      "repo": "https://github.com/typicode/json-server",
-      "head": "e1c0e35969caf72df65f6f5e394b366d3c81fca9",
-      "commits": 1044,
+      "repo": "https://github.com/resume/resume.github.com",
+      "head": "f5990756495bfd6d86495733bfb238c96771cbbf",
+      "commits": 263,
       "truncated": false,
       "scope": "Default branch reachable history",
       "finds": [
         {
-          "card": "Silent Assassin",
-          "score": 98,
-          "story": "1020 lines deleted. The commit title was “Update”.",
-          "evidence": [
-            {
-              "title": "Update",
-              "date": "2017-08-02T18:22:16Z",
-              "url": "https://github.com/typicode/json-server/commit/6a6a08f27f33dcbd2f2bb27a2ab44c654045b38a"
-            }
-          ]
-        },
-        {
-          "card": "The Ritual",
-          "score": 98,
-          "story": "“Update README.md” appears 202 times. A traditional local greeting.",
-          "evidence": [
-            {
-              "title": "Update README.md",
-              "date": "2013-11-30T14:00:51Z",
-              "url": "https://github.com/typicode/json-server/commit/8a7460524dd413d45d7de25d2093ac6cd8678579"
-            },
-            {
-              "title": "Update README.md",
-              "date": "2025-03-31T11:11:50Z",
-              "url": "https://github.com/typicode/json-server/commit/6d38bc118c53d02dd9ece9d70afdd53800dc6776"
-            }
-          ]
-        },
-        {
           "card": "The Mammoth",
           "score": 95,
-          "story": "29946 lines changed in one commit. The median was 4.",
+          "story": "1392 lines changed in one commit. The median was 4.",
           "evidence": [
             {
-              "title": "V1 (#1468)",
-              "date": "2024-01-02T01:44:13Z",
-              "url": "https://github.com/typicode/json-server/commit/ef141aa530c101698eab44a0eca533e793888609"
+              "title": "The initial github resumes repository",
+              "date": "2011-02-06T14:36:30Z",
+              "url": "https://github.com/resume/resume.github.com/commit/47aba3b380459c07967b4f38c9e77fbe42be07a6"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 94,
+          "story": "18 commits in 58 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Opting out",
+              "date": "2013-11-19T13:57:22Z",
+              "url": "https://github.com/resume/resume.github.com/commit/55a8b5cd54a8eff59d6830c5fa53c2088e41c35e"
+            },
+            {
+              "title": "Merge pull request #86 from resume/optouts",
+              "date": "2013-11-19T14:54:59Z",
+              "url": "https://github.com/resume/resume.github.com/commit/d3a7e2f8790c5433828b2863fffaa041e0f7dced"
             }
           ]
         },
         {
           "card": "Ice Age",
           "score": 90,
-          "story": "268 days between commits. The dust had time to settle.",
+          "story": "419 days between commits. The dust had time to settle.",
           "evidence": [
             {
-              "title": "1.0.0-beta.15 (#1739)",
-              "date": "2026-03-23T19:39:28Z",
-              "url": "https://github.com/typicode/json-server/commit/89a34a44b7a6a5311dc84f3b8a1b8b45c0905aea"
+              "title": "replace tabs with spaces, added a missing </div>",
+              "date": "2013-12-18T03:18:28Z",
+              "url": "https://github.com/resume/resume.github.com/commit/e9634654bba1d2eec01cd417b3dc9de7420b0cce"
             },
             {
-              "title": "README: link to the v2 release candidate (#1793)",
-              "date": "2026-12-17T00:30:12Z",
-              "url": "https://github.com/typicode/json-server/commit/7c75c9f8b7ddcb96049149f2c96547330d550538"
+              "title": "Fix Grammar in README.markdown",
+              "date": "2015-02-10T06:12:29Z",
+              "url": "https://github.com/resume/resume.github.com/commit/20319d55e403742def5e6e5b23ffdc33065b0867"
             }
           ]
         },
         {
           "card": "Big Bang",
           "score": 85,
-          "story": "The first draft arrived with 1091 lines. Very minimalist.",
+          "story": "The first draft arrived with 1392 lines. Very minimalist.",
           "evidence": [
             {
-              "title": "First commit",
-              "date": "2013-11-30T13:42:14Z",
-              "url": "https://github.com/typicode/json-server/commit/b8915e7bb84b54fac23572b358a9f8448434b577"
-            }
-          ]
-        },
-        {
-          "card": "Panic Hour",
-          "score": 75,
-          "story": "11 commits in 52 minutes. Archaeologists suspect coffee.",
-          "evidence": [
-            {
-              "title": "Update more dependencies",
-              "date": "2017-11-02T20:28:44Z",
-              "url": "https://github.com/typicode/json-server/commit/f6829fba8d065c3e4d50e5b90096e5ac6d93c898"
-            },
-            {
-              "title": "0.12.1",
-              "date": "2017-11-02T21:19:49Z",
-              "url": "https://github.com/typicode/json-server/commit/dfbfd56511f7ea2decb8bfefe3b6e1b36a9b6a88"
+              "title": "The initial github resumes repository",
+              "date": "2011-02-06T14:36:30Z",
+              "url": "https://github.com/resume/resume.github.com/commit/47aba3b380459c07967b4f38c9e77fbe42be07a6"
             }
           ]
         },
         {
           "card": "Resurrection",
           "score": 72,
-          "story": "After 268 days, the first words were “README: link to the v2 release candidate (#1793)”.",
+          "story": "After 419 days, the first words were “Fix Grammar in README.markdown”.",
           "evidence": [
             {
-              "title": "1.0.0-beta.15 (#1739)",
-              "date": "2026-03-23T19:39:28Z",
-              "url": "https://github.com/typicode/json-server/commit/89a34a44b7a6a5311dc84f3b8a1b8b45c0905aea"
+              "title": "replace tabs with spaces, added a missing </div>",
+              "date": "2013-12-18T03:18:28Z",
+              "url": "https://github.com/resume/resume.github.com/commit/e9634654bba1d2eec01cd417b3dc9de7420b0cce"
             },
             {
-              "title": "README: link to the v2 release candidate (#1793)",
-              "date": "2026-12-17T00:30:12Z",
-              "url": "https://github.com/typicode/json-server/commit/7c75c9f8b7ddcb96049149f2c96547330d550538"
+              "title": "Fix Grammar in README.markdown",
+              "date": "2015-02-10T06:12:29Z",
+              "url": "https://github.com/resume/resume.github.com/commit/20319d55e403742def5e6e5b23ffdc33065b0867"
             }
           ]
         },
         {
           "card": "Lone Visitor",
           "score": 25,
-          "story": "@gberger left one non-merge commit. A single footprint.",
+          "story": "@paulca left one non-merge commit. A single footprint.",
           "evidence": [
             {
-              "title": "Update README.md, fixing examples with bad JSON",
-              "date": "2013-12-26T21:02:21Z",
-              "url": "https://github.com/typicode/json-server/commit/4f9f1fa9c8de1deae3f163d838f6a3dfe0ba09ec"
+              "title": "update job",
+              "date": "2011-02-06T17:20:39Z",
+              "url": "https://github.com/resume/resume.github.com/commit/138e06777faff480bf3562673cdc4c1dbc9c9454"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Panic Hour",
+        "Ice Age",
+        "Big Bang",
+        "Resurrection"
+      ],
+      "stars": 62893,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/NARKOZ/hacker-scripts",
+      "head": "b14a0a89bdf743c63ca4cc9cbcd866e050d7b3b0",
+      "commits": 150,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "713 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Merge pull request #132 from ww40/patch-1",
+              "date": "2017-05-09T13:53:55Z",
+              "url": "https://github.com/NARKOZ/hacker-scripts/commit/64f2d1b7dcbe20e7522cbbd96b5b092a5f08598c"
+            },
+            {
+              "title": "Clojure implementation (#174)",
+              "date": "2019-04-23T09:16:28Z",
+              "url": "https://github.com/NARKOZ/hacker-scripts/commit/166cae8079dd333235036dba5e9cb3a2240bbbd0"
+            }
+          ]
+        },
+        {
+          "card": "The Mammoth",
+          "score": 72,
+          "story": "434 lines changed in one commit. The median was 17.",
+          "evidence": [
+            {
+              "title": "Ported fucking_coffee to PHP. I'm not porting anymore.",
+              "date": "2015-11-26T17:13:35Z",
+              "url": "https://github.com/NARKOZ/hacker-scripts/commit/4688d523e8867e7527cdaf859c9cf71bae739a5c"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 713 days, the first words were “Clojure implementation (#174)”.",
+          "evidence": [
+            {
+              "title": "Merge pull request #132 from ww40/patch-1",
+              "date": "2017-05-09T13:53:55Z",
+              "url": "https://github.com/NARKOZ/hacker-scripts/commit/64f2d1b7dcbe20e7522cbbd96b5b092a5f08598c"
+            },
+            {
+              "title": "Clojure implementation (#174)",
+              "date": "2019-04-23T09:16:28Z",
+              "url": "https://github.com/NARKOZ/hacker-scripts/commit/166cae8079dd333235036dba5e9cb3a2240bbbd0"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 57,
+          "story": "5 commits in 15 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "initial commit",
+              "date": "2015-11-21T19:04:28Z",
+              "url": "https://github.com/NARKOZ/hacker-scripts/commit/32b01287497ac5645de02d206cf55a671becb984"
+            },
+            {
+              "title": "fix comments in README",
+              "date": "2015-11-21T19:18:55Z",
+              "url": "https://github.com/NARKOZ/hacker-scripts/commit/8869a094c9f8e1654cd3643649188bf2af7f3bf0"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@benjojo left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Fixed error in README",
+              "date": "2015-11-21T19:16:20Z",
+              "url": "https://github.com/NARKOZ/hacker-scripts/commit/3ee8cabcb69a86d32dbf4cc8c5e242ae3529b792"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "Ice Age",
+        "The Mammoth",
+        "Resurrection",
+        "Panic Hour",
+        "Lone Visitor"
+      ],
+      "stars": 49880,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/hmjz100/LinkSwift",
+      "head": "b93d7491005e036c31beaf73ef8db8cc4f66fba1",
+      "commits": 347,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "Silent Assassin",
+          "score": 98,
+          "story": "9648 lines deleted. The commit title was “优化：统一换行符”.",
+          "evidence": [
+            {
+              "title": "优化：统一换行符",
+              "date": "2026-10-17T09:13:48Z",
+              "url": "https://github.com/hmjz100/LinkSwift/commit/5b844cb9c6c18f23a9f24bb1554207ffa6c92997"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 98,
+          "story": "“Update README.md” appears 127 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "Update README.md",
+              "date": "2022-08-10T12:01:26Z",
+              "url": "https://github.com/hmjz100/LinkSwift/commit/6ac4217ffdc8c51d24b960df997278b7eb9cc63b"
+            },
+            {
+              "title": "Update README.md",
+              "date": "2026-12-29T00:41:22Z",
+              "url": "https://github.com/hmjz100/LinkSwift/commit/b93d7491005e036c31beaf73ef8db8cc4f66fba1"
+            }
+          ]
+        },
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "19296 lines changed in one commit. The median was 9.",
+          "evidence": [
+            {
+              "title": "优化：统一换行符",
+              "date": "2026-10-17T09:13:48Z",
+              "url": "https://github.com/hmjz100/LinkSwift/commit/5b844cb9c6c18f23a9f24bb1554207ffa6c92997"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 79,
+          "story": "159 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Update （改）网盘直链下载助手.user.js",
+              "date": "2022-10-05T11:39:21Z",
+              "url": "https://github.com/hmjz100/LinkSwift/commit/e2f40705e5fc1d3c4be9b706e265c9babbbd4df7"
+            },
+            {
+              "title": "Update （改）网盘直链下载助手.user.js",
+              "date": "2023-03-13T13:12:37Z",
+              "url": "https://github.com/hmjz100/LinkSwift/commit/24ca0573f66e84fbe4b837bd5fe050020bbc590c"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 159 days, the first words were “Update （改）网盘直链下载助手.user.js”.",
+          "evidence": [
+            {
+              "title": "Update （改）网盘直链下载助手.user.js",
+              "date": "2022-10-05T11:39:21Z",
+              "url": "https://github.com/hmjz100/LinkSwift/commit/e2f40705e5fc1d3c4be9b706e265c9babbbd4df7"
+            },
+            {
+              "title": "Update （改）网盘直链下载助手.user.js",
+              "date": "2023-03-13T13:12:37Z",
+              "url": "https://github.com/hmjz100/LinkSwift/commit/24ca0573f66e84fbe4b837bd5fe050020bbc590c"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 66,
+          "story": "8 commits in 7 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Initial commit",
+              "date": "2022-08-10T11:59:45Z",
+              "url": "https://github.com/hmjz100/LinkSwift/commit/fc43241de7bae17577730a248e5778bfb5729fd6"
+            },
+            {
+              "title": "Add files via upload",
+              "date": "2022-08-10T12:06:41Z",
+              "url": "https://github.com/hmjz100/LinkSwift/commit/a399ae5652efa4f7354df60e4dd17215aa5993d4"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@DeepslateQAQ left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "针对GreasyFork被墙问题进行临时修复",
+              "date": "2025-02-07T09:27:05Z",
+              "url": "https://github.com/hmjz100/LinkSwift/commit/236fe3e05de0975d6658292bd08ba23f29f31b79"
             }
           ]
         }
@@ -340,10 +526,2741 @@
         "The Ritual",
         "The Mammoth",
         "Ice Age",
+        "Resurrection"
+      ],
+      "stars": 44797,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+      "head": "80884d079b69e5abbf105125b2a2eb28c0dcbc6e",
+      "commits": 97,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 92,
+          "story": "4515 lines changed in one commit. The median was 26.",
+          "evidence": [
+            {
+              "title": "feat: add 20 working agents, community health files, README overhaul",
+              "date": "2026-06-06T09:15:45Z",
+              "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects/commit/14c8fed0fe69f1851a6ac6b8d7c362d7943b5c36"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 101 days, the first words were “docs: add industry-wise use case map with covered and wanted lists”.",
+          "evidence": [
+            {
+              "title": "feat: add PII sanitization agent for autonomous AI pipelines (#115)",
+              "date": "2026-07-27T05:40:40Z",
+              "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects/commit/9beeb721c2af551bacaab827a76bddaecaa0ca5e"
+            },
+            {
+              "title": "docs: add industry-wise use case map with covered and wanted lists",
+              "date": "2026-11-05T19:32:38Z",
+              "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects/commit/d52cfff14cca4f9fa95e3dad2e9d3573e2caf701"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 72,
+          "story": "10 commits in 3 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "docs: add Parallel Search MCP agent to Agno examples",
+              "date": "2026-11-24T10:28:00Z",
+              "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects/commit/c82e96c523befca0767c59248d612dfa05e97766"
+            },
+            {
+              "title": "fix: clean merge artifacts in Agno examples table",
+              "date": "2026-11-24T10:30:08Z",
+              "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects/commit/7cd42c7433e634d80caa22bea0a28fea1f52a623"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 65,
+          "story": "101 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "feat: add PII sanitization agent for autonomous AI pipelines (#115)",
+              "date": "2026-07-27T05:40:40Z",
+              "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects/commit/9beeb721c2af551bacaab827a76bddaecaa0ca5e"
+            },
+            {
+              "title": "docs: add industry-wise use case map with covered and wanted lists",
+              "date": "2026-11-05T19:32:38Z",
+              "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects/commit/d52cfff14cca4f9fa95e3dad2e9d3573e2caf701"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@harshhh28 left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "update readme.md",
+              "date": "2025-02-14T08:23:31Z",
+              "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects/commit/17f63be7620bd0e0956eda1b7c0bf1073a195efa"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Resurrection",
+        "Panic Hour",
+        "Ice Age",
+        "Lone Visitor"
+      ],
+      "stars": 41578,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/PatrickJS/awesome-cursorrules",
+      "head": "b044f956f021b6e8877f16781bcfc466a6a120e9",
+      "commits": 170,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "60661 lines changed in one commit. The median was 64.",
+          "evidence": [
+            {
+              "title": "Restructure rules: consolidate, rename, and clean files (#286)",
+              "date": "2026-05-13T10:10:12Z",
+              "url": "https://github.com/PatrickJS/awesome-cursorrules/commit/4467ad4534d406a714b926606d66fab36a98df8f"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 90,
+          "story": "16 commits in 20 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "feat: add cursorrules for Manifest (#116)",
+              "date": "2025-06-24T16:42:08Z",
+              "url": "https://github.com/PatrickJS/awesome-cursorrules/commit/e5b17d807828770477390005ec34302ed83f54ee"
+            },
+            {
+              "title": "fix: update directory naming convention to use PascalCase for Laravel…",
+              "date": "2025-06-24T17:01:33Z",
+              "url": "https://github.com/PatrickJS/awesome-cursorrules/commit/b65669a83cf6ad173d26c230c5edd304163454a3"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 87,
+          "story": "189 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "feat(python): prefer uv for Python dependency management; rename rule…",
+              "date": "2025-10-24T16:37:26Z",
+              "url": "https://github.com/PatrickJS/awesome-cursorrules/commit/fc2ce049c55b369b498eef396506a7a269a1b461"
+            },
+            {
+              "title": "fix: use relative link for Cursor Rules Pack v2, sort Mobile Developm…",
+              "date": "2026-05-02T05:54:49Z",
+              "url": "https://github.com/PatrickJS/awesome-cursorrules/commit/21ac2613de1621a5c14cef55f05267a2e0a0d4c7"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 189 days, the first words were “fix: use relative link for Cursor Rules Pack v2, sort Mobile Developm…”.",
+          "evidence": [
+            {
+              "title": "feat(python): prefer uv for Python dependency management; rename rule…",
+              "date": "2025-10-24T16:37:26Z",
+              "url": "https://github.com/PatrickJS/awesome-cursorrules/commit/fc2ce049c55b369b498eef396506a7a269a1b461"
+            },
+            {
+              "title": "fix: use relative link for Cursor Rules Pack v2, sort Mobile Developm…",
+              "date": "2026-05-02T05:54:49Z",
+              "url": "https://github.com/PatrickJS/awesome-cursorrules/commit/21ac2613de1621a5c14cef55f05267a2e0a0d4c7"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 67,
+          "story": "“Update README.md” appears 7 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "Update README.md",
+              "date": "2024-09-16T15:51:26Z",
+              "url": "https://github.com/PatrickJS/awesome-cursorrules/commit/8a3a3be713404c3daf8efde5278bed3c9b114b0a"
+            },
+            {
+              "title": "Update README.md",
+              "date": "2025-07-24T07:03:41Z",
+              "url": "https://github.com/PatrickJS/awesome-cursorrules/commit/02864e4eeee8c0bae86def01fa95a8264235d2c9"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@mike-grant left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Add new Directories section (#2)",
+              "date": "2024-09-19T05:56:14Z",
+              "url": "https://github.com/PatrickJS/awesome-cursorrules/commit/bb0424396a552010d9b9338c66dacd959e144706"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Panic Hour",
+        "Ice Age",
+        "Resurrection",
+        "The Ritual"
+      ],
+      "stars": 41280,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/impress/impress.js",
+      "head": "b44b9694b41fd2c076c3d1ad7a0c3e0cea9eb262",
+      "commits": 424,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "Resurrection",
+          "score": 99,
+          "story": "After 495 days, the first words were “Fix typos and improve clarity in GettingStarted.md”.",
+          "evidence": [
+            {
+              "title": "Fix typo in index.html",
+              "date": "2024-04-26T17:13:34Z",
+              "url": "https://github.com/impress/impress.js/commit/5da68e068691a7415aa4c6363ce0db22b40126dc"
+            },
+            {
+              "title": "Fix typos and improve clarity in GettingStarted.md",
+              "date": "2025-09-04T06:57:12Z",
+              "url": "https://github.com/impress/impress.js/commit/c95b93a48b5223ba8271fcfe43bda727f775356a"
+            }
+          ]
+        },
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "10682 lines changed in one commit. The median was 9.",
+          "evidence": [
+            {
+              "title": "Add relative move and rotate to rel plugin (#794)",
+              "date": "2022-04-24T18:37:50Z",
+              "url": "https://github.com/impress/impress.js/commit/629f7686f3b95900fc97bcd901cb4d564769c2ee"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "495 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Fix typo in index.html",
+              "date": "2024-04-26T17:13:34Z",
+              "url": "https://github.com/impress/impress.js/commit/5da68e068691a7415aa4c6363ce0db22b40126dc"
+            },
+            {
+              "title": "Fix typos and improve clarity in GettingStarted.md",
+              "date": "2025-09-04T06:57:12Z",
+              "url": "https://github.com/impress/impress.js/commit/c95b93a48b5223ba8271fcfe43bda727f775356a"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 87,
+          "story": "15 commits in 37 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Change hyperlinks to github.com/henrikingo/impress.js back to upstrea…",
+              "date": "2017-11-05T16:42:27Z",
+              "url": "https://github.com/impress/impress.js/commit/1946c5be55fe467948526db696acefaf1e7d4a8f"
+            },
+            {
+              "title": "Add example of a plugin capturing the impress:init event to plugin RE…",
+              "date": "2017-11-05T17:18:32Z",
+              "url": "https://github.com/impress/impress.js/commit/f7f217114ecf993391985f5fb2c67c3597b80ff8"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@jasondavies left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Fix typo: \"than\" -> \"then\".",
+              "date": "2011-12-31T12:59:34Z",
+              "url": "https://github.com/impress/impress.js/commit/59ef63227f90ecefe84697090832516ff55d3f71"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "Resurrection",
+        "The Mammoth",
+        "Ice Age",
+        "Panic Hour",
+        "Lone Visitor"
+      ],
+      "stars": 38144,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/denysdovhan/wtfjs",
+      "head": "a2c83226a15890004758971264211f116fff367a",
+      "commits": 445,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "25460 lines changed in one commit. The median was 12.",
+          "evidence": [
+            {
+              "title": "feat: Add semantic-release",
+              "date": "2021-02-03T14:55:35Z",
+              "url": "https://github.com/denysdovhan/wtfjs/commit/5505e025c54bc056f01efdbc5c5ba9d387fa4883"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 93,
+          "story": "17 commits in 53 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Merge pull request #32 from mars/patch-1",
+              "date": "2017-08-08T13:11:54Z",
+              "url": "https://github.com/denysdovhan/wtfjs/commit/056f81241bce1dee5de3880ee8a7ee893c125ce5"
+            },
+            {
+              "title": "Add 'Trailing commas in array' by @aemkei. Close #29",
+              "date": "2017-08-08T14:04:40Z",
+              "url": "https://github.com/denysdovhan/wtfjs/commit/2d7009bb82a421251e37e081bcfbf773ab0192c8"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "823 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "chore(deps-dev): bump husky from 8.0.1 to 8.0.2 (#293)",
+              "date": "2022-12-15T22:33:36Z",
+              "url": "https://github.com/denysdovhan/wtfjs/commit/6f832d987472b30e1e3ede82de22e517af69e40b"
+            },
+            {
+              "title": "Remove RU localization from the list (#333)",
+              "date": "2025-03-18T13:55:28Z",
+              "url": "https://github.com/denysdovhan/wtfjs/commit/e92b871953d04581d3e5b35e942a02c85031d662"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 823 days, the first words were “Remove RU localization from the list (#333)”.",
+          "evidence": [
+            {
+              "title": "chore(deps-dev): bump husky from 8.0.1 to 8.0.2 (#293)",
+              "date": "2022-12-15T22:33:36Z",
+              "url": "https://github.com/denysdovhan/wtfjs/commit/6f832d987472b30e1e3ede82de22e517af69e40b"
+            },
+            {
+              "title": "Remove RU localization from the list (#333)",
+              "date": "2025-03-18T13:55:28Z",
+              "url": "https://github.com/denysdovhan/wtfjs/commit/e92b871953d04581d3e5b35e942a02c85031d662"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 71,
+          "story": "“Update README-pl-pl.md” appears 11 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "Update README-pl-pl.md",
+              "date": "2020-06-12T20:44:14Z",
+              "url": "https://github.com/denysdovhan/wtfjs/commit/8502eebe4b3ad4827d725a5dc1e9e22d69e3a450"
+            },
+            {
+              "title": "Update README-pl-pl.md",
+              "date": "2020-10-24T11:30:26Z",
+              "url": "https://github.com/denysdovhan/wtfjs/commit/d07ff456ec075b815542053b26dbdab73c354bcc"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@anxolerd left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Fix typo: lenght -> length",
+              "date": "2017-07-28T17:25:38Z",
+              "url": "https://github.com/denysdovhan/wtfjs/commit/00e1320eba8f223efbca1bf75dd0d1ba8ff8a1eb"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Panic Hour",
+        "Ice Age",
+        "Resurrection",
+        "The Ritual"
+      ],
+      "stars": 37687,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way",
+      "head": "fc6c538e5d833fc16f4ff99a36267c171fb84550",
+      "commits": 356,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Ritual",
+          "score": 97,
+          "story": "“docs: update README.md [skip ci]” appears 37 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "docs: update README.md [skip ci]",
+              "date": "2021-01-24T14:13:07Z",
+              "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/commit/81806e253b40077dd841ad3c6cb6a45792b770a1"
+            },
+            {
+              "title": "docs: update README.md [skip ci]",
+              "date": "2021-01-24T17:54:32Z",
+              "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/commit/e1de5e8333df7e883b2cb917a2c694ebf32a794c"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 94,
+          "story": "98 commits in 44 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "docs: update README.md [skip ci]",
+              "date": "2021-01-24T17:10:50Z",
+              "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/commit/56f54b8a7ff52a0285e714468461dfcddd0d6a1d"
+            },
+            {
+              "title": "Merge pull request #124 from ryanhanwu/all-contributors/add-tianheg",
+              "date": "2021-01-24T17:54:41Z",
+              "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/commit/38ea4154f60bc36b2071e09b0c46b8a03ce55d2d"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "278 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Merge pull request #4 from cuter44/patch-1",
+              "date": "2015-10-05T15:51:04Z",
+              "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/commit/e5e3751c41b679f705d3b5520eca7ed0c7d248df"
+            },
+            {
+              "title": "Fix some Chinese translation",
+              "date": "2016-07-10T11:19:11Z",
+              "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/commit/cee4febd14fdce2dd8521092c96f28714782782a"
+            }
+          ]
+        },
+        {
+          "card": "The Mammoth",
+          "score": 89,
+          "story": "670 lines changed in one commit. The median was 5.",
+          "evidence": [
+            {
+              "title": "simplified README",
+              "date": "2015-07-06T04:55:52Z",
+              "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/commit/b9c7faacb80f5b6ff04b5465a1d0f4f2bdadf318"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 278 days, the first words were “Fix some Chinese translation”.",
+          "evidence": [
+            {
+              "title": "Merge pull request #4 from cuter44/patch-1",
+              "date": "2015-10-05T15:51:04Z",
+              "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/commit/e5e3751c41b679f705d3b5520eca7ed0c7d248df"
+            },
+            {
+              "title": "Fix some Chinese translation",
+              "date": "2016-07-10T11:19:11Z",
+              "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/commit/cee4febd14fdce2dd8521092c96f28714782782a"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@GoogleCodeExporter left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "initial commit",
+              "date": "2015-03-28T16:53:10Z",
+              "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/commit/46afd4b6b365ea2ceafb946aa1a077369f45c3b8"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Ritual",
+        "Panic Hour",
+        "Ice Age",
+        "The Mammoth",
+        "Resurrection"
+      ],
+      "stars": 36233,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/alan2207/bulletproof-react",
+      "head": "9506629ed003a561c6627735480cce4994244bb4",
+      "commits": 271,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "Silent Assassin",
+          "score": 98,
+          "story": "487 lines deleted. The commit title was “update”.",
+          "evidence": [
+            {
+              "title": "update",
+              "date": "2021-06-05T21:37:07Z",
+              "url": "https://github.com/alan2207/bulletproof-react/commit/4ac8414059efc0712021d055932b7ba6ffe15891"
+            }
+          ]
+        },
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "40500 lines changed in one commit. The median was 46.",
+          "evidence": [
+            {
+              "title": "Add nextjs app and pages version of the app (#198)",
+              "date": "2024-09-03T06:14:38Z",
+              "url": "https://github.com/alan2207/bulletproof-react/commit/10f330f95dff19ecbcd03122329fe3d8694c50e2"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 94,
+          "story": "32 commits in 18 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "validate env variables",
+              "date": "2024-05-14T06:37:10Z",
+              "url": "https://github.com/alan2207/bulletproof-react/commit/74c7612805506af4f40292b67a12051d62a7e440"
+            },
+            {
+              "title": "Merge pull request #152 from alan2207/dev",
+              "date": "2024-05-14T06:54:16Z",
+              "url": "https://github.com/alan2207/bulletproof-react/commit/17ad2a70e67a57015ef6d3913c09bfa3ded6e386"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "215 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Update README.md",
+              "date": "2025-09-14T08:04:50Z",
+              "url": "https://github.com/alan2207/bulletproof-react/commit/c66ea0618e65d751972116920aff53338e763447"
+            },
+            {
+              "title": "Remove duplicate paragraph in security.md - fixes #191Remove duplicat…",
+              "date": "2026-04-17T18:04:10Z",
+              "url": "https://github.com/alan2207/bulletproof-react/commit/e426d5380789bb3f06c2b55f59482c785772acfd"
+            }
+          ]
+        },
+        {
+          "card": "Big Bang",
+          "score": 85,
+          "story": "The first draft arrived with 11781 lines. Very minimalist.",
+          "evidence": [
+            {
+              "title": "Initialize project using Create React App",
+              "date": "2021-05-30T10:45:57Z",
+              "url": "https://github.com/alan2207/bulletproof-react/commit/cfd9e62f50bc011883245da52fc4db0ae6a8cf18"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 78,
+          "story": "“update docs” appears 18 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "update docs",
+              "date": "2021-06-12T18:57:06Z",
+              "url": "https://github.com/alan2207/bulletproof-react/commit/4f962052f3d9d97bd5f5ea31e66365765707e4a5"
+            },
+            {
+              "title": "update docs",
+              "date": "2024-05-19T13:49:07Z",
+              "url": "https://github.com/alan2207/bulletproof-react/commit/47d4255ed7cc53015655b7faa447ee4d7ad3d06a"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 215 days, the first words were “Remove duplicate paragraph in security.md - fixes #191Remove duplicat…”.",
+          "evidence": [
+            {
+              "title": "Update README.md",
+              "date": "2025-09-14T08:04:50Z",
+              "url": "https://github.com/alan2207/bulletproof-react/commit/c66ea0618e65d751972116920aff53338e763447"
+            },
+            {
+              "title": "Remove duplicate paragraph in security.md - fixes #191Remove duplicat…",
+              "date": "2026-04-17T18:04:10Z",
+              "url": "https://github.com/alan2207/bulletproof-react/commit/e426d5380789bb3f06c2b55f59482c785772acfd"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@colmtuite left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "typos",
+              "date": "2021-07-21T19:13:10Z",
+              "url": "https://github.com/alan2207/bulletproof-react/commit/f78eab7cfefc1ff2a576ac6deaa801a26222102b"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "Silent Assassin",
+        "The Mammoth",
+        "Panic Hour",
+        "Ice Age",
         "Big Bang"
       ],
-      "stars": 75750,
+      "stars": 36169,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "https://github.com/zenorocha/clipboard.js",
+      "head": "899378dee9681dcf4cb3d702c23a3f3cd9f473d8",
+      "commits": 396,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "Silent Assassin",
+          "score": 98,
+          "story": "509 lines deleted. The commit title was “2.0.5”.",
+          "evidence": [
+            {
+              "title": "2.0.5",
+              "date": "2020-03-04T02:20:40Z",
+              "url": "https://github.com/zenorocha/clipboard.js/commit/289389322e9673d72959224d13b884175470abe5"
+            }
+          ]
+        },
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "13532 lines changed in one commit. The median was 14.",
+          "evidence": [
+            {
+              "title": "chore(deps): add linter",
+              "date": "2021-02-13T12:47:15Z",
+              "url": "https://github.com/zenorocha/clipboard.js/commit/9f0e246f6499097d67681487e71e4facf1f962c4"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "253 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Update broken link to Primer Tooltops doc",
+              "date": "2019-04-18T21:23:49Z",
+              "url": "https://github.com/zenorocha/clipboard.js/commit/20f64d82d01c76c3a349d3916f135f8ce059c287"
+            },
+            {
+              "title": "HTTPS relevant links",
+              "date": "2019-12-27T23:56:29Z",
+              "url": "https://github.com/zenorocha/clipboard.js/commit/4c3a0868669f1336dd1a56d2450ef1982913bdab"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 253 days, the first words were “HTTPS relevant links”.",
+          "evidence": [
+            {
+              "title": "Update broken link to Primer Tooltops doc",
+              "date": "2019-04-18T21:23:49Z",
+              "url": "https://github.com/zenorocha/clipboard.js/commit/20f64d82d01c76c3a349d3916f135f8ce059c287"
+            },
+            {
+              "title": "HTTPS relevant links",
+              "date": "2019-12-27T23:56:29Z",
+              "url": "https://github.com/zenorocha/clipboard.js/commit/4c3a0868669f1336dd1a56d2450ef1982913bdab"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 72,
+          "story": "10 commits in 59 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Merge pull request #55 from jaydson/contributing",
+              "date": "2015-10-03T22:46:37Z",
+              "url": "https://github.com/zenorocha/clipboard.js/commit/e4de5068857a3fa82d633a95937cdf39860eb07f"
+            },
+            {
+              "title": "Renames \"initialize\" method to \"onClick\" #51",
+              "date": "2015-10-03T23:44:47Z",
+              "url": "https://github.com/zenorocha/clipboard.js/commit/cc9d562580efb3d0a33ecd5b8a83ed6ae9d884cf"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@yannickoo left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "fixes anchor links in readme file",
+              "date": "2015-09-29T08:23:37Z",
+              "url": "https://github.com/zenorocha/clipboard.js/commit/0102dd64532571c140a3344dfb18752acf412560"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "Silent Assassin",
+        "The Mammoth",
+        "Ice Age",
+        "Resurrection",
+        "Panic Hour"
+      ],
+      "stars": 34056,
       "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/mckaywrigley/chatbot-ui",
+      "head": "81328b61d2a4ab597a7a057be70e785cf756d9f8",
+      "commits": 209,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "34589 lines changed in one commit. The median was 24.",
+          "evidence": [
+            {
+              "title": "Initial commit",
+              "date": "2024-01-09T00:11:48Z",
+              "url": "https://github.com/mckaywrigley/chatbot-ui/commit/f4ec4df77f650fa650535c6b934d4a1775cf491a"
+            }
+          ]
+        },
+        {
+          "card": "Big Bang",
+          "score": 85,
+          "story": "The first draft arrived with 34589 lines. Very minimalist.",
+          "evidence": [
+            {
+              "title": "Initial commit",
+              "date": "2024-01-09T00:11:48Z",
+              "url": "https://github.com/mckaywrigley/chatbot-ui/commit/f4ec4df77f650fa650535c6b934d4a1775cf491a"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 69,
+          "story": "9 commits in 56 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Add GROQ models (#1510)",
+              "date": "2024-03-05T08:47:39Z",
+              "url": "https://github.com/mckaywrigley/chatbot-ui/commit/a830f188d31d1572cdab80f512ef84afaff04d54"
+            },
+            {
+              "title": "remove anthropic beta",
+              "date": "2024-03-05T09:43:21Z",
+              "url": "https://github.com/mckaywrigley/chatbot-ui/commit/a18409e2c4fe6338c8af69bdc38d8098f7b9cff7"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 68,
+          "story": "“update readme” appears 8 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "update readme",
+              "date": "2024-01-09T02:08:37Z",
+              "url": "https://github.com/mckaywrigley/chatbot-ui/commit/5247b75a8fca7c77aa0fad2958c265502e0b3a9c"
+            },
+            {
+              "title": "update readme",
+              "date": "2024-02-14T04:58:59Z",
+              "url": "https://github.com/mckaywrigley/chatbot-ui/commit/28d47c19341df117a4e829b756f4a96eb72b9747"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@bernie43 left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Fetch Ollama models on client side (#1146)",
+              "date": "2024-01-13T08:47:59Z",
+              "url": "https://github.com/mckaywrigley/chatbot-ui/commit/cd639dfd5b6e9b3d9fd2d282c5081f9348d38c27"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Big Bang",
+        "Panic Hour",
+        "The Ritual",
+        "Lone Visitor"
+      ],
+      "stars": 33287,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "https://github.com/AMAI-GmbH/AI-Expert-Roadmap",
+      "head": "a4c66c2670d9004385ed0faa4fb2a729aa6b18d4",
+      "commits": 71,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "19923 lines changed in one commit. The median was 16.",
+          "evidence": [
+            {
+              "title": "Updated dependencies",
+              "date": "2022-02-10T12:36:44Z",
+              "url": "https://github.com/AMAI-GmbH/AI-Expert-Roadmap/commit/2cc62bd82b5ba9d01c02636ac483d6443672f90c"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "688 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Updated dependencies",
+              "date": "2022-02-10T12:36:44Z",
+              "url": "https://github.com/AMAI-GmbH/AI-Expert-Roadmap/commit/2cc62bd82b5ba9d01c02636ac483d6443672f90c"
+            },
+            {
+              "title": "open links in new tab",
+              "date": "2023-12-31T02:14:11Z",
+              "url": "https://github.com/AMAI-GmbH/AI-Expert-Roadmap/commit/e281799a48af7e0eaeddbf9ebc0559f680582a90"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 688 days, the first words were “open links in new tab”.",
+          "evidence": [
+            {
+              "title": "Updated dependencies",
+              "date": "2022-02-10T12:36:44Z",
+              "url": "https://github.com/AMAI-GmbH/AI-Expert-Roadmap/commit/2cc62bd82b5ba9d01c02636ac483d6443672f90c"
+            },
+            {
+              "title": "open links in new tab",
+              "date": "2023-12-31T02:14:11Z",
+              "url": "https://github.com/AMAI-GmbH/AI-Expert-Roadmap/commit/e281799a48af7e0eaeddbf9ebc0559f680582a90"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 63,
+          "story": "7 commits in 57 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Try to generate pdf from roadmap",
+              "date": "2020-11-30T21:39:13Z",
+              "url": "https://github.com/AMAI-GmbH/AI-Expert-Roadmap/commit/84a97ca4092d1b0b81c934dbeff7bac189c32e41"
+            },
+            {
+              "title": "Remove contribution from pdf",
+              "date": "2020-11-30T22:35:55Z",
+              "url": "https://github.com/AMAI-GmbH/AI-Expert-Roadmap/commit/432aa09b7608d1fd28869ba7b530d8fb9795e6c2"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@IndrajeetDevale left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Added link to Khan Academy for Linear Algebra",
+              "date": "2020-11-02T09:04:28Z",
+              "url": "https://github.com/AMAI-GmbH/AI-Expert-Roadmap/commit/2acae74468b2029124556f5c89eafd7998a1543b"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Ice Age",
+        "Resurrection",
+        "Panic Hour",
+        "Lone Visitor"
+      ],
+      "stars": 31405,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/VincentGarreau/particles.js",
+      "head": "d01286d6dcd61f497d07cc62bd48e692f6508ad5",
+      "commits": 235,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Ritual",
+          "score": 98,
+          "story": "“Update README.md” appears 47 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "Update README.md",
+              "date": "2014-09-06T22:49:17Z",
+              "url": "https://github.com/VincentGarreau/particles.js/commit/db10cd56c537a9e1987203eb9ac63a574fcfdc98"
+            },
+            {
+              "title": "Update README.md",
+              "date": "2017-03-25T17:46:21Z",
+              "url": "https://github.com/VincentGarreau/particles.js/commit/d01286d6dcd61f497d07cc62bd48e692f6508ad5"
+            }
+          ]
+        },
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "2086 lines changed in one commit. The median was 5.",
+          "evidence": [
+            {
+              "title": "init particles.js 2.0.0",
+              "date": "2015-05-09T00:22:09Z",
+              "url": "https://github.com/VincentGarreau/particles.js/commit/246989f6f2cd343bbf1542a24989c6f042fa0397"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "472 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Merge pull request #79 from christophersu/fix-readme",
+              "date": "2015-12-09T10:59:57Z",
+              "url": "https://github.com/VincentGarreau/particles.js/commit/e73faacfa48a5456e1dbbb7f87ba4fe9d6bd9fbb"
+            },
+            {
+              "title": "Update README.md",
+              "date": "2017-03-25T17:46:21Z",
+              "url": "https://github.com/VincentGarreau/particles.js/commit/d01286d6dcd61f497d07cc62bd48e692f6508ad5"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 90,
+          "story": "16 commits in 60 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "add example",
+              "date": "2014-09-06T22:24:44Z",
+              "url": "https://github.com/VincentGarreau/particles.js/commit/2bba5e512a2ea038fbf601157aa1c0b3d14d28ce"
+            },
+            {
+              "title": "Update README.md",
+              "date": "2014-09-06T23:24:41Z",
+              "url": "https://github.com/VincentGarreau/particles.js/commit/c7e48e435ec0f1ebbf9760b80b15a6c7cde15de1"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 472 days, the first words were “Update README.md”.",
+          "evidence": [
+            {
+              "title": "Merge pull request #79 from christophersu/fix-readme",
+              "date": "2015-12-09T10:59:57Z",
+              "url": "https://github.com/VincentGarreau/particles.js/commit/e73faacfa48a5456e1dbbb7f87ba4fe9d6bd9fbb"
+            },
+            {
+              "title": "Update README.md",
+              "date": "2017-03-25T17:46:21Z",
+              "url": "https://github.com/VincentGarreau/particles.js/commit/d01286d6dcd61f497d07cc62bd48e692f6508ad5"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@xavhan left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "adding Bower",
+              "date": "2014-11-12T09:00:00Z",
+              "url": "https://github.com/VincentGarreau/particles.js/commit/909418277ff4cbe79273e5238d3f1e29ddda0451"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Ritual",
+        "The Mammoth",
+        "Ice Age",
+        "Panic Hour",
+        "Resurrection"
+      ],
+      "stars": 30153,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/elsewhencode/project-guidelines",
+      "head": "87c9014ec4f96f8469984538ec5c6601e6f09e7e",
+      "commits": 170,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "5343 lines changed in one commit. The median was 5.",
+          "evidence": [
+            {
+              "title": "feat(translation): Add Persian translation (#174)",
+              "date": "2024-12-09T07:59:04Z",
+              "url": "https://github.com/elsewhencode/project-guidelines/commit/87c9014ec4f96f8469984538ec5c6601e6f09e7e"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "817 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Update README.md (#168)",
+              "date": "2022-09-13T13:41:10Z",
+              "url": "https://github.com/elsewhencode/project-guidelines/commit/3d5e2b378413878ec69d190cf1041235d8833cd6"
+            },
+            {
+              "title": "feat(translation): Add Persian translation (#174)",
+              "date": "2024-12-09T07:59:04Z",
+              "url": "https://github.com/elsewhencode/project-guidelines/commit/87c9014ec4f96f8469984538ec5c6601e6f09e7e"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 817 days, the first words were “feat(translation): Add Persian translation (#174)”.",
+          "evidence": [
+            {
+              "title": "Update README.md (#168)",
+              "date": "2022-09-13T13:41:10Z",
+              "url": "https://github.com/elsewhencode/project-guidelines/commit/3d5e2b378413878ec69d190cf1041235d8833cd6"
+            },
+            {
+              "title": "feat(translation): Add Persian translation (#174)",
+              "date": "2024-12-09T07:59:04Z",
+              "url": "https://github.com/elsewhencode/project-guidelines/commit/87c9014ec4f96f8469984538ec5c6601e6f09e7e"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 66,
+          "story": "8 commits in 51 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Fixes #5. Clearer examples and a few minor edits.",
+              "date": "2017-07-05T11:14:39Z",
+              "url": "https://github.com/elsewhencode/project-guidelines/commit/d115c60f1555a8fb3ed4e4724f6262d42d8bd68b"
+            },
+            {
+              "title": "Adding the add step to rebasing",
+              "date": "2017-07-05T12:05:05Z",
+              "url": "https://github.com/elsewhencode/project-guidelines/commit/242ecf1d28de953776ee0f0efa44a7eecbc26e75"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@KMASubhani left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Spelling",
+              "date": "2017-07-05T04:46:33Z",
+              "url": "https://github.com/elsewhencode/project-guidelines/commit/12dd6814ff1111c201b2b066ef405f0bc1486454"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Ice Age",
+        "Resurrection",
+        "Panic Hour",
+        "Lone Visitor"
+      ],
+      "stars": 29384,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/firecrawl/open-lovable",
+      "head": "806b8072f28afea11fa2b028cac1449eff74c511",
+      "commits": 61,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "37427 lines changed in one commit. The median was 90.",
+          "evidence": [
+            {
+              "title": "continue re-design",
+              "date": "2025-09-05T17:06:17Z",
+              "url": "https://github.com/firecrawl/open-lovable/commit/836b085f75cd1ed2d1425d0f264629a91ef2d37e"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "323 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "v3",
+              "date": "2025-11-19T15:15:21Z",
+              "url": "https://github.com/firecrawl/open-lovable/commit/69bd93bae7a9c97ef989eb70aabe6797fb3dac89"
+            },
+            {
+              "title": "Bump next and eslint-config-next to 15.5.27",
+              "date": "2026-10-09T08:49:06Z",
+              "url": "https://github.com/firecrawl/open-lovable/commit/9840c9b24210b007f26b0602d1c5fa717079394a"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 323 days, the first words were “Bump next and eslint-config-next to 15.5.27”.",
+          "evidence": [
+            {
+              "title": "v3",
+              "date": "2025-11-19T15:15:21Z",
+              "url": "https://github.com/firecrawl/open-lovable/commit/69bd93bae7a9c97ef989eb70aabe6797fb3dac89"
+            },
+            {
+              "title": "Bump next and eslint-config-next to 15.5.27",
+              "date": "2026-10-09T08:49:06Z",
+              "url": "https://github.com/firecrawl/open-lovable/commit/9840c9b24210b007f26b0602d1c5fa717079394a"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 65,
+          "story": "“Update README.md” appears 5 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "Update README.md",
+              "date": "2025-08-11T11:22:43Z",
+              "url": "https://github.com/firecrawl/open-lovable/commit/935cb0a880730d7fe690edd45e9f899c82ed495d"
+            },
+            {
+              "title": "Update README.md",
+              "date": "2025-08-14T08:33:30Z",
+              "url": "https://github.com/firecrawl/open-lovable/commit/0cf0a4f862e56c88c81f6168dcb73ee95b7954d0"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 57,
+          "story": "5 commits in 17 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Merge pull request #33 from ayoubdya/main",
+              "date": "2025-08-12T14:01:33Z",
+              "url": "https://github.com/firecrawl/open-lovable/commit/8f6e69348456c54a16b9dd4d34cc9ef4d8eb3c99"
+            },
+            {
+              "title": "Merge pull request #35 from CodecUtsav/main",
+              "date": "2025-08-12T14:18:28Z",
+              "url": "https://github.com/firecrawl/open-lovable/commit/8abbacf81ee1f2018d9f80e0537699c5ac3c4df6"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@pump-bear left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Update README.md",
+              "date": "2025-08-11T11:22:43Z",
+              "url": "https://github.com/firecrawl/open-lovable/commit/935cb0a880730d7fe690edd45e9f899c82ed495d"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Ice Age",
+        "Resurrection",
+        "The Ritual",
+        "Panic Hour"
+      ],
+      "stars": 29119,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "https://github.com/virattt/dexter",
+      "head": "534f6be455523c5926eba72bdaf4f914555be5c9",
+      "commits": 498,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "Time Traveller",
+          "score": 99,
+          "story": "Someone undid the undo. Please keep track of your timeline.",
+          "evidence": [
+            {
+              "title": "Revert \"Revert \"Add new Web Fetch tool\"\"",
+              "date": "2026-06-10T00:49:14Z",
+              "url": "https://github.com/virattt/dexter/commit/4adf93824d71cdb0b368efb49f7f945d3fa47cfc"
+            }
+          ]
+        },
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "13336 lines changed in one commit. The median was 31.",
+          "evidence": [
+            {
+              "title": "Add cron system and consolidate heartbeat into it",
+              "date": "2026-03-25T19:36:20Z",
+              "url": "https://github.com/virattt/dexter/commit/61c774f347582e34f578c96afca9aa3ff24adb49"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 90,
+          "story": "16 commits in 50 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Add v1 caching for prices and crypto",
+              "date": "2026-02-06T15:31:15Z",
+              "url": "https://github.com/virattt/dexter/commit/68ab8deef19e8dac1d9d71491199b13cd25d5984"
+            },
+            {
+              "title": "Merge upstream/main - resolve bun.lock conflict",
+              "date": "2026-02-06T16:20:47Z",
+              "url": "https://github.com/virattt/dexter/commit/c137a0ae9ad83119aadc330c41f88dd7dc9c75a9"
+            }
+          ]
+        },
+        {
+          "card": "Big Bang",
+          "score": 85,
+          "story": "The first draft arrived with 2055 lines. Very minimalist.",
+          "evidence": [
+            {
+              "title": "Initial commit",
+              "date": "2025-10-14T21:01:25Z",
+              "url": "https://github.com/virattt/dexter/commit/112486628a83080875b50965d9f6eedc47729880"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 81,
+          "story": "“Update README” appears 21 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "Update README",
+              "date": "2025-10-14T22:14:47Z",
+              "url": "https://github.com/virattt/dexter/commit/5f62edea6940cc9341b4fc713491c6f2421ee19c"
+            },
+            {
+              "title": "Update README",
+              "date": "2026-04-07T15:33:44Z",
+              "url": "https://github.com/virattt/dexter/commit/0a5895d32ec828745d78ae2ca1cb48f2e706e43c"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 52,
+          "story": "49 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Bump version to 1.0.5",
+              "date": "2026-08-04T15:20:15Z",
+              "url": "https://github.com/virattt/dexter/commit/294e996083b36b43cc1c1b4573f1cda99a3dafca"
+            },
+            {
+              "title": "Add the latest models",
+              "date": "2026-09-22T19:07:42Z",
+              "url": "https://github.com/virattt/dexter/commit/2ceb4fc046a3a1d475f09fe1b98902dd5e190334"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@axyr left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Fix path for copying environment example file",
+              "date": "2025-12-28T15:50:39Z",
+              "url": "https://github.com/virattt/dexter/commit/aec100b8d86bb67952d326c9b2307cba37aec6c7"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "Time Traveller",
+        "The Mammoth",
+        "Panic Hour",
+        "Big Bang",
+        "The Ritual"
+      ],
+      "stars": 28120,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "https://github.com/michalsnik/aos",
+      "head": "329fb34f777034345f4d3f4def4dc3bcc300cc2e",
+      "commits": 259,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "10201 lines changed in one commit. The median was 15.",
+          "evidence": [
+            {
+              "title": "Clean repository and configuration, replace webpack with rollup",
+              "date": "2018-05-12T22:07:39Z",
+              "url": "https://github.com/michalsnik/aos/commit/e20ea9c9ac3cd5083300c270ca3d837f8c93cf23"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 87,
+          "story": "15 commits in 46 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Merge pull request #232 from epoberezhny/refactoring",
+              "date": "2018-05-13T21:44:14Z",
+              "url": "https://github.com/michalsnik/aos/commit/50909d8be986a4b8e70729af154b41e74cab7286"
+            },
+            {
+              "title": "add ‘mirror’ option",
+              "date": "2018-05-13T22:30:09Z",
+              "url": "https://github.com/michalsnik/aos/commit/de82d190f1232cbc3bc526813f771c5204fef284"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 86,
+          "story": "184 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Merge pull request #189 from michalsnik/update-mutation-observer",
+              "date": "2017-07-09T00:20:37Z",
+              "url": "https://github.com/michalsnik/aos/commit/836dbc05c09bdac4d245d3ae6aaad4242dd4638c"
+            },
+            {
+              "title": "Add Mozilla MutationObserver",
+              "date": "2018-01-09T05:51:50Z",
+              "url": "https://github.com/michalsnik/aos/commit/32a12db3f94dc015ba7de9ee2eeb1a1a11a30ba9"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 184 days, the first words were “Add Mozilla MutationObserver”.",
+          "evidence": [
+            {
+              "title": "Merge pull request #189 from michalsnik/update-mutation-observer",
+              "date": "2017-07-09T00:20:37Z",
+              "url": "https://github.com/michalsnik/aos/commit/836dbc05c09bdac4d245d3ae6aaad4242dd4638c"
+            },
+            {
+              "title": "Add Mozilla MutationObserver",
+              "date": "2018-01-09T05:51:50Z",
+              "url": "https://github.com/michalsnik/aos/commit/32a12db3f94dc015ba7de9ee2eeb1a1a11a30ba9"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 71,
+          "story": "“update readme” appears 11 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "update readme",
+              "date": "2016-06-09T21:27:18Z",
+              "url": "https://github.com/michalsnik/aos/commit/a230129a5c2c0b0cbc028d01cd3e7a93cab860d1"
+            },
+            {
+              "title": "Update readme",
+              "date": "2018-07-07T18:35:08Z",
+              "url": "https://github.com/michalsnik/aos/commit/d039026f9fb94e8533f93709a249de756e5beacd"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@jmartsch left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Multiple events in addEventListener do not work",
+              "date": "2016-06-08T13:43:34Z",
+              "url": "https://github.com/michalsnik/aos/commit/dd6aeecaa208c97886bd6381874f37cecc067c57"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Panic Hour",
+        "Ice Age",
+        "Resurrection",
+        "The Ritual"
+      ],
+      "stars": 28049,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/Advanced-Frontend/Daily-Interview-Question",
+      "head": "46a268536dc0918c2dd466d1b8421f78f4d99c0d",
+      "commits": 252,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 83,
+          "story": "1198 lines changed in one commit. The median was 16.",
+          "evidence": [
+            {
+              "title": "Feat(datum): Add English Questions and Soloutions",
+              "date": "2019-07-15T07:35:25Z",
+              "url": "https://github.com/Advanced-Frontend/Daily-Interview-Question/commit/40a31fca9016c7a1c8914378f55b9fb6699b5969"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 79,
+          "story": "158 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "feat(160)",
+              "date": "2020-05-27T06:48:32Z",
+              "url": "https://github.com/Advanced-Frontend/Daily-Interview-Question/commit/9f27747c8c36f9fa5635f563f9bd3e11baf525f8"
+            },
+            {
+              "title": "docs: update questions 161 & 162",
+              "date": "2020-11-01T11:20:49Z",
+              "url": "https://github.com/Advanced-Frontend/Daily-Interview-Question/commit/443c6397913fff88e877edeb6efb585b8845c1b2"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 73,
+          "story": "“Update README.md” appears 13 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "Update README.md",
+              "date": "2019-01-19T10:52:37Z",
+              "url": "https://github.com/Advanced-Frontend/Daily-Interview-Question/commit/28195dcde32eb437b34354ea578c3de29a274b4a"
+            },
+            {
+              "title": "Update README.md",
+              "date": "2020-01-25T06:33:43Z",
+              "url": "https://github.com/Advanced-Frontend/Daily-Interview-Question/commit/b93fa947372c42d540e40de975a960e961afbb10"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 158 days, the first words were “docs: update questions 161 & 162”.",
+          "evidence": [
+            {
+              "title": "feat(160)",
+              "date": "2020-05-27T06:48:32Z",
+              "url": "https://github.com/Advanced-Frontend/Daily-Interview-Question/commit/9f27747c8c36f9fa5635f563f9bd3e11baf525f8"
+            },
+            {
+              "title": "docs: update questions 161 & 162",
+              "date": "2020-11-01T11:20:49Z",
+              "url": "https://github.com/Advanced-Frontend/Daily-Interview-Question/commit/443c6397913fff88e877edeb6efb585b8845c1b2"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 57,
+          "story": "5 commits in 23 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Merge pull request #176 from idin-khayami/Feat/English-Version",
+              "date": "2019-07-14T14:44:50Z",
+              "url": "https://github.com/Advanced-Frontend/Daily-Interview-Question/commit/8c722aa2e25f467264f346338959fb6c7ac375fb"
+            },
+            {
+              "title": "Merge branch 'master' of github.com:Advanced-Frontend/Daily-Interview…",
+              "date": "2019-07-14T15:07:32Z",
+              "url": "https://github.com/Advanced-Frontend/Daily-Interview-Question/commit/fbefcfb838b94059326c7758ddbab321be3a618b"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@fingerpan left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "add 15",
+              "date": "2019-02-15T01:23:26Z",
+              "url": "https://github.com/Advanced-Frontend/Daily-Interview-Question/commit/7ee154f928d2e4664a34eb96255f3275f3986a39"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Ice Age",
+        "The Ritual",
+        "Resurrection",
+        "Panic Hour"
+      ],
+      "stars": 27288,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/rstacruz/nprogress",
+      "head": "e1a8b7fb6e059085df5f83c45d3c2308a147ca18",
+      "commits": 209,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "9909 lines changed in one commit. The median was 7.",
+          "evidence": [
+            {
+              "title": "Hello.",
+              "date": "2013-08-20T11:09:26Z",
+              "url": "https://github.com/rstacruz/nprogress/commit/f4b95cc152eb218f8a5e9722f155aad1b49372ba"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "836 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Remove codesponsor.io badge",
+              "date": "2017-12-07T11:22:02Z",
+              "url": "https://github.com/rstacruz/nprogress/commit/a0ab16ccdaca501d8d9881a4da1d691f4e6c4dda"
+            },
+            {
+              "title": "set dom",
+              "date": "2020-03-23T09:41:48Z",
+              "url": "https://github.com/rstacruz/nprogress/commit/c53348981400fb50ba24c902f9cf4bafdea9d377"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 90,
+          "story": "16 commits in 56 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Merge pull request #9 from rahulcs/master",
+              "date": "2013-08-21T11:37:09Z",
+              "url": "https://github.com/rstacruz/nprogress/commit/92b92057170c1a4b433c779c1efcb5c9a4b6e979"
+            },
+            {
+              "title": "Test components.",
+              "date": "2013-08-21T12:32:31Z",
+              "url": "https://github.com/rstacruz/nprogress/commit/2bc465874fa61f2be45b5aa986ca3b00be0b3aa3"
+            }
+          ]
+        },
+        {
+          "card": "Big Bang",
+          "score": 85,
+          "story": "The first draft arrived with 9909 lines. Very minimalist.",
+          "evidence": [
+            {
+              "title": "Hello.",
+              "date": "2013-08-20T11:09:26Z",
+              "url": "https://github.com/rstacruz/nprogress/commit/f4b95cc152eb218f8a5e9722f155aad1b49372ba"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 73,
+          "story": "“Update History.md” appears 13 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "Update History.md",
+              "date": "2014-04-23T06:45:08Z",
+              "url": "https://github.com/rstacruz/nprogress/commit/e97ac8b11bb5ac7a2e6d088ca5ca93adca8591c4"
+            },
+            {
+              "title": "Update History.md",
+              "date": "2015-05-14T03:38:41Z",
+              "url": "https://github.com/rstacruz/nprogress/commit/f094b7cae0a3b8c45dd85ad67aedc739b32bda37"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 836 days, the first words were “set dom”.",
+          "evidence": [
+            {
+              "title": "Remove codesponsor.io badge",
+              "date": "2017-12-07T11:22:02Z",
+              "url": "https://github.com/rstacruz/nprogress/commit/a0ab16ccdaca501d8d9881a4da1d691f4e6c4dda"
+            },
+            {
+              "title": "set dom",
+              "date": "2020-03-23T09:41:48Z",
+              "url": "https://github.com/rstacruz/nprogress/commit/c53348981400fb50ba24c902f9cf4bafdea9d377"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@markbao left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Add IE7-9 support",
+              "date": "2013-08-21T01:14:58Z",
+              "url": "https://github.com/rstacruz/nprogress/commit/7511563cfc5a3780b369df34256cd642a79f121e"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Ice Age",
+        "Panic Hour",
+        "Big Bang",
+        "The Ritual"
+      ],
+      "stars": 26289,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/toon-format/toon",
+      "head": "7c9067d07fda1d12269605bd187ffe523662de32",
+      "commits": 523,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "28821 lines changed in one commit. The median was 20.",
+          "evidence": [
+            {
+              "title": "docs: overhaul retrieval accuracy benchmark",
+              "date": "2025-10-28T19:22:43Z",
+              "url": "https://github.com/toon-format/toon/commit/67c0df8cb0cf2d522019525dde1cae8a2e1a25dd"
+            }
+          ]
+        },
+        {
+          "card": "Big Bang",
+          "score": 85,
+          "story": "The first draft arrived with 6983 lines. Very minimalist.",
+          "evidence": [
+            {
+              "title": "chore: initial commit",
+              "date": "2025-10-22T18:16:02Z",
+              "url": "https://github.com/toon-format/toon/commit/f105551c3e5419e3fa423c88e56ede3e88066d0e"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 72,
+          "story": "10 commits in 57 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "chore(benchmarks): update model roster and keep reasoning off",
+              "date": "2026-07-23T16:06:12Z",
+              "url": "https://github.com/toon-format/toon/commit/29ed4f765637ab234d48f37fe2803e6ede210350"
+            },
+            {
+              "title": "refactor(benchmarks): pair each model with its rpm in a lazy `MODELS`…",
+              "date": "2026-07-23T17:03:00Z",
+              "url": "https://github.com/toon-format/toon/commit/59608b4f14aa623c1bc504aaf479d7098973dfb3"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 68,
+          "story": "“chore: upgrade dependencies” appears 8 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "chore: upgrade dependencies",
+              "date": "2025-12-15T13:26:31Z",
+              "url": "https://github.com/toon-format/toon/commit/189bbfa9bcef8a7add5cec5e98468fa205c61401"
+            },
+            {
+              "title": "chore: upgrade dependencies",
+              "date": "2026-10-08T20:25:09Z",
+              "url": "https://github.com/toon-format/toon/commit/83241b8b584b33b3de678e2bbf5b83742760902d"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 48,
+          "story": "33 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "ci: update GitHub Actions to latest versions",
+              "date": "2026-06-12T15:56:06Z",
+              "url": "https://github.com/toon-format/toon/commit/a19a1179193451fad40f11ef88de5f363ea3684a"
+            },
+            {
+              "title": "test: cover malformed array length marker error context",
+              "date": "2026-07-15T16:30:22Z",
+              "url": "https://github.com/toon-format/toon/commit/09a7b38f2ca7c4ea79cf61bf9173460e8878eec9"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@ghost1face left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "docs: add .NET port",
+              "date": "2025-10-28T06:45:33Z",
+              "url": "https://github.com/toon-format/toon/commit/fd4787b360fdae1e3fd64cbb11e2a20268b00845"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Big Bang",
+        "Panic Hour",
+        "The Ritual",
+        "Ice Age"
+      ],
+      "stars": 25798,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "https://github.com/louislam/dockge",
+      "head": "0329dabb5003f206d4fd9f7403a6af26d7138497",
+      "commits": 371,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "17506 lines changed in one commit. The median was 10.",
+          "evidence": [
+            {
+              "title": "Switch back to npm (#766)",
+              "date": "2025-03-29T08:17:49Z",
+              "url": "https://github.com/louislam/dockge/commit/c62b91682efe6a0a0e7ebcbe28ee72b058286235"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 94,
+          "story": "34 commits in 51 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Update dependencies",
+              "date": "2024-10-13T12:20:47Z",
+              "url": "https://github.com/louislam/dockge/commit/9dd68372c2105cc0b6b758aa0d651ecd69f5dd5c"
+            },
+            {
+              "title": "Pin node-pty-prebuilt-multiarch",
+              "date": "2024-10-13T13:11:38Z",
+              "url": "https://github.com/louislam/dockge/commit/e12525fa4255e3b36f71075b012b12617774ecfc"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "246 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Add swiss german language file (#783)",
+              "date": "2025-04-17T03:58:09Z",
+              "url": "https://github.com/louislam/dockge/commit/e31f76651684cf3252471ee48051088175951cfe"
+            },
+            {
+              "title": "Implement RIGHT and LEFT keys for cursor navigation in terminal (#637)",
+              "date": "2025-12-19T23:09:46Z",
+              "url": "https://github.com/louislam/dockge/commit/98cba39004262c0baafc78a897640232dc49768d"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 80,
+          "story": "“Update README.md” appears 20 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "Update README.md",
+              "date": "2023-11-11T16:34:21Z",
+              "url": "https://github.com/louislam/dockge/commit/b12056aa83186f04b547f781d530f6aa3c654ec7"
+            },
+            {
+              "title": "Update README.md",
+              "date": "2025-03-29T23:19:28Z",
+              "url": "https://github.com/louislam/dockge/commit/7fcc4c510cc0d3b620c38eba30990034f162defe"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 246 days, the first words were “Implement RIGHT and LEFT keys for cursor navigation in terminal (#637)”.",
+          "evidence": [
+            {
+              "title": "Add swiss german language file (#783)",
+              "date": "2025-04-17T03:58:09Z",
+              "url": "https://github.com/louislam/dockge/commit/e31f76651684cf3252471ee48051088175951cfe"
+            },
+            {
+              "title": "Implement RIGHT and LEFT keys for cursor navigation in terminal (#637)",
+              "date": "2025-12-19T23:09:46Z",
+              "url": "https://github.com/louislam/dockge/commit/98cba39004262c0baafc78a897640232dc49768d"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@mhkarimi1383 left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "✨ feat: Using monospace fonts in editors (#4)",
+              "date": "2023-11-12T07:52:31Z",
+              "url": "https://github.com/louislam/dockge/commit/ffa978eea12580fbbe54522b25cabdc9b4ca9c94"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Panic Hour",
+        "Ice Age",
+        "The Ritual",
+        "Resurrection"
+      ],
+      "stars": 25076,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "https://github.com/tailwindlabs/heroicons",
+      "head": "616b7a4dbbf3d011760af8066262cd5c6b3868f3",
+      "commits": 233,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "15083 lines changed in one commit. The median was 6.",
+          "evidence": [
+            {
+              "title": "Add React and Vue components",
+              "date": "2020-06-01T17:37:30Z",
+              "url": "https://github.com/tailwindlabs/heroicons/commit/aa8fe98dc1106fe0cfd68f0c91b2fa1c4f7a147a"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "235 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Fix alignment of gift icons (#1348)",
+              "date": "2025-09-18T17:50:45Z",
+              "url": "https://github.com/tailwindlabs/heroicons/commit/bd6c5c0d5acec14d116da611b4c5044fec1bb7dc"
+            },
+            {
+              "title": "Setup OIDC (#1400)",
+              "date": "2026-05-12T13:51:15Z",
+              "url": "https://github.com/tailwindlabs/heroicons/commit/616b7a4dbbf3d011760af8066262cd5c6b3868f3"
+            }
+          ]
+        },
+        {
+          "card": "Big Bang",
+          "score": 85,
+          "story": "The first draft arrived with 2989 lines. Very minimalist.",
+          "evidence": [
+            {
+              "title": "Init",
+              "date": "2020-02-24T14:16:24Z",
+              "url": "https://github.com/tailwindlabs/heroicons/commit/d693ab20f8b91c7b6895d85398d9241950d47ffb"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 78,
+          "story": "“bump react and vue package versions” appears 18 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "bump react and vue package versions",
+              "date": "2021-04-14T15:34:03Z",
+              "url": "https://github.com/tailwindlabs/heroicons/commit/574423fd7aa21ff6f7ee89a2e430ec81009ca712"
+            },
+            {
+              "title": "bump React and Vue package versions",
+              "date": "2022-10-05T20:15:24Z",
+              "url": "https://github.com/tailwindlabs/heroicons/commit/fcb37b84f1549ccd51d88a7574ff008b721927db"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 235 days, the first words were “Setup OIDC (#1400)”.",
+          "evidence": [
+            {
+              "title": "Fix alignment of gift icons (#1348)",
+              "date": "2025-09-18T17:50:45Z",
+              "url": "https://github.com/tailwindlabs/heroicons/commit/bd6c5c0d5acec14d116da611b4c5044fec1bb7dc"
+            },
+            {
+              "title": "Setup OIDC (#1400)",
+              "date": "2026-05-12T13:51:15Z",
+              "url": "https://github.com/tailwindlabs/heroicons/commit/616b7a4dbbf3d011760af8066262cd5c6b3868f3"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 72,
+          "story": "10 commits in 60 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Update exports for Heroicons Micro",
+              "date": "2023-12-18T14:27:40Z",
+              "url": "https://github.com/tailwindlabs/heroicons/commit/9600adbaa2246a82f46f7b1af0c41a8980fc1cd8"
+            },
+            {
+              "title": "Rename icon",
+              "date": "2023-12-18T15:27:39Z",
+              "url": "https://github.com/tailwindlabs/heroicons/commit/55fcd7a634d698a93ed3b12f2db55e0d4c0c2d3d"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@podpage left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Removed white background (#171)",
+              "date": "2021-03-16T15:11:13Z",
+              "url": "https://github.com/tailwindlabs/heroicons/commit/48b54543523004e4fdfa0a141f2962884e1ec042"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Ice Age",
+        "Big Bang",
+        "The Ritual",
+        "Resurrection"
+      ],
+      "stars": 23992,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation",
+      "head": "1f04534b8d12f1bb5977cc683caceb7d1f393033",
+      "commits": 467,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "Time Traveller",
+          "score": 99,
+          "story": "Someone undid the undo. Please keep track of your timeline.",
+          "evidence": [
+            {
+              "title": "Revert \"Revert \"Merge branch 'shimohq/master'\"\"",
+              "date": "2017-03-07T02:59:53Z",
+              "url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation/commit/98db5d68748bbe27a04563adc56bc3664ea8b007"
+            }
+          ]
+        },
+        {
+          "card": "Silent Assassin",
+          "score": 98,
+          "story": "322 lines deleted. The commit title was “页面嵌入搜索引擎，实时检索发音”.",
+          "evidence": [
+            {
+              "title": "页面嵌入搜索引擎，实时检索发音",
+              "date": "2022-06-14T20:53:32Z",
+              "url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation/commit/2158795a8c728ed252ad90a305f99afc3400ebc2"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 98,
+          "story": "“Update README.md” appears 50 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "Update README.md",
+              "date": "2017-02-15T09:20:38Z",
+              "url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation/commit/5b29c68c24b97ba185cb82b4760ba89068b33b3b"
+            },
+            {
+              "title": "Update README.md",
+              "date": "2026-09-01T03:32:22Z",
+              "url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation/commit/b6f7ae47aef082305af5b7da71126a193263b3a8"
+            }
+          ]
+        },
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "668 lines changed in one commit. The median was 2.",
+          "evidence": [
+            {
+              "title": "页面嵌入搜索引擎，实时检索发音",
+              "date": "2022-06-14T20:53:32Z",
+              "url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation/commit/2158795a8c728ed252ad90a305f99afc3400ebc2"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "370 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Merge pull request #441 from shimohq/yuanchen8911-patch-4",
+              "date": "2024-05-06T15:28:40Z",
+              "url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation/commit/f6e1ac2d62b5199c72e0d13677c1638206b857f6"
+            },
+            {
+              "title": "chore: officesdk ads",
+              "date": "2025-05-12T09:56:09Z",
+              "url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation/commit/3bd5d602867198fb09705d214e12ed156f598251"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 87,
+          "story": "15 commits in 60 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "feat: IEEE, Adobe, Django, putty, width",
+              "date": "2017-02-22T06:46:17Z",
+              "url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation/commit/ee19d1d851e167d22b3098ba2bff36af3e23c590"
+            },
+            {
+              "title": "Add `parameter`",
+              "date": "2017-02-22T07:46:14Z",
+              "url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation/commit/9f512c5d648cf4ad36a80b531663bb9341c4a659"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 370 days, the first words were “chore: officesdk ads”.",
+          "evidence": [
+            {
+              "title": "Merge pull request #441 from shimohq/yuanchen8911-patch-4",
+              "date": "2024-05-06T15:28:40Z",
+              "url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation/commit/f6e1ac2d62b5199c72e0d13677c1638206b857f6"
+            },
+            {
+              "title": "chore: officesdk ads",
+              "date": "2025-05-12T09:56:09Z",
+              "url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation/commit/3bd5d602867198fb09705d214e12ed156f598251"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@soffchen left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Add links to Merriam-Webster pronunciation page",
+              "date": "2017-02-21T16:16:59Z",
+              "url": "https://github.com/shimohq/chinese-programmer-wrong-pronunciation/commit/c40b5b5eec560f000aa916165200a1c143b1489d"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "Time Traveller",
+        "Silent Assassin",
+        "The Ritual",
+        "The Mammoth",
+        "Ice Age"
+      ],
+      "stars": 23378,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/chalk/chalk",
+      "head": "96a79b9fd859b1d0b9e2d2a6ea53803262f22a7f",
+      "commits": 381,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "1632 lines changed in one commit. The median was 6.",
+          "evidence": [
+            {
+              "title": "bump strip-ansi",
+              "date": "2014-03-26T15:37:06Z",
+              "url": "https://github.com/chalk/chalk/commit/af4983c011e23fa4097759f702c383746d6a70c4"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "225 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "5.4.1",
+              "date": "2024-12-21T17:04:25Z",
+              "url": "https://github.com/chalk/chalk/commit/5dbc1e2633f3874f43c144fa4919934bc934c495"
+            },
+            {
+              "title": "Make Ghostty terminal use true color (#653)",
+              "date": "2025-08-03T23:14:54Z",
+              "url": "https://github.com/chalk/chalk/commit/79ee2d386c58ae3863c28a01f5f86b04c78adfc1"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 73,
+          "story": "“meta tweaks” appears 13 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "meta tweaks",
+              "date": "2016-04-06T16:05:21Z",
+              "url": "https://github.com/chalk/chalk/commit/2653218312383882256dd2b9217b74bfc4a5dd01"
+            },
+            {
+              "title": "Meta tweaks",
+              "date": "2026-12-17T17:03:31Z",
+              "url": "https://github.com/chalk/chalk/commit/96a79b9fd859b1d0b9e2d2a6ea53803262f22a7f"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 225 days, the first words were “Make Ghostty terminal use true color (#653)”.",
+          "evidence": [
+            {
+              "title": "5.4.1",
+              "date": "2024-12-21T17:04:25Z",
+              "url": "https://github.com/chalk/chalk/commit/5dbc1e2633f3874f43c144fa4919934bc934c495"
+            },
+            {
+              "title": "Make Ghostty terminal use true color (#653)",
+              "date": "2025-08-03T23:14:54Z",
+              "url": "https://github.com/chalk/chalk/commit/79ee2d386c58ae3863c28a01f5f86b04c78adfc1"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 66,
+          "story": "8 commits in 45 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Linewraps at 80 where markdown syntax allows.",
+              "date": "2014-08-30T20:53:00Z",
+              "url": "https://github.com/chalk/chalk/commit/410bd76ad3012276c894605f6ede3fa4ee7b5c9e"
+            },
+            {
+              "title": "Adds a section on 256-colors.",
+              "date": "2014-08-30T21:37:53Z",
+              "url": "https://github.com/chalk/chalk/commit/32ff12e4c357ada156da6a3e0d64f2019204ca68"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@L1fescape left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "handle the ability to pass in variable arguments (ex.",
+              "date": "2013-10-08T15:03:14Z",
+              "url": "https://github.com/chalk/chalk/commit/6bb27b7759ace4ccb347a6f1ec8bf4620297aff2"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Ice Age",
+        "The Ritual",
+        "Resurrection",
+        "Panic Hour"
+      ],
+      "stars": 23340,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/bilibili/flv.js",
+      "head": "42343088f22619cf014a057b3878fe3d320016a6",
+      "commits": 431,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "13563 lines changed in one commit. The median was 16.",
+          "evidence": [
+            {
+              "title": "Migrate build system to Webpack 5 + TypeScript compiler",
+              "date": "2021-07-17T12:14:19Z",
+              "url": "https://github.com/bilibili/flv.js/commit/a7393173709ab6132cd1ca08f9596258e3a95025"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "856 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "v1.5.0",
+              "date": "2018-12-14T01:12:15Z",
+              "url": "https://github.com/bilibili/flv.js/commit/8c1bed1245640deb51ec5545bc2f4e9080f01ded"
+            },
+            {
+              "title": "Use AbortController to abort fetch to fix aborting bug (#448)",
+              "date": "2021-04-18T12:13:27Z",
+              "url": "https://github.com/bilibili/flv.js/commit/90b3463c5789e2aa892bf127d555ffa95070cef0"
+            }
+          ]
+        },
+        {
+          "card": "Big Bang",
+          "score": 85,
+          "story": "The first draft arrived with 874 lines. Very minimalist.",
+          "evidence": [
+            {
+              "title": "Initial commit",
+              "date": "2016-02-03T08:06:00Z",
+              "url": "https://github.com/bilibili/flv.js/commit/f8e972a4dbf18888f828957c4b7ffae88f7c1027"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 856 days, the first words were “Use AbortController to abort fetch to fix aborting bug (#448)”.",
+          "evidence": [
+            {
+              "title": "v1.5.0",
+              "date": "2018-12-14T01:12:15Z",
+              "url": "https://github.com/bilibili/flv.js/commit/8c1bed1245640deb51ec5545bc2f4e9080f01ded"
+            },
+            {
+              "title": "Use AbortController to abort fetch to fix aborting bug (#448)",
+              "date": "2021-04-18T12:13:27Z",
+              "url": "https://github.com/bilibili/flv.js/commit/90b3463c5789e2aa892bf127d555ffa95070cef0"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 66,
+          "story": "8 commits in 17 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "package.json: Rename lint -> dtslint to avoid confuse",
+              "date": "2018-06-15T16:40:47Z",
+              "url": "https://github.com/bilibili/flv.js/commit/f8edb33b985792579fef04af140894f12e89f833"
+            },
+            {
+              "title": "Wrapped `ms.removeSourceBuffer(sb);` in try/catch",
+              "date": "2018-06-15T16:57:30Z",
+              "url": "https://github.com/bilibili/flv.js/commit/7ab51b122d8b235d2e067ec7dda3673ea6504bc8"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@Artoria2e5 left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Copyedit README",
+              "date": "2016-10-27T04:05:14Z",
+              "url": "https://github.com/bilibili/flv.js/commit/f16e33298666df3e9275640b9178ce64e7bbbdf5"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Ice Age",
+        "Big Bang",
+        "Resurrection",
+        "Panic Hour"
+      ],
+      "stars": 23165,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/typicode/lowdb",
+      "head": "6a6a4398d6c9ee72459491d89c81b818fc26e949",
+      "commits": 558,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "Silent Assassin",
+          "score": 98,
+          "story": "1222 lines deleted. The commit title was “Update”.",
+          "evidence": [
+            {
+              "title": "Update",
+              "date": "2018-01-21T22:42:16Z",
+              "url": "https://github.com/typicode/lowdb/commit/014528ae590701ef4af99fd09f6196b9f567d89e"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 98,
+          "story": "“Update README.md” appears 116 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "Update README.md",
+              "date": "2014-04-02T02:29:59Z",
+              "url": "https://github.com/typicode/lowdb/commit/349da999bc665a8c0128ec8addcbba2a51cf0b33"
+            },
+            {
+              "title": "Update README.md",
+              "date": "2024-02-14T11:00:47Z",
+              "url": "https://github.com/typicode/lowdb/commit/6fc49ccb69666ad9159d1403514549a6af5fa8ef"
+            }
+          ]
+        },
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "24393 lines changed in one commit. The median was 4.",
+          "evidence": [
+            {
+              "title": "update (#461)",
+              "date": "2021-05-20T05:05:44Z",
+              "url": "https://github.com/typicode/lowdb/commit/389cde7b2ceb64b4b3c74ca25a065997f66f94dd"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "475 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Update FUNDING.yml",
+              "date": "2019-07-29T12:45:41Z",
+              "url": "https://github.com/typicode/lowdb/commit/b70669c12ac0d40e297da38620e210a805c4d8d9"
+            },
+            {
+              "title": "Update FUNDING.yml",
+              "date": "2020-11-16T10:29:46Z",
+              "url": "https://github.com/typicode/lowdb/commit/7e4619a35ec2655c56709f0f647a3600f6299c2d"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 78,
+          "story": "12 commits in 56 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "docs: clarify browser example and usage",
+              "date": "2022-10-21T23:53:02Z",
+              "url": "https://github.com/typicode/lowdb/commit/372f15ddcd8a714af94f703840ff8e6cb4ceab78"
+            },
+            {
+              "title": "docs: format",
+              "date": "2022-10-22T00:48:39Z",
+              "url": "https://github.com/typicode/lowdb/commit/15617f309533e52bb4c106e93b62304441067152"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 475 days, the first words were “Update FUNDING.yml”.",
+          "evidence": [
+            {
+              "title": "Update FUNDING.yml",
+              "date": "2019-07-29T12:45:41Z",
+              "url": "https://github.com/typicode/lowdb/commit/b70669c12ac0d40e297da38620e210a805c4d8d9"
+            },
+            {
+              "title": "Update FUNDING.yml",
+              "date": "2020-11-16T10:29:46Z",
+              "url": "https://github.com/typicode/lowdb/commit/7e4619a35ec2655c56709f0f647a3600f6299c2d"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@JulienItard left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Fix readme",
+              "date": "2014-08-21T18:44:51Z",
+              "url": "https://github.com/typicode/lowdb/commit/9f5bfdec32de3dcf567e23790fc795e951aaedd6"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "Silent Assassin",
+        "The Ritual",
+        "The Mammoth",
+        "Ice Age",
+        "Panic Hour"
+      ],
+      "stars": 22571,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "https://github.com/localtunnel/localtunnel",
+      "head": "decafd5c0fce195e7901b159d22e3e4a447958c7",
+      "commits": 169,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "1400 lines changed in one commit. The median was 5.",
+          "evidence": [
+            {
+              "title": "HTTPS support, Promise API, modern ES syntax",
+              "date": "2019-09-16T14:30:13Z",
+              "url": "https://github.com/localtunnel/localtunnel/commit/2a74d6be9fd9cac0162b2be5c8e6adc337df8ec1"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "1085 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Re-open local connection when connection is reset (#507)",
+              "date": "2022-08-03T14:36:22Z",
+              "url": "https://github.com/localtunnel/localtunnel/commit/1f47bd6ae7a6cb71974b50fe9188b3884aff5789"
+            },
+            {
+              "title": "Fixed link in README.md (#544)",
+              "date": "2025-07-23T19:29:21Z",
+              "url": "https://github.com/localtunnel/localtunnel/commit/3a71e68d5173128e64a3001c3f2a34b835ee4da1"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 1085 days, the first words were “Fixed link in README.md (#544)”.",
+          "evidence": [
+            {
+              "title": "Re-open local connection when connection is reset (#507)",
+              "date": "2022-08-03T14:36:22Z",
+              "url": "https://github.com/localtunnel/localtunnel/commit/1f47bd6ae7a6cb71974b50fe9188b3884aff5789"
+            },
+            {
+              "title": "Fixed link in README.md (#544)",
+              "date": "2025-07-23T19:29:21Z",
+              "url": "https://github.com/localtunnel/localtunnel/commit/3a71e68d5173128e64a3001c3f2a34b835ee4da1"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 66,
+          "story": "8 commits in 56 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "add tests",
+              "date": "2014-02-14T04:41:49Z",
+              "url": "https://github.com/localtunnel/localtunnel/commit/ad64611bd1c2cb6c227ac7c89b72c8830c163fb9"
+            },
+            {
+              "title": "1.0.0",
+              "date": "2014-02-14T05:37:45Z",
+              "url": "https://github.com/localtunnel/localtunnel/commit/174e7f39820121f49a2394fa0ae8e380e1b1099b"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 66,
+          "story": "“update history” appears 6 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "update history",
+              "date": "2014-10-26T00:13:49Z",
+              "url": "https://github.com/localtunnel/localtunnel/commit/adecf03f4186d7691179db441da0f2526480e5c6"
+            },
+            {
+              "title": "update History",
+              "date": "2016-01-20T21:31:46Z",
+              "url": "https://github.com/localtunnel/localtunnel/commit/f487effe3a27dacc248434cf28017cb72efdd792"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@eagleeye left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Do not call success callback right after error in request_url",
+              "date": "2013-10-16T09:05:37Z",
+              "url": "https://github.com/localtunnel/localtunnel/commit/092d050fa01d22114ca446bfa09e1fbd32f6c645"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Ice Age",
+        "Resurrection",
+        "Panic Hour",
+        "The Ritual"
+      ],
+      "stars": 22505,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/winfunc/opcode",
+      "head": "c24004d3bbc910bd30b49d402daec254dac26ab2",
+      "commits": 220,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "38177 lines changed in one commit. The median was 97.",
+          "evidence": [
+            {
+              "title": "init: push source",
+              "date": "2025-06-19T13:54:01Z",
+              "url": "https://github.com/winfunc/opcode/commit/8e76d016d43d6019cb5ece3778f79bdf4c4b90fd"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 94,
+          "story": "33 commits in 0 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "feat(titlebar): integrate custom titlebar UI; update app entry and gl…",
+              "date": "2025-08-11T09:41:35Z",
+              "url": "https://github.com/winfunc/opcode/commit/ee4dc494f5798103632affdcc4a7b8f1aeb29990"
+            },
+            {
+              "title": "light and dark themed titlebar",
+              "date": "2025-08-11T09:41:35Z",
+              "url": "https://github.com/winfunc/opcode/commit/b001feff7a789db325349bbedcd873fa6b5b9682"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "337 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "fix(web): use wss:// for HTTPS connections and apply cargo fmt",
+              "date": "2025-10-16T12:05:56Z",
+              "url": "https://github.com/winfunc/opcode/commit/70c16d8a4910db48cd9684aeacdd431caefd7d71"
+            },
+            {
+              "title": "Remove image from README.md",
+              "date": "2026-09-18T16:18:09Z",
+              "url": "https://github.com/winfunc/opcode/commit/d1ca30a3c0c39fff01fde2f86c2d5af6a1db658b"
+            }
+          ]
+        },
+        {
+          "card": "Big Bang",
+          "score": 85,
+          "story": "The first draft arrived with 38177 lines. Very minimalist.",
+          "evidence": [
+            {
+              "title": "init: push source",
+              "date": "2025-06-19T13:54:01Z",
+              "url": "https://github.com/winfunc/opcode/commit/8e76d016d43d6019cb5ece3778f79bdf4c4b90fd"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 337 days, the first words were “Remove image from README.md”.",
+          "evidence": [
+            {
+              "title": "fix(web): use wss:// for HTTPS connections and apply cargo fmt",
+              "date": "2025-10-16T12:05:56Z",
+              "url": "https://github.com/winfunc/opcode/commit/70c16d8a4910db48cd9684aeacdd431caefd7d71"
+            },
+            {
+              "title": "Remove image from README.md",
+              "date": "2026-09-18T16:18:09Z",
+              "url": "https://github.com/winfunc/opcode/commit/d1ca30a3c0c39fff01fde2f86c2d5af6a1db658b"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@coygeek left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "docs: Add Star History chart to README (#15)",
+              "date": "2025-06-21T15:46:26Z",
+              "url": "https://github.com/winfunc/opcode/commit/9ab383bbbe98f942f0a000f316ef62702d255cf2"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Panic Hour",
+        "Ice Age",
+        "Big Bang",
+        "Resurrection"
+      ],
+      "stars": 22498,
+      "language": "TypeScript"
     }
   ]
 }

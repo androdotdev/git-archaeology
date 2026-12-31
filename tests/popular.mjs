@@ -16,7 +16,28 @@ try {
     await page
       .locator(".popular")
       .screenshot({ path: "/tmp/pop" + width + ".png" });
-    assert.equal(await page.locator(".picks button").count(), 3);
+    const slugs = new Set();
+    for (let round = 0; round < 5; round++) {
+      const group = await page
+        .locator(".picks button")
+        .evaluateAll((nodes) => nodes.map((el) => el.title));
+      assert.equal(group.length, 6);
+      group.forEach((slug) => slugs.add(slug));
+      await page.getByRole("button", { name: "Shuffle" }).click();
+    }
+    assert.equal(slugs.size, 30);
+    const visible = await page
+      .locator(".picks button")
+      .evaluateAll((nodes) => nodes.map((el) => el.title));
+    const hidden = [...slugs].find((slug) => !visible.includes(slug));
+    await page.fill(
+      "input",
+      "https://github.com/" + hidden.toUpperCase() + ".git/?tab=readme",
+    );
+    await page.getByText("Start digging").click();
+    assert.equal(await page.locator(".report h2").innerText(), hidden);
+    await page.getByText("New dig").click();
+
     for (const btn of await page.locator(".picks button").all()) {
       const slug = await btn.getAttribute("title");
       await btn.click();

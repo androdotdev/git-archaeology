@@ -42,4 +42,13 @@ Use `npm run pages:dev` to build and preview with the Cloudflare runtime. For a 
 - **src/** contains the React app, sound, motion and saved reports.
 - **src/engine/** scores discoveries and assigns playful repository personalities. Scores reflect rule weights, not measured probabilities.
 - **functions/api/dig.js** reads the default branch via GitHub GraphQL, 100 commits per page pinned to a SHA. Histories beyond 3,000 commits are marked partial and omit Big Bang and Lone Visitor.
-- **scripts/popular.mjs** refreshes the bundled popular reports with `npm run refresh:popular`. It searches by stars for public, non-archived JavaScript or TypeScript repos under 5,000 KB with over 10,000 stars. Among the first 40 it selects three with 50–1,200 commits and at least five finds. Set GITHUB_TOKEN in the shell or use a local GitHub login. Unchanged heads reuse the previous report. Use `npm run refresh:popular -- --force` after changing rules. Commit the refreshed snapshot before rebuilding.
+
+## Daily popular digs
+
+The [refresh workflow](.github/workflows/popular.yml) runs at 00:17 UTC daily or via **Actions → Refresh popular digs → Run workflow**. It uses the temporary Actions token, checks the reports, and pushes only the snapshot to main for the next Pages build. A failed run leaves the last complete snapshot available.
+
+The home page deals six repos at a time. Shuffle cycles through 30 before repeating. Matching pasted GitHub URLs and owner/repo names use the bundled popular or saved reports without calling the server. Popular reports take priority. Other repositories use the live API.
+
+Selection uses GitHub star order among public, non-archived JavaScript or TypeScript repos under 5,000 KB with over 10,000 stars, 50–600 reachable commits and at least five finds. The generator scans up to 20 search pages with a conservative budget of 650 estimated history pages. Unchanged commit SHAs reuse reports.
+
+To refresh manually, set GITHUB_TOKEN in the shell or use a local GitHub login and run `npm run refresh:popular`. After changing detection rules, use `npm run refresh:popular -- --force` and commit the new snapshot.

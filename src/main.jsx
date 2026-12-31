@@ -1,5 +1,6 @@
+import { normalizeRepo, indexReports, nextSix, shuffle } from "./catalog.mjs";
 import popular from "./data/popular.json";
-import { Star, Flame } from "lucide-react";
+import { Star, Flame, Shuffle } from "lucide-react";
 import { personality } from "./engine/personality.mjs";
 import { prepareSound, hitSound, silence } from "./sound.js";
 import { swing } from "./motion.js";
@@ -26,8 +27,12 @@ import "@fontsource/space-grotesk/latin-500.css";
 import "@fontsource/ibm-plex-mono/latin-400.css";
 import "./style.css";
 const demos = Object.values(
-  import.meta.glob("./data/examples/*.json", { eager: true, import: "default" }),
+  import.meta.glob("./data/examples/*.json", {
+    eager: true,
+    import: "default",
+  }),
 );
+const cache = indexReports([...demos, ...popular.reports]);
 const names = [
   "Big Bang",
   "Ice Age",
@@ -126,6 +131,10 @@ function Block({ level, hits }) {
   );
 }
 function App() {
+  const [deck, deal] = useState(() => ({
+    list: shuffle(popular.reports),
+    offset: 0,
+  }));
   const [sound, toggle] = useState(
     () => localStorage.getItem("dig-audio") !== "off",
   );
@@ -168,11 +177,9 @@ function App() {
   }
   async function dig(e) {
     e.preventDefault();
-    const repo = e.target.repo.value
-      .trim()
-      .replace(/^(https?:\/\/)?github\.com\//i, "")
-      .replace(/\/?$/, "")
-      .replace(/\.git$/, "");
+    const repo = normalizeRepo(e.target.repo.value);
+    const cached = cache.get(repo.toLowerCase());
+    if (cached) return start(cached, true);
     wait(true);
     warn("");
     cancel.current = new AbortController();
@@ -336,10 +343,11 @@ function App() {
               <h2 id="popular-title">Popular digs</h2>
             </div>
             <p>
-              Picked by GitHub stars · Cached {popular.checkedAt.slice(0, 10)}
+              {popular.reports.length} popular repos · Cached{" "}
+              {popular.checkedAt.slice(0, 10)}
             </p>
             <div className="picks">
-              {popular.reports.map((d) => {
+              {deck.list.slice(deck.offset, deck.offset + 6).map((d) => {
                 const [owner, repo] = short(d).split("/");
                 return (
                   <button
@@ -365,6 +373,14 @@ function App() {
                 );
               })}
             </div>
+            <button
+              className="show-all shuffle"
+              disabled={busy}
+              onClick={() => deal(nextSix)}
+            >
+              <Shuffle />
+              Shuffle
+            </button>
           </section>
           <main className="collection">
             <div className="row">
