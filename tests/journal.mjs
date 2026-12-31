@@ -17,7 +17,8 @@ try {
     await click(".daily .option:enabled");
   await page.waitForSelector(".daily .copy");
   await page.keyboard.press("Escape");
-  await page.locator(".samples").getByText("chalk", { exact: true }).click();
+  await page.fill("input", "chalk/chalk");
+  await page.getByText("Start digging").click();
   await click(".prediction summary");
   await click(".prediction button");
   for (let i = 0; i < 3; i++) await click(".rock");

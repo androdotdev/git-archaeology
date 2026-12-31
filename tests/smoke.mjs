@@ -27,7 +27,8 @@ try {
   await p.waitForSelector("form");
   await p.evaluate(() => document.fonts.ready);
   await p.screenshot({ path: "/tmp/git-web.png" });
-  await p.locator(".samples").getByText("chalk", { exact: true }).click();
+  await p.fill("input", "chalk/chalk");
+  await p.getByText("Start digging").click();
 
   await p.screenshot({ path: "/tmp/mine.png" });
   for (let i = 0; i < 5; i++) {
@@ -93,7 +94,8 @@ try {
   await p.waitForSelector(".recap");
   await p.getByText("New dig").click();
   await p.emulateMedia({ reducedMotion: "reduce" });
-  await p.locator(".samples").getByText("chalk", { exact: true }).click();
+  await p.fill("input", "chalk/chalk");
+  await p.getByText("Start digging").click();
   for (let j = 0; j < 3; j++) await p.locator(".rock").click();
   await p.getByText("Dig deeper").click();
   if (await p.locator(".debris,.results[inert]").count())

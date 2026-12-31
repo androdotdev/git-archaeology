@@ -11,7 +11,7 @@ export async function onRequestGet({ request, env }) {
     return fail("Enter owner/repository or a public GitHub URL.", 400);
   if (!env.GITHUB_TOKEN)
     return fail(
-      "Live digs need a server GitHub token. Try a saved dig below.",
+      "Live digs need a server GitHub token. Try a popular dig below.",
       503,
     );
   const [owner, name] = slug.split("/");
@@ -70,7 +70,7 @@ export async function onRequestGet({ request, env }) {
     return Response.json(result);
   } catch {
     return fail(
-      "GitHub connection interrupted. Try again or open a saved dig.",
+      "GitHub connection interrupted. Try again or open a popular dig.",
       502,
     );
   }

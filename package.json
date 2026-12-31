@@ -14,7 +14,6 @@
     "test:3d": "node tests/blocks.mjs"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "^6.0.2",
     "@fontsource/jersey-10": "^6.0.1",
     "@fontsource/space-grotesk": "^6.0.2",
     "html-to-image": "^2.3.101",

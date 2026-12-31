@@ -15,7 +15,8 @@ try {
   });
   p.setDefaultTimeout(12000);
   await p.goto("http://127.0.0.1:5173");
-  await p.locator(".samples").getByText("chalk", { exact: true }).click();
+  await p.fill("input", "chalk/chalk");
+  await p.getByText("Start digging").click();
   for (let i = 0; i < 6; i++) {
     await p.waitForSelector(
       ".results:not([inert]) .mineral canvas:not([hidden])",

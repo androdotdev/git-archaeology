@@ -25,7 +25,6 @@ button,
 .row,
 nav,
 form,
-.samples,
 .entry {
   display: flex;
   align-items: center;
@@ -70,7 +69,7 @@ h3,
 .back {
   font:
     400 34px/0.95 "Jersey 10",
-    monospace;
+    sans-serif;
   margin: 0;
 }
 .logo svg,
@@ -133,16 +132,14 @@ input {
 }
 input,
 small,
-.samples,
 a,
 [role="status"] {
   font:
-    14px "IBM Plex Mono",
-    monospace;
+    14px "Space Grotesk",
+    sans-serif;
 }
 input::placeholder,
-form > svg,
-.samples {
+form > svg {
   color: #b3a3bf;
 }
 .gold {
@@ -158,21 +155,6 @@ form > svg,
 .gold:hover {
   color: #170d15;
   background: #ffd17b;
-}
-.samples {
-  margin-top: 20px;
-  flex-wrap: wrap;
-  font-size: 12px;
-}
-.samples button {
-  background: #22182ecc;
-  border: 1px solid #49334d;
-  border-radius: 5px;
-  padding: 5px 9px;
-  color: #efe1f1;
-}
-.samples button:hover {
-  border-color: var(--gold);
 }
 [role="status"]:not(:empty) {
   margin-top: 14px;
@@ -351,9 +333,6 @@ details {
   }
   .collection {
     padding-top: 25px;
-  }
-  .samples {
-    gap: 6px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -650,7 +629,6 @@ body:has(.swing) * {
   }
 }
 
-.samples,
 .collection .row {
   justify-content: center;
 }
@@ -687,8 +665,8 @@ body:has(.swing) * {
 }
 .popular > p {
   font:
-    12px "IBM Plex Mono",
-    monospace;
+    12px "Space Grotesk",
+    sans-serif;
   color: #b3a3bf;
   margin: 8px 0 23px;
 }
@@ -741,8 +719,8 @@ body:has(.swing) * {
   align-items: center;
   color: #cbbdd6;
   font:
-    12px "IBM Plex Mono",
-    monospace;
+    12px "Space Grotesk",
+    sans-serif;
 }
 .picks footer svg {
   width: 14px;

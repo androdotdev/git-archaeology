@@ -29,7 +29,6 @@ import {
 import { toPng } from "html-to-image";
 import "@fontsource/jersey-10/latin-400.css";
 import "@fontsource/space-grotesk/latin-500.css";
-import "@fontsource/ibm-plex-mono/latin-400.css";
 import "./style.css";
 const demos = Object.values(
   import.meta.glob("./data/examples/*.json", {
@@ -217,7 +216,7 @@ function App() {
       else start(d);
     } catch (e) {
       if (e.name !== "AbortError")
-        warn("Live digs unavailable. Try a saved dig.");
+        warn("Live digs unavailable. Try a popular dig.");
     } finally {
       wait(false);
     }
@@ -381,18 +380,6 @@ function App() {
               </form>
               <div role="status">
                 {busy ? "Excavating up to 3,000 commits…" : error}
-              </div>
-              <div className="samples">
-                Saved digs{" "}
-                {demos.map((d) => (
-                  <button
-                    key={d.repo}
-                    disabled={busy}
-                    onClick={() => start(d, true)}
-                  >
-                    {short(d).split("/")[1]}
-                  </button>
-                ))}
               </div>
             </main>
           </section>
@@ -731,7 +718,7 @@ function App() {
           />
         ) : panel === "How to play" ? (
           <p>
-            Paste a public GitHub URL or pick a saved dig. Strike each block
+            Paste a public GitHub URL or pick a popular dig. Strike each block
             three times to reveal one artifact. Dig deeper for the next find or
             climb up to revisit one. The personality card reflects the strongest
             patterns across all finds, giving distinctive habits more weight
