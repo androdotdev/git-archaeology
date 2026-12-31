@@ -801,3 +801,20 @@ body:has(.mineral) {
 .model-credit a {
   font: inherit;
 }
+.bedrock-seal {
+  position: relative;
+  width: 86px;
+  height: 86px;
+  margin: 0 auto 8px;
+  background-size: 210%;
+  background-position: center;
+}
+.bedrock-seal .block {
+  width: 86px;
+}
+.bedrock-seal canvas:not([hidden]) {
+  opacity: 0;
+}
+.model-credit div {
+  margin: 4px 0;
+}

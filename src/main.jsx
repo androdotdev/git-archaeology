@@ -1,3 +1,4 @@
+import { layers } from "./layers.js";
 import { MiningBlock } from "./MiningBlock.jsx";
 import { Daily, Journal, Prediction, Bonus, useJournal } from "./Journal.jsx";
 import { collect } from "./engine/journal.mjs";
@@ -84,8 +85,6 @@ function Icon({ i }) {
   );
 }
 const short = (r) => r.repo.slice(19);
-const strata = ["Grass", "Clay", "Ice", "Stone", "Obsidian"];
-const tones = ["#9bd85c", "#fd9654", "#6cd6f6", "#b2a5c9", "#ba80ee"];
 function Block({ level, hits }) {
   const face = (side, transform) => (
     <g transform={transform}>
@@ -96,7 +95,7 @@ function Block({ level, hits }) {
         const base =
           level === 0 && side && y > 1 + Math.round(Math.sin(x * 8))
             ? "#ae6039"
-            : tones[level];
+            : layers[level]?.tone;
         return (
           <g key={n}>
             <rect x={x} y={y} width="1.04" height="1.04" fill={base} />
@@ -239,7 +238,9 @@ function App() {
   }
   const finds = data?.finds.slice(0, 5);
   const profile = personality(data?.finds || []);
-  const done = data && level === finds.length;
+  const diamond = data && finds.length > 0 && level === finds.length;
+  const done = data && level === finds.length + 1;
+  const material = done ? 6 : diamond ? 5 : level;
   const f = finds?.[level],
     i = names.indexOf(f?.card);
   async function go(n) {
@@ -263,8 +264,8 @@ function App() {
       flushSync(() => {
         setLevel(n);
         strike(0);
-        if (n === finds.length) {
-          reveal(n);
+        if (n === finds.length + 1) {
+          reveal(finds.length);
           update(collect(book, data));
         }
       });
@@ -283,12 +284,12 @@ function App() {
       ? calm()
         ? 0
         : model.swing()
-      : swing(block, level < 2);
+      : swing(block, material === 0);
     lock(true);
     try {
       if (delay) await new Promise((resolve) => setTimeout(resolve, delay));
       if (id !== epoch.current) return;
-      if (sound) hitSound(level, hits);
+      if (sound) hitSound(material, hits);
       if (model) model.strike(hits + 1, calm());
       else impact(block, hits === 2, level === 0);
       if (hits === 2) {
@@ -297,6 +298,11 @@ function App() {
             setTimeout(resolve, model ? 540 : 330),
           );
         if (id !== epoch.current) return;
+        if (diamond) {
+          lock(false);
+          await go(level + 1);
+          return;
+        }
         reveal(level + 1);
         strike(0);
       } else strike(hits + 1);
@@ -470,9 +476,9 @@ function App() {
           className="results"
           inert={moving}
           data-tool={
-            level < opened || done ? "" : level < 2 ? "shovel" : "pickaxe"
+            level < opened || done ? "" : material === 0 ? "shovel" : "pickaxe"
           }
-          style={{ "--tone": tones[level] || "#ffc261" }}
+          style={{ "--tone": layers[material]?.tone || "#ffc261" }}
         >
           <div className="shaft" aria-hidden="true">
             <div ref={shaft} style={{ top: -300 - level * 260 + "px" }} />
@@ -494,7 +500,7 @@ function App() {
             {!!finds.length && !done && (
               <button
                 onClick={() => {
-                  go(finds.length);
+                  go(finds.length + 1);
                 }}
               >
                 Skip to bedrock <ChevronRight />
@@ -512,6 +518,11 @@ function App() {
               <p>No cards unlocked yet. Try a repo with a longer history.</p>
             ) : done ? (
               <div className="recap">
+                <div className="bedrock-seal">
+                  <MiningBlock level={6} hits={0}>
+                    <Block level={6} hits={0} />
+                  </MiningBlock>
+                </div>
                 <div
                   className="persona"
                   style={{ "--accent": colors[names.indexOf(profile.source)] }}
@@ -558,7 +569,14 @@ function App() {
                   ))}
                 </div>
                 <small>
-                  Layer {level + 1} / {finds.length} · {strata[level]}
+                  {diamond ? (
+                    "Final layer"
+                  ) : (
+                    <>
+                      Layer {level + 1} / {finds.length}
+                    </>
+                  )}{" "}
+                  · {layers[material].name}
                 </small>
                 <div className="stage" aria-live="polite">
                   {level < opened ? (
@@ -609,13 +627,15 @@ function App() {
                       onClick={mine}
                       aria-label="Strike block"
                     >
-                      <MiningBlock level={level} hits={hits}>
-                        <Block level={level} hits={hits} />
+                      <MiningBlock level={material} hits={hits}>
+                        <Block level={material} hits={hits} />
                       </MiningBlock>
                       <p>
                         {
                           [
-                            "Tap the block three times",
+                            diamond
+                              ? "Break the diamond ore to reveal your repo personality"
+                              : "Tap the block three times",
                             "Two more hits",
                             "One more hit",
                           ][hits]
@@ -624,7 +644,7 @@ function App() {
                     </button>
                   )}
                 </div>
-                {level >= opened && (
+                {!diamond && level >= opened && (
                   <Prediction
                     key={f.card}
                     book={book}
@@ -638,7 +658,10 @@ function App() {
           </div>
           {!!finds.length && (
             <div className="controls">
-              <button disabled={!level} onClick={() => go(level - 1)}>
+              <button
+                disabled={!level}
+                onClick={() => go(done ? finds.length - 1 : level - 1)}
+              >
                 <ArrowLeft />
                 Climb up
               </button>
@@ -656,7 +679,7 @@ function App() {
                 ) : level < opened ? (
                   <>
                     {level === finds.length - 1
-                      ? "Reach bedrock"
+                      ? "Mine diamond ore"
                       : "Dig deeper"}
                     <ChevronRight />
                   </>
@@ -666,7 +689,7 @@ function App() {
                       width="23"
                       height="23"
                       alt=""
-                      src={level < 2 ? "/shovel.svg" : "/pickaxe.svg"}
+                      src={material === 0 ? "/shovel.svg" : "/pickaxe.svg"}
                     />
                     Mine block · {hits}/3
                   </>
@@ -734,12 +757,18 @@ function App() {
           )
         )}
         {panel === "How to play" && (
-          <p className="model-credit">
-            <a href="https://skfb.ly/oqTqH">Minecraft Block Assets</a> by Mehdi
-            Mirzaie ·{" "}
+          <div className="model-credit">
+            {layers.map((l) => (
+              <div key={l.file}>
+                <a href={"https://skfb.ly/" + l.source}>{l.title}</a> by{" "}
+                {l.author}
+              </div>
+            ))}
+            Licensed under{" "}
             <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
-            . Blocks separated, reoriented and animated for Git Archaeology.
-          </p>
+            . Models centered, scaled and animated. If the iron file is missing,
+            gold ore is recolored for that layer.
+          </div>
         )}
       </dialog>
     </>

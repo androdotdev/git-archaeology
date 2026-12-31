@@ -55,10 +55,18 @@ To refresh manually, set GITHUB_TOKEN in the shell or use a local GitHub login a
 
 ## Artwork credit
 
-["Minecraft Block Assets"](https://skfb.ly/oqTqH) by Mehdi Mirzaie is licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). The original GLB is unchanged. The app separates, centers, remaps the east face texture, rotates, lights and animates its blocks. See the [numbered block index](docs/block-index.jpg) to choose other grid IDs in src/scene.js.
+- ["Minecraft Grass Block"](https://skfb.ly/6QSz7) by Render at Night, licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
+- ["Minecraft-stone-block"](https://skfb.ly/ooKLE) by momo, licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- [Minecraft Coal Ore](https://skfb.ly/ovsWs), [Minecraft Iron Ore](https://skfb.ly/ovsWr), [Minecraft Gold Ore](https://skfb.ly/ovsW7) and [Minecraft Diamond Ore](https://skfb.ly/ovsWn) by Coller, licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Minecraft Bedrock Block](https://skfb.ly/putXT) by Pumpkin, licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The app centers, scales, lights and animates models at runtime. If minecraft_iron_ore.glb is absent, the iron layer uses a recolored copy of Coller’s gold ore. The original files are unchanged.
+
+The historical [block index](docs/block-index.jpg) shows the separated blocks from [Minecraft Block Assets](https://skfb.ly/oqTqH) by Mehdi Mirzaie, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Playing and testing
 
 Daily mystery gives five repo choices and reveals another clue after each miss. The journal records finds on reaching bedrock, including secret combinations. XP and guesses are stored locally in this browser. The five original saved demos predate the extra commit checks. Popular and live digs support the new rules.
 
-The 3D scene loads on demand and keeps a lightweight SVG fallback. Run `npm run test:3d` against the local Vite server for all five WebGL layers. The regular smoke test exercises the fallback.
+The 3D scene loads on demand and keeps a lightweight SVG fallback. Run `npm run test:3d` against the local Vite server for the six mining layers and the bedrock finish. The regular smoke test exercises the fallback.

@@ -32,7 +32,7 @@ try {
   await p.screenshot({ path: "/tmp/mine.png" });
   for (let i = 0; i < 5; i++) {
     await p.waitForSelector(".results:not([inert]) .rock");
-    const tool = i < 2 ? "shovel.svg" : "pickaxe.svg";
+    const tool = i === 0 ? "shovel.svg" : "pickaxe.svg";
     if (
       !(
         await p.locator(".rock").evaluate((el) => getComputedStyle(el).cursor)
@@ -81,6 +81,8 @@ try {
     await p.waitForSelector(".results[inert]");
     await p.waitForSelector(".results:not([inert])");
   }
+  await p.waitForSelector(".rock");
+  for (let n = 0; n < 3; n++) await p.locator(".rock").click();
   await p.waitForSelector(".recap");
   await p.waitForSelector(".persona .trait");
   const download = p.waitForEvent("download");

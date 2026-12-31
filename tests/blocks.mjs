@@ -16,9 +16,26 @@ try {
   p.setDefaultTimeout(12000);
   await p.goto("http://127.0.0.1:5173");
   await p.locator(".samples").getByText("chalk", { exact: true }).click();
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < 6; i++) {
     await p.waitForSelector(
       ".results:not([inert]) .mineral canvas:not([hidden])",
+    );
+    const [id, name] = [
+      ["minecraft_grass_block.glb", "Grass block"],
+      ["minecraft-stone-block.glb", "Stone"],
+      ["minecraft_coal_ore.glb", "Coal ore"],
+      ["minecraft_iron_ore.glb", "Iron ore"],
+      ["minecraft_gold_ore.glb", "Gold ore"],
+      ["minecraft_diamond_ore.glb", "Diamond ore"],
+    ][i];
+    assert.equal(
+      await p.locator(".mineral canvas").getAttribute("data-block-id"),
+      String(id),
+    );
+    assert.ok(
+      (await p.locator(".report").innerText())
+        .toLowerCase()
+        .includes(name.toLowerCase()),
     );
     if (i === 0) await p.screenshot({ path: "/tmp/scene0.png" });
     else
@@ -33,11 +50,17 @@ try {
           (await p.locator(".controls").innerText()).includes(n + 1 + "/3"),
         );
     }
+    if (i === 5) break;
     await p.waitForSelector("article");
     await p.locator(".controls .gold").click();
   }
   await p.waitForSelector(".recap");
-  console.log("All five 3D layers passed");
+  await p.waitForSelector(
+    '.bedrock-seal canvas[data-block-id="minecraft_bedrock_block.glb"]:not([hidden])',
+    { state: "attached" },
+  );
+  await p.locator(".bedrock-seal").screenshot({ path: "/tmp/scene6.png" });
+  console.log("All six mining layers and bedrock passed");
 } finally {
   await b.close();
 }

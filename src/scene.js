@@ -1,8 +1,7 @@
+import { layers } from "./layers.js";
 import * as T from "three";
-import { split, ids } from "./blocks.js";
+import { standalone } from "./blocks.js";
 
-const colors = [0x7baa43, 0xbc683e, 0x94d8ff, 0x938c90, 0x503973];
-let pack;
 function pick(shovel, box) {
   const pivot = new T.Group();
   function bar(x, y, w, h, d, color) {
@@ -68,11 +67,9 @@ function crackMap(hits) {
   return tex;
 }
 export async function mount(canvas, level, initial) {
-  pack ??= split().catch((e) => {
-    pack = null;
-    throw e;
-  });
-  const cells = await pack;
+  const layer = layers[level];
+  const template = await standalone(layer.file);
+  canvas.dataset.substitute = String(template.userData.substitute);
   if (!canvas.isConnected) return;
   const renderer = new T.WebGLRenderer({
     canvas,
@@ -88,7 +85,8 @@ export async function mount(canvas, level, initial) {
   const edge = new T.DirectionalLight(0xc1afff, 1.3);
   edge.position.set(4, 1, -3);
   scene.add(new T.AmbientLight(0xfffaff, 1.9), light, edge);
-  const block = cells.get(ids[level]).clone();
+  const block = template.clone();
+  canvas.dataset.blockId = layer.file;
   block.rotation.order = "XYZ";
   block.rotation.set(0.54, -0.76, 0);
   const box = new T.BoxGeometry();
@@ -104,7 +102,7 @@ export async function mount(canvas, level, initial) {
   overlay.scale.setScalar(2.012);
   overlay.visible = initial > 0;
   block.add(overlay);
-  const tool = pick(level < 2, box);
+  const tool = pick(level === 0, box);
   tool.visible = false;
   const bits = new T.InstancedMesh(box, new T.MeshStandardMaterial(), 64);
   bits.count = 0;
@@ -112,6 +110,9 @@ export async function mount(canvas, level, initial) {
   scene.add(block, tool, bits);
   const draw = () => renderer.render(scene, camera);
   draw();
+  if (level === 6)
+    canvas.closest(".bedrock-seal").style.backgroundImage =
+      "url(" + canvas.toDataURL() + ")";
   let frame,
     particles = [],
     start = 0,
@@ -127,10 +128,10 @@ export async function mount(canvas, level, initial) {
       const recoil = Math.max(0, (u - 0.15) / 0.19);
       tool.rotation.set(
         0.23,
-        level < 2 ? 0.25 : 0.5,
+        level === 0 ? 0.25 : 0.5,
         -0.35 + phase * phase * 1.78 - recoil * 0.84,
       );
-      tool.position.set(level < 2 ? 2.38 : 1.96, 0.34, 1.8);
+      tool.position.set(level === 0 ? 2.38 : 1.96, 0.34, 1.8);
       tool.scale.setScalar(
         Math.min(1, phase * 4, Math.max(0, (1 - recoil) * 2)),
       );
@@ -181,7 +182,7 @@ export async function mount(canvas, level, initial) {
         );
         const soil = level === 0 && piece.y < 0.6;
         const color = new T.Color(
-          soil && final ? 0x945436 : colors[level],
+          soil && final ? 0x945436 : layers[level].debris,
         ).multiplyScalar(0.6 + Math.random() * 0.65);
         bits.setColorAt(j, color);
         piece.applyEuler(block.rotation);
