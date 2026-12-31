@@ -1,0 +1,120 @@
+{
+  "repo": "https://github.com/sindresorhus/ora",
+  "head": "413994cb92cc3e895203ac02dae7aa7b75c01e76",
+  "commits": 201,
+  "truncated": false,
+  "scope": "Default branch reachable history",
+  "finds": [
+    {
+      "card": "Resurrection",
+      "score": 99,
+      "story": "After 246 days, the first words were “Minor tweaks”.",
+      "evidence": [
+        {
+          "title": "8.0.1",
+          "date": "2023-12-23T11:38:15Z",
+          "url": "https://github.com/sindresorhus/ora/commit/3c63d5e8569d94564b5280525350724817e9ac26"
+        },
+        {
+          "title": "Minor tweaks",
+          "date": "2024-08-25T17:47:08Z",
+          "url": "https://github.com/sindresorhus/ora/commit/fb0fced9acc24cfe1d41c55c9fb31bce5037b558"
+        }
+      ]
+    },
+    {
+      "card": "Silent Assassin",
+      "score": 98,
+      "story": "269 lines deleted. The commit title was “Refactor”.",
+      "evidence": [
+        {
+          "title": "Refactor",
+          "date": "2022-02-21T07:59:52Z",
+          "url": "https://github.com/sindresorhus/ora/commit/6a4150a92e1e7734bc23aadb45274b7d74db9b9a"
+        }
+      ]
+    },
+    {
+      "card": "The Mammoth",
+      "score": 95,
+      "story": "4877 lines changed in one commit. The median was 6.",
+      "evidence": [
+        {
+          "title": "Erase exactly what the frame covers, and keep the program's own outpu…",
+          "date": "2026-10-31T06:54:28Z",
+          "url": "https://github.com/sindresorhus/ora/commit/9dc32dcc82d7cbb60380f3428f07d67eb62e2129"
+        }
+      ]
+    },
+    {
+      "card": "Ice Age",
+      "score": 90,
+      "story": "246 days between commits. The dust had time to settle.",
+      "evidence": [
+        {
+          "title": "8.0.1",
+          "date": "2023-12-23T11:38:15Z",
+          "url": "https://github.com/sindresorhus/ora/commit/3c63d5e8569d94564b5280525350724817e9ac26"
+        },
+        {
+          "title": "Minor tweaks",
+          "date": "2024-08-25T17:47:08Z",
+          "url": "https://github.com/sindresorhus/ora/commit/fb0fced9acc24cfe1d41c55c9fb31bce5037b558"
+        }
+      ]
+    },
+    {
+      "card": "The Ritual",
+      "score": 71,
+      "story": "“Meta tweaks” appears 11 times. A traditional local greeting.",
+      "evidence": [
+        {
+          "title": "Meta tweaks",
+          "date": "2017-01-28T08:43:07Z",
+          "url": "https://github.com/sindresorhus/ora/commit/221b8a2b4f44a0b342706d8328f29497d394e441"
+        },
+        {
+          "title": "Meta tweaks",
+          "date": "2026-09-18T19:12:01Z",
+          "url": "https://github.com/sindresorhus/ora/commit/b204360b0df925289759858c93d3d3ca824914c3"
+        }
+      ]
+    },
+    {
+      "card": "Panic Hour",
+      "score": 57,
+      "story": "5 commits in 56 minutes. Archaeologists suspect coffee.",
+      "evidence": [
+        {
+          "title": "Fix tests",
+          "date": "2017-03-24T12:46:41Z",
+          "url": "https://github.com/sindresorhus/ora/commit/725110a2b64aedf0bcb344d8b7666e6ac3b3dd97"
+        },
+        {
+          "title": "1.2.0",
+          "date": "2017-03-24T13:42:27Z",
+          "url": "https://github.com/sindresorhus/ora/commit/4a60987a95ecd53526a74ab62505d321a61220dd"
+        }
+      ]
+    },
+    {
+      "card": "Lone Visitor",
+      "score": 25,
+      "story": "@stephenplusplus left one non-merge commit. A single footprint.",
+      "evidence": [
+        {
+          "title": "Close #3 PR: allow simple, text-only usage.",
+          "date": "2016-03-07T17:33:51Z",
+          "url": "https://github.com/sindresorhus/ora/commit/29bf31c77a3a79cc53e41d650de68ded649f5b32"
+        }
+      ]
+    }
+  ],
+  "pack": [
+    "Resurrection",
+    "Silent Assassin",
+    "The Mammoth",
+    "Ice Age",
+    "The Ritual"
+  ]
+}

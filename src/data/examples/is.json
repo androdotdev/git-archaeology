@@ -1,0 +1,132 @@
+{
+  "repo": "https://github.com/sindresorhus/is",
+  "head": "ebf76d950e570188d1edb44dffdcb659de12e5ae",
+  "commits": 268,
+  "truncated": false,
+  "scope": "Default branch reachable history",
+  "finds": [
+    {
+      "card": "Resurrection",
+      "score": 99,
+      "story": "After 270 days, the first words were “Minor tweaks”.",
+      "evidence": [
+        {
+          "title": "7.0.1",
+          "date": "2024-09-06T15:54:53Z",
+          "url": "https://github.com/sindresorhus/is/commit/e0976457e04ba5df210ca0c976844b580b62f741"
+        },
+        {
+          "title": "Minor tweaks",
+          "date": "2025-06-04T09:12:42Z",
+          "url": "https://github.com/sindresorhus/is/commit/47a5099325f959cf69522a50e75bb89c593d554c"
+        }
+      ]
+    },
+    {
+      "card": "Silent Assassin",
+      "score": 98,
+      "story": "734 lines deleted. The commit title was “Tweaks”.",
+      "evidence": [
+        {
+          "title": "Tweaks",
+          "date": "2026-12-23T23:39:21Z",
+          "url": "https://github.com/sindresorhus/is/commit/ebf76d950e570188d1edb44dffdcb659de12e5ae"
+        }
+      ]
+    },
+    {
+      "card": "The Mammoth",
+      "score": 94,
+      "story": "2140 lines changed in one commit. The median was 10.",
+      "evidence": [
+        {
+          "title": "Require Node.js 22",
+          "date": "2026-04-07T21:38:52Z",
+          "url": "https://github.com/sindresorhus/is/commit/faf700367e40af945def85224da9ab326c51374c"
+        }
+      ]
+    },
+    {
+      "card": "Ice Age",
+      "score": 90,
+      "story": "270 days between commits. The dust had time to settle.",
+      "evidence": [
+        {
+          "title": "7.0.1",
+          "date": "2024-09-06T15:54:53Z",
+          "url": "https://github.com/sindresorhus/is/commit/e0976457e04ba5df210ca0c976844b580b62f741"
+        },
+        {
+          "title": "Minor tweaks",
+          "date": "2025-06-04T09:12:42Z",
+          "url": "https://github.com/sindresorhus/is/commit/47a5099325f959cf69522a50e75bb89c593d554c"
+        }
+      ]
+    },
+    {
+      "card": "Big Bang",
+      "score": 85,
+      "story": "The first draft arrived with 678 lines. Very minimalist.",
+      "evidence": [
+        {
+          "title": "Init",
+          "date": "2017-09-21T17:44:27Z",
+          "url": "https://github.com/sindresorhus/is/commit/58abf58f3ab4888a766add1a7ccbfcf501d9de62"
+        }
+      ]
+    },
+    {
+      "card": "The Ritual",
+      "score": 73,
+      "story": "“Meta tweaks” appears 13 times. A traditional local greeting.",
+      "evidence": [
+        {
+          "title": "Meta tweaks",
+          "date": "2018-05-25T03:40:55Z",
+          "url": "https://github.com/sindresorhus/is/commit/0988832ef7b8cd8bc5a91b64e00e2f6f8eddc5f8"
+        },
+        {
+          "title": "Meta tweaks",
+          "date": "2026-09-18T19:10:06Z",
+          "url": "https://github.com/sindresorhus/is/commit/e9c026c611c1160eaad50da00be4e676b626018f"
+        }
+      ]
+    },
+    {
+      "card": "Panic Hour",
+      "score": 60,
+      "story": "6 commits in 22 minutes. Archaeologists suspect coffee.",
+      "evidence": [
+        {
+          "title": "Run TS as a require hook for tests instead of precompile",
+          "date": "2019-02-03T19:38:38Z",
+          "url": "https://github.com/sindresorhus/is/commit/9683cd7fd95bb471ec6f7f8076f981fdbc79509f"
+        },
+        {
+          "title": "Fix tests",
+          "date": "2019-02-03T20:00:25Z",
+          "url": "https://github.com/sindresorhus/is/commit/0fff8265e6c5ab2f28bb6f7d3774610093dfc515"
+        }
+      ]
+    },
+    {
+      "card": "Lone Visitor",
+      "score": 25,
+      "story": "@SchneiderOr left one non-merge commit. A single footprint.",
+      "evidence": [
+        {
+          "title": "Add `is.class()` (#2)",
+          "date": "2017-09-24T19:29:36Z",
+          "url": "https://github.com/sindresorhus/is/commit/119c41d39bfdf598a3b235bf5f88f6f7adc5d5d7"
+        }
+      ]
+    }
+  ],
+  "pack": [
+    "Resurrection",
+    "Silent Assassin",
+    "The Mammoth",
+    "Ice Age",
+    "Big Bang"
+  ]
+}

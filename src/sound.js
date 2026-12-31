@@ -1,0 +1,71 @@
+// Each surface has a noise band, an impact pitch and its own resonances.
+const materials = [
+  [3100, 95, [], 0.13],
+  [670, 135, [260], 0.09],
+  [6800, 420, [1740, 2630, 3950], 0.23],
+  [1600, 165, [615, 963], 0.105],
+  [4100, 81, [420, 1110, 2280], 0.31],
+];
+let ctx, out, noise;
+export function prepareSound() {
+  try {
+    if (!ctx) {
+      ctx = new AudioContext();
+      out = ctx.createDynamicsCompressor();
+      out.connect(ctx.destination);
+      noise = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
+      const samples = noise.getChannelData(0);
+      for (let n = 0; n < samples.length; n++)
+        samples[n] = Math.random() * 2 - 1;
+    }
+    if (ctx.state === "suspended") ctx.resume().catch(() => {});
+  } catch {
+    ctx = null;
+  }
+}
+export function silence() {
+  ctx?.suspend().catch(() => {});
+}
+export function hitSound(level, hit) {
+  if (!ctx) return;
+  const [band, pitch, rings, tail] = materials[level];
+  const now = ctx.currentTime,
+    broken = hit === 2;
+  function note(start, hz, length, volume, grain = false, fall = 1) {
+    const source = grain ? ctx.createBufferSource() : ctx.createOscillator();
+    const gain = ctx.createGain();
+    if (grain) {
+      source.buffer = noise;
+      const filter = ctx.createBiquadFilter();
+      filter.type = "bandpass";
+      filter.frequency.value = hz;
+      filter.Q.value = 0.8;
+      source.connect(filter).connect(gain);
+    } else {
+      source.frequency.setValueAtTime(hz, start);
+      source.frequency.exponentialRampToValueAtTime(hz * fall, start + length);
+      source.connect(gain);
+    }
+    gain.gain.setValueAtTime(0, start);
+    gain.gain.linearRampToValueAtTime(volume, start + 0.002);
+    gain.gain.exponentialRampToValueAtTime(0.0001, start + length);
+    gain.connect(out);
+    source.start(start, ...(grain ? [Math.random() * 0.5] : []));
+    source.stop(start + length);
+  }
+  const scale = (1 + hit * 0.045) * (1 + Math.random() * 0.05);
+  note(now, pitch * scale, 0.12, 0.23, false, 0.35);
+  note(now, band, 0.12, 0.42, true);
+  rings.forEach((freq, i) => note(now, freq * scale, tail, 0.085 / (1 + i)));
+  if (broken) note(now, 105, 0.35, 0.28, false, 0.25);
+  const count = broken ? 13 : level === 0 ? 5 : 2;
+  for (let j = 0; j < count; j++) {
+    const t =
+      now + 0.012 + j * (broken ? 0.027 : 0.014) + Math.random() * 0.013;
+    const factor = 0.58 + Math.random() * 0.8;
+    const amp = (1 - j / count) * (broken ? 0.36 : 0.15);
+    note(t, band * factor, 0.05 + tail * 0.35, amp, true);
+    if (broken && rings.length)
+      note(t, rings[j % rings.length] * factor, tail, amp * 0.26);
+  }
+}

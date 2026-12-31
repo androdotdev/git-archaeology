@@ -1,0 +1,120 @@
+{
+  "repo": "https://github.com/tj/commander.js",
+  "head": "6d7d1143f1a681dae2116f216cf255212a6208f8",
+  "commits": 1574,
+  "truncated": false,
+  "scope": "Default branch reachable history",
+  "finds": [
+    {
+      "card": "The Mammoth",
+      "score": 95,
+      "story": "12148 lines changed in one commit. The median was 12.",
+      "evidence": [
+        {
+          "title": "Switch from Jest to Node.js built-in test runner (#2463)",
+          "date": "2026-01-11T19:42:12Z",
+          "url": "https://github.com/tj/commander.js/commit/3dd608610b4e064b4d5d1ae133c3b3d5b469a198"
+        }
+      ]
+    },
+    {
+      "card": "Panic Hour",
+      "score": 90,
+      "story": "16 commits in 60 minutes. Archaeologists suspect coffee.",
+      "evidence": [
+        {
+          "title": "Added `Command#choose()`",
+          "date": "2011-08-14T19:55:19Z",
+          "url": "https://github.com/tj/commander.js/commit/e7cdf10d0dcf42729030c3a1205c2f99c156e0a6"
+        },
+        {
+          "title": "docs",
+          "date": "2011-08-14T20:54:28Z",
+          "url": "https://github.com/tj/commander.js/commit/9c153a5c7656843deebf4f63ea29faa05ab58256"
+        }
+      ]
+    },
+    {
+      "card": "The Ritual",
+      "score": 86,
+      "story": "“docs” appears 26 times. A traditional local greeting.",
+      "evidence": [
+        {
+          "title": "docs",
+          "date": "2011-08-14T20:06:18Z",
+          "url": "https://github.com/tj/commander.js/commit/a0df3886c02641edbbc51262e05b24b9697872b6"
+        },
+        {
+          "title": "docs",
+          "date": "2012-10-10T21:17:41Z",
+          "url": "https://github.com/tj/commander.js/commit/f5078e22c5e88f0af3ad447018a5b0e0e19aec0f"
+        }
+      ]
+    },
+    {
+      "card": "Big Bang",
+      "score": 85,
+      "story": "The first draft arrived with 619 lines. Very minimalist.",
+      "evidence": [
+        {
+          "title": "Initial commit",
+          "date": "2011-08-14T18:40:38Z",
+          "url": "https://github.com/tj/commander.js/commit/672c7d01d8382257226d67c39c6e1002c881d95f"
+        }
+      ]
+    },
+    {
+      "card": "Resurrection",
+      "score": 72,
+      "story": "After 94 days, the first words were “Merge pull request #173 from yiminghe/issue_142”.",
+      "evidence": [
+        {
+          "title": "clean up usage argument summary",
+          "date": "2013-11-22T18:46:53Z",
+          "url": "https://github.com/tj/commander.js/commit/d026976b2d952fbc88916d70356f3f45268996ea"
+        },
+        {
+          "title": "Merge pull request #173 from yiminghe/issue_142",
+          "date": "2014-02-25T17:51:26Z",
+          "url": "https://github.com/tj/commander.js/commit/b970a4476293393970d52c6d64d1cef302d6d9f6"
+        }
+      ]
+    },
+    {
+      "card": "Ice Age",
+      "score": 63,
+      "story": "94 days between commits. The dust had time to settle.",
+      "evidence": [
+        {
+          "title": "clean up usage argument summary",
+          "date": "2013-11-22T18:46:53Z",
+          "url": "https://github.com/tj/commander.js/commit/d026976b2d952fbc88916d70356f3f45268996ea"
+        },
+        {
+          "title": "Merge pull request #173 from yiminghe/issue_142",
+          "date": "2014-02-25T17:51:26Z",
+          "url": "https://github.com/tj/commander.js/commit/b970a4476293393970d52c6d64d1cef302d6d9f6"
+        }
+      ]
+    },
+    {
+      "card": "Lone Visitor",
+      "score": 25,
+      "story": "@NuckChorris left one non-merge commit. A single footprint.",
+      "evidence": [
+        {
+          "title": "Fixed issue with passwords beginning with numbers.",
+          "date": "2011-08-18T02:31:59Z",
+          "url": "https://github.com/tj/commander.js/commit/5c1cdec9a5a711ae3e4b051f6dc82c05ef1445cf"
+        }
+      ]
+    }
+  ],
+  "pack": [
+    "The Mammoth",
+    "Panic Hour",
+    "The Ritual",
+    "Big Bang",
+    "Resurrection"
+  ]
+}

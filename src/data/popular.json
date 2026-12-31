@@ -1,0 +1,349 @@
+{
+  "checkedAt": "2026-12-31T11:15:32.330Z",
+  "reports": [
+    {
+      "repo": "https://github.com/ryanmcdermott/clean-code-javascript",
+      "head": "5311f64b03fc0c2450ab17a45ee9818669c8b9b5",
+      "commits": 546,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "Silent Assassin",
+          "score": 98,
+          "story": "1968 lines deleted. The commit title was “merge”.",
+          "evidence": [
+            {
+              "title": "merge",
+              "date": "2018-10-13T11:53:13Z",
+              "url": "https://github.com/ryanmcdermott/clean-code-javascript/commit/64d352ff1e35c2733b9c1aa2030d83ea1c7d96c8"
+            }
+          ]
+        },
+        {
+          "card": "The Mammoth",
+          "score": 94,
+          "story": "2232 lines changed in one commit. The median was 10.",
+          "evidence": [
+            {
+              "title": "italian translation",
+              "date": "2018-10-13T11:59:03Z",
+              "url": "https://github.com/ryanmcdermott/clean-code-javascript/commit/aea143ea035e13bf17280cb9992384d2a913ee0d"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 94,
+          "story": "101 commits in 23 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "translation",
+              "date": "2018-10-13T11:44:43Z",
+              "url": "https://github.com/ryanmcdermott/clean-code-javascript/commit/86a8a0187528bb032bf742467f1c9a082899d5f7"
+            },
+            {
+              "title": "Added link to italian translation",
+              "date": "2018-10-13T12:06:57Z",
+              "url": "https://github.com/ryanmcdermott/clean-code-javascript/commit/bf099802610963b6935c177d9a385dbc0fd6ef9d"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "263 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Persian translation added (Fluent + RTL styled)",
+              "date": "2021-07-23T17:04:42Z",
+              "url": "https://github.com/ryanmcdermott/clean-code-javascript/commit/384665f8da2de749ad96c694a9e18227cfd08b45"
+            },
+            {
+              "title": "French translation",
+              "date": "2022-04-13T12:08:10Z",
+              "url": "https://github.com/ryanmcdermott/clean-code-javascript/commit/98f1d4a5a3b00c7b201400db6a443817d759859b"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 87,
+          "story": "“Update README.md” appears 27 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "Update README.md",
+              "date": "2017-01-05T02:29:34Z",
+              "url": "https://github.com/ryanmcdermott/clean-code-javascript/commit/b5c7100d0d7bdcbae7a690742bfb09fe5987ae05"
+            },
+            {
+              "title": "Update README.md",
+              "date": "2020-04-16T13:57:44Z",
+              "url": "https://github.com/ryanmcdermott/clean-code-javascript/commit/93888080dd76f609ff36a233cc40d53593208805"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 263 days, the first words were “French translation”.",
+          "evidence": [
+            {
+              "title": "Persian translation added (Fluent + RTL styled)",
+              "date": "2021-07-23T17:04:42Z",
+              "url": "https://github.com/ryanmcdermott/clean-code-javascript/commit/384665f8da2de749ad96c694a9e18227cfd08b45"
+            },
+            {
+              "title": "French translation",
+              "date": "2022-04-13T12:08:10Z",
+              "url": "https://github.com/ryanmcdermott/clean-code-javascript/commit/98f1d4a5a3b00c7b201400db6a443817d759859b"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@Tarabass left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Improve example \"Function names should say what they do\"",
+              "date": "2017-01-06T19:13:30Z",
+              "url": "https://github.com/ryanmcdermott/clean-code-javascript/commit/fd293bc98018efbca1f8523258ec94694b287cb3"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "Silent Assassin",
+        "The Mammoth",
+        "Panic Hour",
+        "Ice Age",
+        "The Ritual"
+      ],
+      "stars": 94635,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/cloudflare/security-audit-skill",
+      "head": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+      "commits": 102,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "58145 lines changed in one commit. The median was 46.",
+          "evidence": [
+            {
+              "title": "Rebuild the skill around a scripted unit review",
+              "date": "2026-12-09T20:28:01Z",
+              "url": "https://github.com/cloudflare/security-audit-skill/commit/0af7d42f2e1f57bcf3b9fe9fb461f2798d84fcb4"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 94,
+          "story": "23 commits in 41 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "fix(unit-review): lead incomplete final reports with source coverage …",
+              "date": "2026-12-14T17:27:28Z",
+              "url": "https://github.com/cloudflare/security-audit-skill/commit/85a91320cf6cfcdf6d6ce23a7b079d0e1cc2de5e"
+            },
+            {
+              "title": "Fix up #92: move the domain-format bullet to More to check",
+              "date": "2026-12-14T18:08:27Z",
+              "url": "https://github.com/cloudflare/security-audit-skill/commit/07ffd21540a983d5e29a3065dcfcadf8a59f5cc2"
+            }
+          ]
+        },
+        {
+          "card": "Big Bang",
+          "score": 85,
+          "story": "The first draft arrived with 982 lines. Very minimalist.",
+          "evidence": [
+            {
+              "title": "Initial commit",
+              "date": "2026-06-18T16:20:36Z",
+              "url": "https://github.com/cloudflare/security-audit-skill/commit/4de1ac80123057dd73c586cd3862a6c85a2b8a5e"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 56,
+          "story": "65 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "Merge pull request #6 from cloudflare/add-ai-web-protocol-attack-classes",
+              "date": "2026-07-06T13:36:00Z",
+              "url": "https://github.com/cloudflare/security-audit-skill/commit/8bac42001ddd90a4dcd8d5a5045199283a8eba75"
+            },
+            {
+              "title": "Rework the audit workflow, findings contract, and validators end to end",
+              "date": "2026-09-10T10:11:38Z",
+              "url": "https://github.com/cloudflare/security-audit-skill/commit/158eb448038e65f05bc5f2ba36c7e981e6890cea"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@CooperSheroy left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "fix: validate trace step ordering",
+              "date": "2026-07-02T03:34:16Z",
+              "url": "https://github.com/cloudflare/security-audit-skill/commit/71e15497c75e5cf5e82db56589887bcc88fe0f56"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "The Mammoth",
+        "Panic Hour",
+        "Big Bang",
+        "Ice Age",
+        "Lone Visitor"
+      ],
+      "stars": 91464,
+      "language": "JavaScript"
+    },
+    {
+      "repo": "https://github.com/typicode/json-server",
+      "head": "e1c0e35969caf72df65f6f5e394b366d3c81fca9",
+      "commits": 1044,
+      "truncated": false,
+      "scope": "Default branch reachable history",
+      "finds": [
+        {
+          "card": "Silent Assassin",
+          "score": 98,
+          "story": "1020 lines deleted. The commit title was “Update”.",
+          "evidence": [
+            {
+              "title": "Update",
+              "date": "2017-08-02T18:22:16Z",
+              "url": "https://github.com/typicode/json-server/commit/6a6a08f27f33dcbd2f2bb27a2ab44c654045b38a"
+            }
+          ]
+        },
+        {
+          "card": "The Ritual",
+          "score": 98,
+          "story": "“Update README.md” appears 202 times. A traditional local greeting.",
+          "evidence": [
+            {
+              "title": "Update README.md",
+              "date": "2013-11-30T14:00:51Z",
+              "url": "https://github.com/typicode/json-server/commit/8a7460524dd413d45d7de25d2093ac6cd8678579"
+            },
+            {
+              "title": "Update README.md",
+              "date": "2025-03-31T11:11:50Z",
+              "url": "https://github.com/typicode/json-server/commit/6d38bc118c53d02dd9ece9d70afdd53800dc6776"
+            }
+          ]
+        },
+        {
+          "card": "The Mammoth",
+          "score": 95,
+          "story": "29946 lines changed in one commit. The median was 4.",
+          "evidence": [
+            {
+              "title": "V1 (#1468)",
+              "date": "2024-01-02T01:44:13Z",
+              "url": "https://github.com/typicode/json-server/commit/ef141aa530c101698eab44a0eca533e793888609"
+            }
+          ]
+        },
+        {
+          "card": "Ice Age",
+          "score": 90,
+          "story": "268 days between commits. The dust had time to settle.",
+          "evidence": [
+            {
+              "title": "1.0.0-beta.15 (#1739)",
+              "date": "2026-03-23T19:39:28Z",
+              "url": "https://github.com/typicode/json-server/commit/89a34a44b7a6a5311dc84f3b8a1b8b45c0905aea"
+            },
+            {
+              "title": "README: link to the v2 release candidate (#1793)",
+              "date": "2026-12-17T00:30:12Z",
+              "url": "https://github.com/typicode/json-server/commit/7c75c9f8b7ddcb96049149f2c96547330d550538"
+            }
+          ]
+        },
+        {
+          "card": "Big Bang",
+          "score": 85,
+          "story": "The first draft arrived with 1091 lines. Very minimalist.",
+          "evidence": [
+            {
+              "title": "First commit",
+              "date": "2013-11-30T13:42:14Z",
+              "url": "https://github.com/typicode/json-server/commit/b8915e7bb84b54fac23572b358a9f8448434b577"
+            }
+          ]
+        },
+        {
+          "card": "Panic Hour",
+          "score": 75,
+          "story": "11 commits in 52 minutes. Archaeologists suspect coffee.",
+          "evidence": [
+            {
+              "title": "Update more dependencies",
+              "date": "2017-11-02T20:28:44Z",
+              "url": "https://github.com/typicode/json-server/commit/f6829fba8d065c3e4d50e5b90096e5ac6d93c898"
+            },
+            {
+              "title": "0.12.1",
+              "date": "2017-11-02T21:19:49Z",
+              "url": "https://github.com/typicode/json-server/commit/dfbfd56511f7ea2decb8bfefe3b6e1b36a9b6a88"
+            }
+          ]
+        },
+        {
+          "card": "Resurrection",
+          "score": 72,
+          "story": "After 268 days, the first words were “README: link to the v2 release candidate (#1793)”.",
+          "evidence": [
+            {
+              "title": "1.0.0-beta.15 (#1739)",
+              "date": "2026-03-23T19:39:28Z",
+              "url": "https://github.com/typicode/json-server/commit/89a34a44b7a6a5311dc84f3b8a1b8b45c0905aea"
+            },
+            {
+              "title": "README: link to the v2 release candidate (#1793)",
+              "date": "2026-12-17T00:30:12Z",
+              "url": "https://github.com/typicode/json-server/commit/7c75c9f8b7ddcb96049149f2c96547330d550538"
+            }
+          ]
+        },
+        {
+          "card": "Lone Visitor",
+          "score": 25,
+          "story": "@gberger left one non-merge commit. A single footprint.",
+          "evidence": [
+            {
+              "title": "Update README.md, fixing examples with bad JSON",
+              "date": "2013-12-26T21:02:21Z",
+              "url": "https://github.com/typicode/json-server/commit/4f9f1fa9c8de1deae3f163d838f6a3dfe0ba09ec"
+            }
+          ]
+        }
+      ],
+      "pack": [
+        "Silent Assassin",
+        "The Ritual",
+        "The Mammoth",
+        "Ice Age",
+        "Big Bang"
+      ],
+      "stars": 75750,
+      "language": "JavaScript"
+    }
+  ]
+}
