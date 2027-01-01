@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T13:09:55.302Z",
+  "checkedAt": "2027-01-01T06:48:29.322Z",
   "reports": [
     {
       "repo": "https://github.com/ryanmcdermott/clean-code-javascript",
@@ -121,7 +121,7 @@
         "Ice Age",
         "The Ritual"
       ],
-      "stars": 94636,
+      "stars": 94631,
       "language": "JavaScript"
     },
     {
@@ -210,7 +210,7 @@
         "Ice Age",
         "Lone Visitor"
       ],
-      "stars": 91479,
+      "stars": 91559,
       "language": "JavaScript"
     },
     {
@@ -316,7 +316,7 @@
         "Big Bang",
         "Resurrection"
       ],
-      "stars": 62893,
+      "stars": 62891,
       "language": "JavaScript"
     },
     {
@@ -410,7 +410,7 @@
         "Panic Hour",
         "Lone Visitor"
       ],
-      "stars": 49880,
+      "stars": 49881,
       "language": "JavaScript"
     },
     {
@@ -533,7 +533,7 @@
         "Ice Age",
         "Resurrection"
       ],
-      "stars": 44800,
+      "stars": 44850,
       "language": "JavaScript"
     },
     {
@@ -627,7 +627,7 @@
         "Ice Age",
         "Lone Visitor"
       ],
-      "stars": 41579,
+      "stars": 41589,
       "language": "JavaScript"
     },
     {
@@ -738,7 +738,7 @@
         "Resurrection",
         "The Ritual"
       ],
-      "stars": 41280,
+      "stars": 41284,
       "language": "JavaScript"
     },
     {
@@ -834,7 +834,7 @@
         "Panic Hour",
         "Lone Visitor"
       ],
-      "stars": 38144,
+      "stars": 38142,
       "language": "JavaScript"
     },
     {
@@ -945,7 +945,7 @@
         "Resurrection",
         "The Ritual"
       ],
-      "stars": 37687,
+      "stars": 37684,
       "language": "JavaScript"
     },
     {
@@ -1056,7 +1056,7 @@
         "The Mammoth",
         "Resurrection"
       ],
-      "stars": 36233,
+      "stars": 36234,
       "language": "JavaScript"
     },
     {
@@ -1191,7 +1191,7 @@
         "Ice Age",
         "Big Bang"
       ],
-      "stars": 36169,
+      "stars": 36170,
       "language": "TypeScript"
     },
     {
@@ -1388,7 +1388,7 @@
         "The Ritual",
         "Lone Visitor"
       ],
-      "stars": 33287,
+      "stars": 33288,
       "language": "TypeScript"
     },
     {
@@ -1484,7 +1484,7 @@
         "Panic Hour",
         "Lone Visitor"
       ],
-      "stars": 31405,
+      "stars": 31407,
       "language": "JavaScript"
     },
     {
@@ -1595,7 +1595,7 @@
         "Panic Hour",
         "Resurrection"
       ],
-      "stars": 30153,
+      "stars": 30152,
       "language": "JavaScript"
     },
     {
@@ -1689,7 +1689,7 @@
         "Panic Hour",
         "Lone Visitor"
       ],
-      "stars": 29384,
+      "stars": 29380,
       "language": "JavaScript"
     },
     {
@@ -1802,7 +1802,7 @@
         "The Ritual",
         "Panic Hour"
       ],
-      "stars": 29119,
+      "stars": 29120,
       "language": "TypeScript"
     },
     {
@@ -1922,7 +1922,7 @@
         "Big Bang",
         "The Ritual"
       ],
-      "stars": 28120,
+      "stars": 28122,
       "language": "TypeScript"
     },
     {
@@ -2375,7 +2375,7 @@
         "The Ritual",
         "Ice Age"
       ],
-      "stars": 25798,
+      "stars": 25800,
       "language": "TypeScript"
     },
     {
@@ -2488,7 +2488,7 @@
         "The Ritual",
         "Resurrection"
       ],
-      "stars": 25078,
+      "stars": 25082,
       "language": "TypeScript"
     },
     {
@@ -2859,7 +2859,7 @@
         "Resurrection",
         "Panic Hour"
       ],
-      "stars": 23340,
+      "stars": 23339,
       "language": "JavaScript"
     },
     {
@@ -2967,7 +2967,7 @@
         "Resurrection",
         "Panic Hour"
       ],
-      "stars": 23165,
+      "stars": 23164,
       "language": "JavaScript"
     },
     {
@@ -3203,7 +3203,7 @@
         "Panic Hour",
         "The Ritual"
       ],
-      "stars": 22505,
+      "stars": 22506,
       "language": "JavaScript"
     },
     {
@@ -3311,7 +3311,7 @@
         "Big Bang",
         "Resurrection"
       ],
-      "stars": 22498,
+      "stars": 22494,
       "language": "TypeScript"
     }
   ]
