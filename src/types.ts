@@ -14,6 +14,7 @@ export interface Finding {
   evidence: { title: string; date: string; url: string }[];
 }
 export interface Report {
+  year?: 2026;
   repo: string;
   head: string;
   commits: number;

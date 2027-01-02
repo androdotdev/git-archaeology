@@ -52,6 +52,28 @@ try {
       await page.getByText("New dig").click();
     }
   }
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.getByText("2026 Expedition").click();
+  assert.equal(new URL(page.url()).searchParams.get("year"), "2026");
+  assert.equal(await page.locator(".archive button").count(), 4);
+  assert.ok(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  );
+  await page.locator(".archive button").first().click();
+  await page.getByText("Skip to bedrock").click();
+  await page.locator(".persona").getByText(/2026/).waitFor();
+  await page.getByText("New dig").click();
+  await page.fill("input", "https://github.com/androdotdev/RELAY.git");
+  await page.getByText("Start digging").click();
+  await page
+    .locator(".report")
+    .getByText(/2026 dig/)
+    .waitFor();
+  await page.getByText("New dig").click();
+  await page.getByText("Full history").click();
+  await page.waitForSelector(".picks button");
   assert.equal(calls, 0);
   console.log("All cached digs opened offline");
 } finally {

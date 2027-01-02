@@ -33,7 +33,7 @@ function Recap({ data, dig }: { data: Report; dig: DigState }) {
         className="persona"
         style={{ "--accent": colors[names.indexOf(profile.source)] }}
       >
-        <small>Git Archaeology · Repo personality</small>
+        <small>Git Archaeology · {data.year} Repo personality</small>
         <Icon i={names.indexOf(profile.source)} />
         <h3>{profile.title}</h3>
         <p>{profile.tagline}</p>
@@ -243,6 +243,18 @@ function DigToolbar({ dig, onBack }: { dig: DigState; onBack: () => void }) {
     </div>
   );
 }
+function ReportHeading({ data, saved }: Pick<DigProps, "data" | "saved">) {
+  return (
+    <>
+      <small>
+        {data.year ? "2026" : data.stars ? "Cached" : saved ? "Saved" : "Live"}{" "}
+        dig · {data.commits} commits{" "}
+        {data.truncated ? " · Partial history" : ""}
+      </small>
+      <h2>{short(data)}</h2>
+    </>
+  );
+}
 export function Excavation(props: DigProps) {
   const dig = useExcavation(props);
   const { moving, data, saved, onBack, book, update } = props;
@@ -252,7 +264,8 @@ export function Excavation(props: DigProps) {
     if (!report.current) return;
     try {
       const a = document.createElement("a");
-      a.download = short(data).replace("/", "-") + ".png";
+      a.download =
+        short(data).replace("/", "-") + (data.year ? "-2026.png" : ".png");
       a.href = await toPng(report.current, {
         pixelRatio: 2,
         backgroundColor: "#120d1c",
@@ -277,11 +290,7 @@ export function Excavation(props: DigProps) {
       </div>
       <DigToolbar dig={dig} onBack={onBack} />
       <div className="report" ref={report}>
-        <small>
-          {data.stars ? "Cached" : saved ? "Saved" : "Live"} dig ·{" "}
-          {data.commits} commits {data.truncated ? " · Partial history" : ""}
-        </small>
-        <h2>{short(data)}</h2>
+        <ReportHeading data={data} saved={saved} />
         {!finds.length ? (
           <p>No cards unlocked yet. Try a repo with a longer history.</p>
         ) : done ? (

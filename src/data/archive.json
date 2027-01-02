@@ -1,0 +1,230 @@
+[
+  {
+    "repo": "https://github.com/androdotdev/json-flow",
+    "head": "3532c3caeebe854302204e46a47f0d24049e19f0",
+    "commits": 23,
+    "oddities": [],
+    "truncated": false,
+    "scope": "2026 · Default branch (UTC)",
+    "finds": [
+      {
+        "card": "The Mammoth",
+        "score": 95,
+        "story": "373359 lines changed in one commit. The median was 106.",
+        "evidence": [
+          {
+            "title": "REFACTOR(landing): modularize landing page with component-based archi…",
+            "date": "2026-02-09T13:37:10Z",
+            "url": "https://github.com/androdotdev/json-flow/commit/284be262689c26632976a0b96278f24d45c7e665"
+          }
+        ]
+      },
+      {
+        "card": "Big Bang",
+        "score": 85,
+        "story": "The first draft arrived with 6634 lines. Very minimalist.",
+        "evidence": [
+          {
+            "title": "chore: add pnpm workspace configuration for engine and client packages",
+            "date": "2026-02-03T19:06:55Z",
+            "url": "https://github.com/androdotdev/json-flow/commit/69fa1270b2c8a2a6a9670172c8ba06ab1a3d82ac"
+          }
+        ]
+      },
+      {
+        "card": "Ice Age",
+        "score": 78,
+        "story": "154 days between commits. The dust had time to settle.",
+        "evidence": [
+          {
+            "title": "FIX(links): replace <a> with Next.js <Link> for internal navigation",
+            "date": "2026-02-10T08:03:38Z",
+            "url": "https://github.com/androdotdev/json-flow/commit/66b01af241b08e69a11298e05dab46dd94892230"
+          },
+          {
+            "title": "feat(#8,#2,#10,#11,#12): fix README, add docs/spec, root package.json…",
+            "date": "2026-07-14T10:29:22Z",
+            "url": "https://github.com/androdotdev/json-flow/commit/cadfbe03fe93fb2769cbcdc2e278edf71f366e3e"
+          }
+        ]
+      },
+      {
+        "card": "Resurrection",
+        "score": 72,
+        "story": "After 154 days, the first words were “feat(#8,#2,#10,#11,#12): fix README, add docs/spec, root package.json…”.",
+        "evidence": [
+          {
+            "title": "FIX(links): replace <a> with Next.js <Link> for internal navigation",
+            "date": "2026-02-10T08:03:38Z",
+            "url": "https://github.com/androdotdev/json-flow/commit/66b01af241b08e69a11298e05dab46dd94892230"
+          },
+          {
+            "title": "feat(#8,#2,#10,#11,#12): fix README, add docs/spec, root package.json…",
+            "date": "2026-07-14T10:29:22Z",
+            "url": "https://github.com/androdotdev/json-flow/commit/cadfbe03fe93fb2769cbcdc2e278edf71f366e3e"
+          }
+        ]
+      },
+      {
+        "card": "Panic Hour",
+        "score": 60,
+        "story": "6 commits in 21 minutes. Archaeologists suspect coffee.",
+        "evidence": [
+          {
+            "title": "chore: add pnpm workspace configuration for engine and client packages",
+            "date": "2026-02-03T19:06:55Z",
+            "url": "https://github.com/androdotdev/json-flow/commit/69fa1270b2c8a2a6a9670172c8ba06ab1a3d82ac"
+          },
+          {
+            "title": "docs: add live demo link to README and implementation status",
+            "date": "2026-02-03T19:26:59Z",
+            "url": "https://github.com/androdotdev/json-flow/commit/d47b4d5e6663d0a0818584b400896cb82dc82f00"
+          }
+        ]
+      }
+    ],
+    "pack": [
+      "The Mammoth",
+      "Big Bang",
+      "Ice Age",
+      "Resurrection",
+      "Panic Hour"
+    ],
+    "year": 2026
+  },
+  {
+    "repo": "https://github.com/androdotdev/relay",
+    "head": "98cf952e526531509e5f344cd4e5c44864dbaf3f",
+    "commits": 236,
+    "oddities": [],
+    "truncated": false,
+    "scope": "2026 · Default branch (UTC)",
+    "finds": [
+      {
+        "card": "The Mammoth",
+        "score": 95,
+        "story": "7743 lines changed in one commit. The median was 27.",
+        "evidence": [
+          {
+            "title": "refactor: added: auth wall, email verification, b2-setup",
+            "date": "2026-06-30T15:12:44Z",
+            "url": "https://github.com/androdotdev/relay/commit/80d620b8bdc76ac54317e7ff0af5481d7e737417"
+          }
+        ]
+      },
+      {
+        "card": "Panic Hour",
+        "score": 94,
+        "story": "26 commits in 57 minutes. Archaeologists suspect coffee.",
+        "evidence": [
+          {
+            "title": "fix: credential lifecycle — MCP revocation, revocable post tokens, ke…",
+            "date": "2026-08-06T06:29:02Z",
+            "url": "https://github.com/androdotdev/relay/commit/0fd269ed48a427a4e81cd8c7067dbe95d6bac69a"
+          },
+          {
+            "title": "chore: bump CLI to 1.0.0-beta.7",
+            "date": "2026-08-06T07:26:01Z",
+            "url": "https://github.com/androdotdev/relay/commit/5a30131fbd983fb0935242c059fb26dab6ac466f"
+          }
+        ]
+      },
+      {
+        "card": "Big Bang",
+        "score": 85,
+        "story": "The first draft arrived with 7743 lines. Very minimalist.",
+        "evidence": [
+          {
+            "title": "refactor: added: auth wall, email verification, b2-setup",
+            "date": "2026-06-30T15:12:44Z",
+            "url": "https://github.com/androdotdev/relay/commit/80d620b8bdc76ac54317e7ff0af5481d7e737417"
+          }
+        ]
+      },
+      {
+        "card": "Lone Visitor",
+        "score": 25,
+        "story": "@androdotdev left one non-merge commit. A single footprint.",
+        "evidence": [
+          {
+            "title": "Add `pullfrog.yml` workflow",
+            "date": "2026-07-07T08:57:32Z",
+            "url": "https://github.com/androdotdev/relay/commit/2a3d1475bd92d54fdac01ae514942d810f052838"
+          }
+        ]
+      }
+    ],
+    "pack": [
+      "The Mammoth",
+      "Panic Hour",
+      "Big Bang",
+      "Lone Visitor"
+    ],
+    "year": 2026
+  },
+  {
+    "repo": "https://github.com/androdotdev/BlogIt",
+    "head": "7443bf2f675488c1b76bd0c8bdec1ca8a51909f9",
+    "commits": 5,
+    "oddities": [],
+    "truncated": false,
+    "scope": "2026 · Default branch (UTC)",
+    "finds": [
+      {
+        "card": "The Mammoth",
+        "score": 79,
+        "story": "6616 lines changed in one commit. The median was 137.",
+        "evidence": [
+          {
+            "title": "Add BlogIt reader mode extension and landing page",
+            "date": "2026-11-26T10:20:30Z",
+            "url": "https://github.com/androdotdev/BlogIt/commit/dcb125eec39805c6724dbda0575cfa158163f624"
+          }
+        ]
+      }
+    ],
+    "pack": [
+      "The Mammoth"
+    ],
+    "year": 2026
+  },
+  {
+    "repo": "https://github.com/androdotdev/git-archaeology",
+    "head": "f9956d18c9712c2e3460dbfc9afad2ee8167be22",
+    "commits": 9,
+    "oddities": [],
+    "truncated": false,
+    "scope": "2026 · Default branch (UTC)",
+    "finds": [
+      {
+        "card": "Big Bang",
+        "score": 85,
+        "story": "The first draft arrived with 5994 lines. Very minimalist.",
+        "evidence": [
+          {
+            "title": "Set up Git Archaeology web app and Cloudflare Pages function",
+            "date": "2026-12-31T11:29:54Z",
+            "url": "https://github.com/androdotdev/git-archaeology/commit/2e12777a4e95b0df06f4cc931e49ad6d7ec8b07a"
+          }
+        ]
+      },
+      {
+        "card": "The Mammoth",
+        "score": 68,
+        "story": "5994 lines changed in one commit. The median was 364.",
+        "evidence": [
+          {
+            "title": "Set up Git Archaeology web app and Cloudflare Pages function",
+            "date": "2026-12-31T11:29:54Z",
+            "url": "https://github.com/androdotdev/git-archaeology/commit/2e12777a4e95b0df06f4cc931e49ad6d7ec8b07a"
+          }
+        ]
+      }
+    ],
+    "pack": [
+      "Big Bang",
+      "The Mammoth"
+    ],
+    "year": 2026
+  }
+]

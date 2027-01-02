@@ -94,7 +94,7 @@ try {
   for (let n = 0; n < 3; n++) await p.locator(".rock").click();
   await p.waitForSelector(".recap");
   await p.waitForSelector(".persona .trait");
-  const download = p.waitForEvent("download");
+  const download = p.waitForEvent("download", { timeout: 30000 });
   await p.getByText("Save image").click();
   await (await download).saveAs("/tmp/bedrock.png");
   await p.getByText("Climb up").click();

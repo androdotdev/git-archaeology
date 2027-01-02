@@ -25,8 +25,23 @@ const demos = Object.values(
     import: "default",
   }),
 );
+import archive from "./data/archive.json";
+const yearCache = indexReports(
+  archive.map((d) => ({ ...d, year: 2026 as const })),
+);
 const cache = indexReports([...demos, ...popular.reports]);
 function App() {
+  const [annual, setAnnual] = useState(
+    () => new URL(location.href).searchParams.get("year") === "2026",
+  );
+  function selectYear(enabled: boolean) {
+    const url = new URL(location.href);
+    if (enabled) url.searchParams.set("year", "2026");
+    else url.searchParams.delete("year");
+    history.replaceState(null, "", url);
+    setAnnual(enabled);
+    warn("");
+  }
   const [book, update] = useJournal();
   const taps = useRef(0);
   function home() {
@@ -67,15 +82,20 @@ function App() {
     const repo = normalizeRepo(
       String(new FormData(e.currentTarget).get("repo")),
     );
-    const cached = cache.get(repo.toLowerCase());
+    const cached = (annual ? yearCache : cache).get(repo.toLowerCase());
     if (cached) return start(cached, true);
     wait(true);
     warn("");
     cancel.current = new AbortController();
     try {
-      const r = await fetch("/api/dig?repo=" + encodeURIComponent(repo), {
-        signal: cancel.current.signal,
-      });
+      const r = await fetch(
+        "/api/dig?repo=" +
+          encodeURIComponent(repo) +
+          (annual ? "&year=2026" : ""),
+        {
+          signal: cancel.current.signal,
+        },
+      );
       const d = await r.json();
       if (!r.ok) warn(d.error);
       else start(d);
@@ -119,6 +139,8 @@ function App() {
       </header>
       {!data ? (
         <Home
+          annual={annual}
+          selectYear={selectYear}
           busy={busy}
           error={error}
           start={start}

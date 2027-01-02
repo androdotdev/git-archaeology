@@ -1,3 +1,4 @@
+import { Archive } from "./Archive.tsx";
 import { useState } from "react";
 import {
   Star,
@@ -15,6 +16,8 @@ import type { Report, PopularReport } from "./types.ts";
 import popular from "./data/popular.json";
 export type Deck = { list: PopularReport[]; offset: number };
 type Props = {
+  annual: boolean;
+  selectYear: (enabled: boolean) => void;
   busy: boolean;
   error: string;
   start: (d: Report, saved: boolean) => void;
@@ -29,6 +32,8 @@ const stars = new Intl.NumberFormat("en", {
   maximumFractionDigits: 1,
 });
 export function Home({
+  annual,
+  selectYear,
   busy,
   error,
   start,
@@ -46,13 +51,29 @@ export function Home({
           <h1>
             Dig up your
             <br />
-            <em>repo’s past.</em>
+            <em>{annual ? "2026 commits." : "repo’s past."}</em>
           </h1>
           <p>
             Unearth forgotten commits, strange habits, and rare
             <br className="wide" /> artifacts buried in any public GitHub
             repository.
           </p>
+          <div className="period" role="group" aria-label="Commit history">
+            <button
+              disabled={busy}
+              aria-pressed={!annual}
+              onClick={() => selectYear(false)}
+            >
+              Full history
+            </button>
+            <button
+              disabled={busy}
+              aria-pressed={annual}
+              onClick={() => selectYear(true)}
+            >
+              2026 Expedition
+            </button>
+          </div>
           <form onSubmit={dig}>
             <GitBranch />
             <input
@@ -78,48 +99,52 @@ export function Home({
           </div>
         </div>
       </section>
-      <section className="popular" aria-labelledby="popular-title">
-        <div className="row">
-          <Flame />
-          <h2 id="popular-title">Popular digs</h2>
-        </div>
-        <p>
-          {popular.reports.length} popular repos · Cached{" "}
-          {popular.checkedAt.slice(0, 10)}
-        </p>
-        <div className="picks">
-          {deck.list.slice(deck.offset, deck.offset + 6).map((d) => {
-            const [owner, repo] = short(d).split("/");
-            return (
-              <button
-                key={d.repo}
-                title={short(d)}
-                disabled={busy}
-                onClick={() => start(d, true)}
-              >
-                <div>
-                  <small>{owner} /</small>
-                  <b>{repo}</b>
-                  <footer>
-                    <Star />
-                    {stars.format(d.stars)} · {d.commits.toLocaleString("en")}{" "}
-                    commits
-                  </footer>
-                </div>
-                <ChevronRight />
-              </button>
-            );
-          })}
-        </div>
-        <button
-          className="show-all shuffle"
-          disabled={busy}
-          onClick={() => deal((current) => nextSix(current))}
-        >
-          <Shuffle />
-          Shuffle
-        </button>
-      </section>
+      {annual ? (
+        <Archive busy={busy} start={start} />
+      ) : (
+        <section className="popular" aria-labelledby="popular-title">
+          <div className="row">
+            <Flame />
+            <h2 id="popular-title">Popular digs</h2>
+          </div>
+          <p>
+            {popular.reports.length} popular repos · Cached{" "}
+            {popular.checkedAt.slice(0, 10)}
+          </p>
+          <div className="picks">
+            {deck.list.slice(deck.offset, deck.offset + 6).map((d) => {
+              const [owner, repo] = short(d).split("/");
+              return (
+                <button
+                  key={d.repo}
+                  title={short(d)}
+                  disabled={busy}
+                  onClick={() => start(d, true)}
+                >
+                  <div>
+                    <small>{owner} /</small>
+                    <b>{repo}</b>
+                    <footer>
+                      <Star />
+                      {stars.format(d.stars)} · {d.commits.toLocaleString("en")}{" "}
+                      commits
+                    </footer>
+                  </div>
+                  <ChevronRight />
+                </button>
+              );
+            })}
+          </div>
+          <button
+            className="show-all shuffle"
+            disabled={busy}
+            onClick={() => deal((current) => nextSix(current))}
+          >
+            <Shuffle />
+            Shuffle
+          </button>
+        </section>
+      )}
       <section className="collection">
         <div className="row">
           <Layers />

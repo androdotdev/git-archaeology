@@ -16,6 +16,7 @@ interface QueryResult {
     repository?: {
       isPrivate: boolean;
       object?: {
+        oid: string;
         history: {
           nodes: Commit[];
           pageInfo: { endCursor: string | null; hasNextPage: boolean };
@@ -25,9 +26,9 @@ interface QueryResult {
   };
 }
 import { excavate } from "../../src/engine/rules.ts";
-const query = `query($owner:String!,$name:String!,$ref:String!,$cursor:String){
- repository(owner:$owner,name:$name){isPrivate object(expression:$ref){... on Commit{
- history(first:100,after:$cursor){pageInfo{hasNextPage endCursor}
+const query = `query($owner:String!,$name:String!,$ref:String!,$cursor:String,$since:GitTimestamp,$until:GitTimestamp){
+ repository(owner:$owner,name:$name){isPrivate object(expression:$ref){... on Commit{oid
+ history(first:100,after:$cursor,since:$since,until:$until){pageInfo{hasNextPage endCursor}
  nodes{oid committedDate messageHeadline additions deletions author{user{login}} parents(first:1){totalCount}}}
  }}}}`;
 export async function onRequestGet({
@@ -39,7 +40,14 @@ export async function onRequestGet({
 }) {
   const fail = (error: string, status: number) =>
     Response.json({ error }, { status });
-  const slug = new URL(request.url).searchParams.get("repo");
+  const params = new URL(request.url).searchParams;
+  const slug = params.get("repo");
+  const annual = params.get("year") === "2026";
+  if (params.has("year") && !annual)
+    return fail("Choose 2026 or full history.", 400);
+  const range = annual
+    ? { since: "2026-01-01T00:00:00Z", until: "2026-12-31T23:59:59Z" }
+    : {};
   if (!slug || !/^[\w-]{1,39}\/[\w.-]{1,100}$/.test(slug))
     return fail("Enter owner/repository or a public GitHub URL.", 400);
   if (!env.GITHUB_TOKEN)
@@ -64,7 +72,7 @@ export async function onRequestGet({
         },
         body: JSON.stringify({
           query,
-          variables: { owner, name, ref, cursor },
+          variables: { owner, name, ref, cursor, ...range },
         }),
         signal: request.signal,
       });
@@ -84,11 +92,16 @@ export async function onRequestGet({
         return fail("Public repository not found. Check the name.", 404);
       const h = repo.object?.history;
       if (!h?.nodes.length)
-        return fail("No commits found on the default branch.", 422);
+        return fail(
+          annual
+            ? "No commits in 2026 on the default branch."
+            : "No commits found on the default branch.",
+          422,
+        );
       rows.push(...h.nodes);
       if (!key) {
-        ref = rows[0].oid;
-        key = "v2:" + slug.toLowerCase() + ":" + ref;
+        ref = repo.object!.oid;
+        key = (annual ? "v2:2026:" : "v2:") + slug.toLowerCase() + ":" + ref;
         const cached = await env.DIGS?.get(key, "json");
         if (cached) return Response.json(cached);
       }
@@ -96,6 +109,10 @@ export async function onRequestGet({
       more = h.pageInfo.hasNextPage;
     } while (more && rows.length < 3000);
     const result = excavate("https://github.com/" + slug, rows, more);
+    if (annual) {
+      result.year = 2026;
+      result.scope = "2026 · Default branch (UTC)";
+    }
     if (env.DIGS)
       await env.DIGS.put(key, JSON.stringify(result), {
         expirationTtl: 604800,
